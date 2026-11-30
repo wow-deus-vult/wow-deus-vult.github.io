@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T12:53:46.420312+00:00",
+  "lastUpdated": "2026-11-30T08:05:32.297076+00:00",
   "currentSeasonId": "s2",
   "seasons": [
     {
@@ -2081,8 +2081,15 @@
       "name": "Season 2",
       "start": "2026-10-02",
       "end": "2026-12-31",
-      "raidsCount": 41,
+      "raidsCount": 44,
       "rows": [
+        {
+          "name": "Hottabuch",
+          "server": "FreedomUA",
+          "class": "Warrior",
+          "spec": "Fury Warrior",
+          "totalDamage": 528660340
+        },
         {
           "name": "Червоний",
           "server": "FreedomUA",
@@ -2098,18 +2105,53 @@
           "totalDamage": 487316843
         },
         {
-          "name": "Hottabuch",
-          "server": "FreedomUA",
-          "class": "Warrior",
-          "spec": "Fury Warrior",
-          "totalDamage": 475384783
-        },
-        {
           "name": "Тереса",
           "server": "FreedomUA",
           "class": "Warrior",
           "spec": "Fury Warrior",
           "totalDamage": 460320355
+        },
+        {
+          "name": "Shtop",
+          "server": "FreedomUA",
+          "class": "Warrior",
+          "spec": "Fury Warrior",
+          "totalDamage": 456340211
+        },
+        {
+          "name": "Maotay",
+          "server": "FreedomUA",
+          "class": "Priest",
+          "spec": "Shadow Priest",
+          "totalDamage": 447820652
+        },
+        {
+          "name": "Kolin",
+          "server": "FreedomUA",
+          "class": "Mage",
+          "spec": "Fire Mage",
+          "totalDamage": 436881030
+        },
+        {
+          "name": "Содахарчова",
+          "server": "FreedomUA",
+          "class": "Mage",
+          "spec": "Fire Mage",
+          "totalDamage": 428740790
+        },
+        {
+          "name": "Юкку",
+          "server": "FreedomUA",
+          "class": "Druid",
+          "spec": "Balance Druid",
+          "totalDamage": 425946555
+        },
+        {
+          "name": "Stigmata",
+          "server": "FreedomUA",
+          "class": "Mage",
+          "spec": "Fire Mage",
+          "totalDamage": 415027994
         },
         {
           "name": "Forsa",
@@ -2119,32 +2161,18 @@
           "totalDamage": 408158323
         },
         {
-          "name": "Shtop",
+          "name": "Denmark",
+          "server": "FreedomUA",
+          "class": "Mage",
+          "spec": "Fire Mage",
+          "totalDamage": 386992678
+        },
+        {
+          "name": "Явсятремчу",
           "server": "FreedomUA",
           "class": "Warrior",
           "spec": "Fury Warrior",
-          "totalDamage": 403761562
-        },
-        {
-          "name": "Maotay",
-          "server": "FreedomUA",
-          "class": "Priest",
-          "spec": "Shadow Priest",
-          "totalDamage": 400030610
-        },
-        {
-          "name": "Kolin",
-          "server": "FreedomUA",
-          "class": "Mage",
-          "spec": "Fire Mage",
-          "totalDamage": 375355108
-        },
-        {
-          "name": "Содахарчова",
-          "server": "FreedomUA",
-          "class": "Mage",
-          "spec": "Fire Mage",
-          "totalDamage": 363101838
+          "totalDamage": 378113269
         },
         {
           "name": "Acilius",
@@ -2161,18 +2189,11 @@
           "totalDamage": 361536703
         },
         {
-          "name": "Юкку",
-          "server": "FreedomUA",
-          "class": "Druid",
-          "spec": "Balance Druid",
-          "totalDamage": 361077824
-        },
-        {
-          "name": "Stigmata",
+          "name": "Zmeelow",
           "server": "FreedomUA",
           "class": "Mage",
           "spec": "Fire Mage",
-          "totalDamage": 359008614
+          "totalDamage": 359601119
         },
         {
           "name": "Bergamot",
@@ -2189,32 +2210,11 @@
           "totalDamage": 323896659
         },
         {
-          "name": "Denmark",
-          "server": "FreedomUA",
-          "class": "Mage",
-          "spec": "Fire Mage",
-          "totalDamage": 319560207
-        },
-        {
           "name": "Imperators",
           "server": "FreedomUA",
           "class": "Druid",
           "spec": "Druid",
           "totalDamage": 303499824
-        },
-        {
-          "name": "Zmeelow",
-          "server": "FreedomUA",
-          "class": "Mage",
-          "spec": "Fire Mage",
-          "totalDamage": 302939450
-        },
-        {
-          "name": "Явсятремчу",
-          "server": "FreedomUA",
-          "class": "Warrior",
-          "spec": "Fury Warrior",
-          "totalDamage": 301620337
         },
         {
           "name": "Клятийчорт",
@@ -2256,7 +2256,7 @@
           "server": "FreedomUA",
           "class": "Death Knight",
           "spec": "Unholy Death Knight",
-          "totalDamage": 230650559
+          "totalDamage": 231716015
         },
         {
           "name": "Arahiska",
@@ -2315,11 +2315,25 @@
           "totalDamage": 189993397
         },
         {
+          "name": "Альвеола",
+          "server": "FreedomUA",
+          "class": "Paladin",
+          "spec": "Retribution Paladin",
+          "totalDamage": 187614558
+        },
+        {
           "name": "Kalmar",
           "server": "FreedomUA",
           "class": "Death Knight",
           "spec": "Unholy Death Knight",
           "totalDamage": 180558138
+        },
+        {
+          "name": "Капуста",
+          "server": "FreedomUA",
+          "class": "Warrior",
+          "spec": "Fury Warrior",
+          "totalDamage": 180446816
         },
         {
           "name": "Merunka",
@@ -2357,13 +2371,6 @@
           "totalDamage": 172773808
         },
         {
-          "name": "Капуста",
-          "server": "FreedomUA",
-          "class": "Warrior",
-          "spec": "Fury Warrior",
-          "totalDamage": 169574144
-        },
-        {
           "name": "Барака",
           "server": "FreedomUA",
           "class": "Death Knight",
@@ -2385,6 +2392,20 @@
           "totalDamage": 166380328
         },
         {
+          "name": "Maxishere",
+          "server": "FreedomUA",
+          "class": "Shaman",
+          "spec": "Enhancement Shaman",
+          "totalDamage": 166376080
+        },
+        {
+          "name": "Рейдан",
+          "server": "FreedomUA",
+          "class": "Death Knight",
+          "spec": "Blood Death Knight",
+          "totalDamage": 158178845
+        },
+        {
           "name": "Linchishe",
           "server": "FreedomUA",
           "class": "Mage",
@@ -2397,13 +2418,6 @@
           "class": "Death Knight",
           "spec": "Unholy Death Knight",
           "totalDamage": 152355085
-        },
-        {
-          "name": "Альвеола",
-          "server": "FreedomUA",
-          "class": "Paladin",
-          "spec": "Retribution Paladin",
-          "totalDamage": 150470779
         },
         {
           "name": "Сількамяна",
@@ -2431,7 +2445,7 @@
           "server": "FreedomUA",
           "class": "Death Knight",
           "spec": "Unholy Death Knight",
-          "totalDamage": 137296459
+          "totalDamage": 139140117
         },
         {
           "name": "Урук'кайтер",
@@ -2452,7 +2466,14 @@
           "server": "FreedomUA",
           "class": "Mage",
           "spec": "Fire Mage",
-          "totalDamage": 125242517
+          "totalDamage": 128100849
+        },
+        {
+          "name": "Ісе",
+          "server": "FreedomUA",
+          "class": "Rogue",
+          "spec": "Combat Rogue",
+          "totalDamage": 120193998
         },
         {
           "name": "Цефарирон",
@@ -2462,25 +2483,11 @@
           "totalDamage": 119567207
         },
         {
-          "name": "Maxishere",
-          "server": "FreedomUA",
-          "class": "Shaman",
-          "spec": "Enhancement Shaman",
-          "totalDamage": 118745070
-        },
-        {
           "name": "Bagoor",
           "server": "FreedomUA",
           "class": "Warrior",
           "spec": "Fury Warrior",
           "totalDamage": 114736864
-        },
-        {
-          "name": "Ісе",
-          "server": "FreedomUA",
-          "class": "Rogue",
-          "spec": "Combat Rogue",
-          "totalDamage": 113936450
         },
         {
           "name": "Oppenheimer",
@@ -2511,11 +2518,11 @@
           "totalDamage": 107497638
         },
         {
-          "name": "Рейдан",
+          "name": "Золотий",
           "server": "FreedomUA",
-          "class": "Death Knight",
-          "spec": "Blood Death Knight",
-          "totalDamage": 105338086
+          "class": "Rogue",
+          "spec": "Combat Rogue",
+          "totalDamage": 105274875
         },
         {
           "name": "Foxxyy",
@@ -2546,6 +2553,13 @@
           "totalDamage": 99384012
         },
         {
+          "name": "Misslock",
+          "server": "FreedomUA",
+          "class": "Warlock",
+          "spec": "Demonology Warlock",
+          "totalDamage": 98970525
+        },
+        {
           "name": "Sain",
           "server": "FreedomUA",
           "class": "Priest",
@@ -2574,11 +2588,25 @@
           "totalDamage": 93635868
         },
         {
+          "name": "Трайн",
+          "server": "FreedomUA",
+          "class": "Hunter",
+          "spec": "Marksmanship Hunter",
+          "totalDamage": 92498590
+        },
+        {
           "name": "Зласучка",
           "server": "FreedomUA",
           "class": "Hunter",
           "spec": "Marksmanship Hunter",
           "totalDamage": 89840072
+        },
+        {
+          "name": "Linch",
+          "server": "FreedomUA",
+          "class": "Death Knight",
+          "spec": "Unholy Death Knight",
+          "totalDamage": 85600441
         },
         {
           "name": "Euphoric",
@@ -2672,11 +2700,11 @@
           "totalDamage": 67569416
         },
         {
-          "name": "Золотий",
+          "name": "Dombrodeus",
           "server": "FreedomUA",
-          "class": "Rogue",
-          "spec": "Combat Rogue",
-          "totalDamage": 65748567
+          "class": "Death Knight",
+          "spec": "Blood Death Knight",
+          "totalDamage": 65604942
         },
         {
           "name": "Esquiree",
@@ -2684,6 +2712,13 @@
           "class": "Hunter",
           "spec": "Marksmanship Hunter",
           "totalDamage": 63521501
+        },
+        {
+          "name": "Злагода",
+          "server": "FreedomUA",
+          "class": "Druid",
+          "spec": "Balance Druid",
+          "totalDamage": 62957079
         },
         {
           "name": "Dubstep",
@@ -2698,13 +2733,6 @@
           "class": "Rogue",
           "spec": "Combat Rogue",
           "totalDamage": 60937342
-        },
-        {
-          "name": "Misslock",
-          "server": "FreedomUA",
-          "class": "Warlock",
-          "spec": "Demonology Warlock",
-          "totalDamage": 58025578
         },
         {
           "name": "Dombros",
@@ -2749,13 +2777,6 @@
           "totalDamage": 53883751
         },
         {
-          "name": "Dombrodeus",
-          "server": "FreedomUA",
-          "class": "Death Knight",
-          "spec": "Blood Death Knight",
-          "totalDamage": 51356529
-        },
-        {
           "name": "Freemaluy",
           "server": "FreedomUA",
           "class": "Paladin",
@@ -2775,13 +2796,6 @@
           "class": "Rogue",
           "spec": "Combat Rogue",
           "totalDamage": 50262828
-        },
-        {
-          "name": "Трайн",
-          "server": "FreedomUA",
-          "class": "Hunter",
-          "spec": "Marksmanship Hunter",
-          "totalDamage": 49934524
         },
         {
           "name": "Facelessmage",
@@ -2817,6 +2831,13 @@
           "class": "Hunter",
           "spec": "Marksmanship Hunter",
           "totalDamage": 45895697
+        },
+        {
+          "name": "Molotok",
+          "server": "FreedomUA",
+          "class": "Paladin",
+          "spec": "Protection Paladin",
+          "totalDamage": 45639089
         },
         {
           "name": "Doombro",
@@ -2966,13 +2987,6 @@
           "totalDamage": 25705586
         },
         {
-          "name": "Linch",
-          "server": "FreedomUA",
-          "class": "Death Knight",
-          "spec": "Unholy Death Knight",
-          "totalDamage": 23605948
-        },
-        {
           "name": "Sequoia",
           "server": "FreedomUA",
           "class": "Shaman",
@@ -2985,6 +2999,13 @@
           "class": "Paladin",
           "spec": "Paladin",
           "totalDamage": 22267460
+        },
+        {
+          "name": "Полінце",
+          "server": "FreedomUA",
+          "class": "Druid",
+          "spec": "Balance Druid",
+          "totalDamage": 21587675
         },
         {
           "name": "Snarg",
@@ -3015,25 +3036,11 @@
           "totalDamage": 19296395
         },
         {
-          "name": "Molotok",
-          "server": "FreedomUA",
-          "class": "Paladin",
-          "spec": "Retribution Paladin",
-          "totalDamage": 18850845
-        },
-        {
           "name": "Nani",
           "server": "FreedomUA",
           "class": "Mage",
           "spec": "Arcane Mage",
           "totalDamage": 16702069
-        },
-        {
-          "name": "Злагода",
-          "server": "FreedomUA",
-          "class": "Druid",
-          "spec": "Balance Druid",
-          "totalDamage": 13476776
         },
         {
           "name": "Теттерок",
@@ -3055,6 +3062,13 @@
           "class": "Hunter",
           "spec": "Marksmanship Hunter",
           "totalDamage": 13039218
+        },
+        {
+          "name": "Workout",
+          "server": "FreedomUA",
+          "class": "Priest",
+          "spec": "Shadow Priest",
+          "totalDamage": 12903642
         },
         {
           "name": "Цепизсдець",
@@ -3176,13 +3190,6 @@
           "totalDamage": 6553695
         },
         {
-          "name": "Workout",
-          "server": "FreedomUA",
-          "class": "Priest",
-          "spec": "Shadow Priest",
-          "totalDamage": 6231309
-        },
-        {
           "name": "Nibiru",
           "server": "FreedomUA",
           "class": "Paladin",
@@ -3288,6 +3295,20 @@
           "totalDamage": 1775970
         },
         {
+          "name": "Dreadmmonxx",
+          "server": "FreedomUA",
+          "class": "Shaman",
+          "spec": "Enhancement Shaman",
+          "totalDamage": 1705779
+        },
+        {
+          "name": "Zmeelowe",
+          "server": "FreedomUA",
+          "class": "Mage",
+          "spec": "Fire Mage",
+          "totalDamage": 1679569
+        },
+        {
           "name": "Колін",
           "server": "FreedomUA",
           "class": "Shaman",
@@ -3307,6 +3328,20 @@
           "class": "Mage",
           "spec": "Fire Mage",
           "totalDamage": 1314797
+        },
+        {
+          "name": "Facelessprot",
+          "server": "FreedomUA",
+          "class": "Paladin",
+          "spec": "Holy Paladin",
+          "totalDamage": 1284464
+        },
+        {
+          "name": "Pragmata",
+          "server": "FreedomUA",
+          "class": "Warlock",
+          "spec": "Demonology Warlock",
+          "totalDamage": 1132849
         },
         {
           "name": "Макавей",
@@ -3356,13 +3391,6 @@
           "class": "Paladin",
           "spec": "Holy Paladin",
           "totalDamage": 78128
-        },
-        {
-          "name": "Facelessprot",
-          "server": "FreedomUA",
-          "class": "Paladin",
-          "spec": "Paladin",
-          "totalDamage": 60678
         },
         {
           "name": "Говерла",
@@ -3464,21 +3492,28 @@
     }
   ],
   "allTime": {
-    "raidsCount": 315,
+    "raidsCount": 318,
     "rows": [
       {
         "name": "Zmeelow",
         "server": "FreedomUA",
         "class": "Mage",
         "spec": "Fire Mage",
-        "totalDamage": 2942124571
+        "totalDamage": 2998786240
       },
       {
         "name": "Явсятремчу",
         "server": "FreedomUA",
         "class": "Warrior",
         "spec": "Fury Warrior",
-        "totalDamage": 2623374702
+        "totalDamage": 2699867634
+      },
+      {
+        "name": "Содахарчова",
+        "server": "FreedomUA",
+        "class": "Mage",
+        "spec": "Fire Mage",
+        "totalDamage": 2252027080
       },
       {
         "name": "Криголам",
@@ -3488,11 +3523,11 @@
         "totalDamage": 2206210646
       },
       {
-        "name": "Содахарчова",
+        "name": "Kolin",
         "server": "FreedomUA",
         "class": "Mage",
         "spec": "Fire Mage",
-        "totalDamage": 2186388128
+        "totalDamage": 2121033749
       },
       {
         "name": "Калабаня",
@@ -3509,13 +3544,6 @@
         "totalDamage": 2083240875
       },
       {
-        "name": "Kolin",
-        "server": "FreedomUA",
-        "class": "Mage",
-        "spec": "Fire Mage",
-        "totalDamage": 2059507827
-      },
-      {
         "name": "Bonem",
         "server": "FreedomUA",
         "class": "Death Knight",
@@ -3527,7 +3555,7 @@
         "server": "FreedomUA",
         "class": "Mage",
         "spec": "Fire Mage",
-        "totalDamage": 1930028659
+        "totalDamage": 1997461130
       },
       {
         "name": "Бандеровець",
@@ -3537,18 +3565,18 @@
         "totalDamage": 1929930928
       },
       {
+        "name": "Ісе",
+        "server": "FreedomUA",
+        "class": "Rogue",
+        "spec": "Combat Rogue",
+        "totalDamage": 1855406153
+      },
+      {
         "name": "Drainzy",
         "server": "FreedomUA",
         "class": "Warlock",
         "spec": "Affliction Warlock",
         "totalDamage": 1851445749
-      },
-      {
-        "name": "Ісе",
-        "server": "FreedomUA",
-        "class": "Rogue",
-        "spec": "Combat Rogue",
-        "totalDamage": 1849148605
       },
       {
         "name": "Bergamot",
@@ -3793,7 +3821,7 @@
         "server": "FreedomUA",
         "class": "Warrior",
         "spec": "Fury Warrior",
-        "totalDamage": 913928707
+        "totalDamage": 924801379
       },
       {
         "name": "Астарот",
@@ -3887,6 +3915,13 @@
         "totalDamage": 732125939
       },
       {
+        "name": "Maotay",
+        "server": "FreedomUA",
+        "class": "Priest",
+        "spec": "Shadow Priest",
+        "totalDamage": 726458024
+      },
+      {
         "name": "Eclipse",
         "server": "FreedomUA",
         "class": "Hunter",
@@ -3922,11 +3957,18 @@
         "totalDamage": 701519403
       },
       {
-        "name": "Maotay",
+        "name": "Hottabuch",
         "server": "FreedomUA",
-        "class": "Priest",
-        "spec": "Shadow Priest",
-        "totalDamage": 678667982
+        "class": "Warrior",
+        "spec": "Fury Warrior",
+        "totalDamage": 698688598
+      },
+      {
+        "name": "Юкку",
+        "server": "FreedomUA",
+        "class": "Druid",
+        "spec": "Balance Druid",
+        "totalDamage": 695954282
       },
       {
         "name": "Roneycoleman",
@@ -3978,20 +4020,6 @@
         "totalDamage": 645765848
       },
       {
-        "name": "Hottabuch",
-        "server": "FreedomUA",
-        "class": "Warrior",
-        "spec": "Fury Warrior",
-        "totalDamage": 645413041
-      },
-      {
-        "name": "Юкку",
-        "server": "FreedomUA",
-        "class": "Druid",
-        "spec": "Balance Druid",
-        "totalDamage": 631085551
-      },
-      {
         "name": "Старийхант",
         "server": "FreedomUA",
         "class": "Hunter",
@@ -4004,6 +4032,13 @@
         "class": "Priest",
         "spec": "Shadow Priest",
         "totalDamage": 600020919
+      },
+      {
+        "name": "Dombrodeus",
+        "server": "FreedomUA",
+        "class": "Death Knight",
+        "spec": "Unholy Death Knight",
+        "totalDamage": 587519977
       },
       {
         "name": "Facelessrog",
@@ -4034,11 +4069,11 @@
         "totalDamage": 575752622
       },
       {
-        "name": "Dombrodeus",
+        "name": "Shtop",
         "server": "FreedomUA",
-        "class": "Death Knight",
-        "spec": "Unholy Death Knight",
-        "totalDamage": 573271564
+        "class": "Warrior",
+        "spec": "Fury Warrior",
+        "totalDamage": 568563058
       },
       {
         "name": "Facelesswar",
@@ -4069,13 +4104,6 @@
         "totalDamage": 519725318
       },
       {
-        "name": "Shtop",
-        "server": "FreedomUA",
-        "class": "Warrior",
-        "spec": "Fury Warrior",
-        "totalDamage": 515984409
-      },
-      {
         "name": "Жасмин",
         "server": "FreedomUA",
         "class": "Paladin",
@@ -4088,6 +4116,13 @@
         "class": "Paladin",
         "spec": "Retribution Paladin",
         "totalDamage": 487515244
+      },
+      {
+        "name": "Stigmata",
+        "server": "FreedomUA",
+        "class": "Mage",
+        "spec": "Fire Mage",
+        "totalDamage": 486078237
       },
       {
         "name": "Moonskye",
@@ -4195,13 +4230,6 @@
         "totalDamage": 433539308
       },
       {
-        "name": "Stigmata",
-        "server": "FreedomUA",
-        "class": "Mage",
-        "spec": "Fire Mage",
-        "totalDamage": 430058857
-      },
-      {
         "name": "Dontshot",
         "server": "FreedomUA",
         "class": "Hunter",
@@ -4286,6 +4314,13 @@
         "totalDamage": 360845432
       },
       {
+        "name": "Злагода",
+        "server": "FreedomUA",
+        "class": "Druid",
+        "spec": "Restoration Druid",
+        "totalDamage": 348410636
+      },
+      {
         "name": "Пернатий",
         "server": "FreedomUA",
         "class": "Druid",
@@ -4314,13 +4349,6 @@
         "totalDamage": 314559745
       },
       {
-        "name": "Злагода",
-        "server": "FreedomUA",
-        "class": "Druid",
-        "spec": "Restoration Druid",
-        "totalDamage": 298930333
-      },
-      {
         "name": "Алканафт",
         "server": "FreedomUA",
         "class": "Death Knight",
@@ -4340,6 +4368,13 @@
         "class": "Priest",
         "spec": "Shadow Priest",
         "totalDamage": 282478681
+      },
+      {
+        "name": "Misslock",
+        "server": "FreedomUA",
+        "class": "Warlock",
+        "spec": "Demonology Warlock",
+        "totalDamage": 280150777
       },
       {
         "name": "Ernesto",
@@ -4440,18 +4475,18 @@
         "totalDamage": 239448297
       },
       {
-        "name": "Misslock",
-        "server": "FreedomUA",
-        "class": "Warlock",
-        "spec": "Demonology Warlock",
-        "totalDamage": 239205830
-      },
-      {
         "name": "Закарпайтус",
         "server": "FreedomUA",
         "class": "Priest",
         "spec": "Shadow Priest",
         "totalDamage": 236172338
+      },
+      {
+        "name": "Hannibal",
+        "server": "FreedomUA",
+        "class": "Death Knight",
+        "spec": "Unholy Death Knight",
+        "totalDamage": 231716015
       },
       {
         "name": "Device",
@@ -4466,13 +4501,6 @@
         "class": "Death Knight",
         "spec": "Unholy Death Knight",
         "totalDamage": 231512203
-      },
-      {
-        "name": "Hannibal",
-        "server": "FreedomUA",
-        "class": "Death Knight",
-        "spec": "Unholy Death Knight",
-        "totalDamage": 230650559
       },
       {
         "name": "Sanya",
@@ -4552,6 +4580,13 @@
         "totalDamage": 188609888
       },
       {
+        "name": "Альвеола",
+        "server": "FreedomUA",
+        "class": "Paladin",
+        "spec": "Retribution Paladin",
+        "totalDamage": 187614558
+      },
+      {
         "name": "Johnnysins",
         "server": "FreedomUA",
         "class": "Death Knight",
@@ -4564,6 +4599,13 @@
         "class": "Hunter",
         "spec": "Survival Hunter",
         "totalDamage": 176663618
+      },
+      {
+        "name": "Maxishere",
+        "server": "FreedomUA",
+        "class": "Shaman",
+        "spec": "Enhancement Shaman",
+        "totalDamage": 174778556
       },
       {
         "name": "Лоугир",
@@ -4636,18 +4678,18 @@
         "totalDamage": 158290814
       },
       {
+        "name": "Рейдан",
+        "server": "FreedomUA",
+        "class": "Death Knight",
+        "spec": "Blood Death Knight",
+        "totalDamage": 158178845
+      },
+      {
         "name": "Linchishe",
         "server": "FreedomUA",
         "class": "Mage",
         "spec": "Fire Mage",
         "totalDamage": 153597736
-      },
-      {
-        "name": "Альвеола",
-        "server": "FreedomUA",
-        "class": "Paladin",
-        "spec": "Retribution Paladin",
-        "totalDamage": 150470779
       },
       {
         "name": "Antropofagus",
@@ -4682,7 +4724,7 @@
         "server": "FreedomUA",
         "class": "Paladin",
         "spec": "Protection Paladin",
-        "totalDamage": 140729956
+        "totalDamage": 141953742
       },
       {
         "name": "Byronkamymy",
@@ -4696,7 +4738,7 @@
         "server": "FreedomUA",
         "class": "Death Knight",
         "spec": "Unholy Death Knight",
-        "totalDamage": 137296459
+        "totalDamage": 139140117
       },
       {
         "name": "Doombro",
@@ -4748,6 +4790,13 @@
         "totalDamage": 132446405
       },
       {
+        "name": "Synthesis",
+        "server": "FreedomUA",
+        "class": "Mage",
+        "spec": "Fire Mage",
+        "totalDamage": 130765104
+      },
+      {
         "name": "Freemaluy",
         "server": "FreedomUA",
         "class": "Paladin",
@@ -4769,25 +4818,11 @@
         "totalDamage": 127940479
       },
       {
-        "name": "Synthesis",
-        "server": "FreedomUA",
-        "class": "Mage",
-        "spec": "Fire Mage",
-        "totalDamage": 127906772
-      },
-      {
         "name": "Magnum",
         "server": "FreedomUA",
         "class": "Rogue",
         "spec": "Combat Rogue",
         "totalDamage": 127418103
-      },
-      {
-        "name": "Maxishere",
-        "server": "FreedomUA",
-        "class": "Shaman",
-        "spec": "Enhancement Shaman",
-        "totalDamage": 127147546
       },
       {
         "name": "Могильник",
@@ -4867,11 +4902,11 @@
         "totalDamage": 107497638
       },
       {
-        "name": "Рейдан",
+        "name": "Золотий",
         "server": "FreedomUA",
-        "class": "Death Knight",
-        "spec": "Blood Death Knight",
-        "totalDamage": 105338086
+        "class": "Rogue",
+        "spec": "Combat Rogue",
+        "totalDamage": 105274875
       },
       {
         "name": "Foxxyy",
@@ -4923,6 +4958,13 @@
         "totalDamage": 93635868
       },
       {
+        "name": "Трайн",
+        "server": "FreedomUA",
+        "class": "Hunter",
+        "spec": "Marksmanship Hunter",
+        "totalDamage": 92498590
+      },
+      {
         "name": "Шатайтус",
         "server": "FreedomUA",
         "class": "Druid",
@@ -4949,6 +4991,13 @@
         "class": "Mage",
         "spec": "Fire Mage",
         "totalDamage": 87938807
+      },
+      {
+        "name": "Linch",
+        "server": "FreedomUA",
+        "class": "Death Knight",
+        "spec": "Unholy Death Knight",
+        "totalDamage": 85600441
       },
       {
         "name": "Падлючка",
@@ -4993,18 +5042,18 @@
         "totalDamage": 76496408
       },
       {
+        "name": "Zmeelowe",
+        "server": "FreedomUA",
+        "class": "Mage",
+        "spec": "Fire Mage",
+        "totalDamage": 74701757
+      },
+      {
         "name": "Мутіпуті",
         "server": "FreedomUA",
         "class": "Rogue",
         "spec": "Assassination Rogue",
         "totalDamage": 73601696
-      },
-      {
-        "name": "Zmeelowe",
-        "server": "FreedomUA",
-        "class": "Mage",
-        "spec": "Fire Mage",
-        "totalDamage": 73022188
       },
       {
         "name": "Чорношкіра",
@@ -5040,13 +5089,6 @@
         "class": "Warlock",
         "spec": "Demonology Warlock",
         "totalDamage": 66792125
-      },
-      {
-        "name": "Золотий",
-        "server": "FreedomUA",
-        "class": "Rogue",
-        "spec": "Combat Rogue",
-        "totalDamage": 65748567
       },
       {
         "name": "Дпсзадс",
@@ -5126,18 +5168,18 @@
         "totalDamage": 51987355
       },
       {
-        "name": "Трайн",
-        "server": "FreedomUA",
-        "class": "Hunter",
-        "spec": "Marksmanship Hunter",
-        "totalDamage": 49934524
-      },
-      {
         "name": "Engeltje",
         "server": "FreedomUA",
         "class": "Priest",
         "spec": "Discipline Priest",
         "totalDamage": 49702152
+      },
+      {
+        "name": "Полінце",
+        "server": "FreedomUA",
+        "class": "Druid",
+        "spec": "Balance Druid",
+        "totalDamage": 48891413
       },
       {
         "name": "Ш'кереберть",
@@ -5152,6 +5194,13 @@
         "class": "Hunter",
         "spec": "Marksmanship Hunter",
         "totalDamage": 45895697
+      },
+      {
+        "name": "Molotok",
+        "server": "FreedomUA",
+        "class": "Paladin",
+        "spec": "Protection Paladin",
+        "totalDamage": 45639089
       },
       {
         "name": "Бадиль",
@@ -5343,13 +5392,6 @@
         "totalDamage": 27334376
       },
       {
-        "name": "Полінце",
-        "server": "FreedomUA",
-        "class": "Druid",
-        "spec": "Balance Druid",
-        "totalDamage": 27303738
-      },
-      {
         "name": "Crawford",
         "server": "FreedomUA",
         "class": "Mage",
@@ -5362,13 +5404,6 @@
         "class": "Rogue",
         "spec": "Combat Rogue",
         "totalDamage": 25317786
-      },
-      {
-        "name": "Linch",
-        "server": "FreedomUA",
-        "class": "Death Knight",
-        "spec": "Unholy Death Knight",
-        "totalDamage": 23605948
       },
       {
         "name": "Sequoia",
@@ -5425,13 +5460,6 @@
         "class": "Priest",
         "spec": "Shadow Priest",
         "totalDamage": 19296395
-      },
-      {
-        "name": "Molotok",
-        "server": "FreedomUA",
-        "class": "Paladin",
-        "spec": "Retribution Paladin",
-        "totalDamage": 18850845
       },
       {
         "name": "Зератул",
@@ -5495,6 +5523,13 @@
         "class": "Priest",
         "spec": "Shadow Priest",
         "totalDamage": 12922427
+      },
+      {
+        "name": "Workout",
+        "server": "FreedomUA",
+        "class": "Priest",
+        "spec": "Shadow Priest",
+        "totalDamage": 12908860
       },
       {
         "name": "Старийшам",
@@ -5656,13 +5691,6 @@
         "class": "Shaman",
         "spec": "Elemental Shaman",
         "totalDamage": 6387490
-      },
-      {
-        "name": "Workout",
-        "server": "FreedomUA",
-        "class": "Priest",
-        "spec": "Shadow Priest",
-        "totalDamage": 6236527
       },
       {
         "name": "Колін",
@@ -5889,6 +5917,13 @@
         "totalDamage": 1820893
       },
       {
+        "name": "Dreadmmonxx",
+        "server": "FreedomUA",
+        "class": "Shaman",
+        "spec": "Enhancement Shaman",
+        "totalDamage": 1705779
+      },
+      {
         "name": "Вавілон",
         "server": "FreedomUA",
         "class": "Druid",
@@ -5936,6 +5971,13 @@
         "class": "Paladin",
         "spec": "Holy Paladin",
         "totalDamage": 1232203
+      },
+      {
+        "name": "Pragmata",
+        "server": "FreedomUA",
+        "class": "Warlock",
+        "spec": "Demonology Warlock",
+        "totalDamage": 1132849
       },
       {
         "name": "Макавей",

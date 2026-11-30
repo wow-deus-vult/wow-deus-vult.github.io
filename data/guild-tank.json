@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T08:03:48.229949+00:00",
-  "totalTanks": 44,
+  "lastUpdated": "2026-11-30T08:07:19.255119+00:00",
+  "totalTanks": 45,
   "rows": [
     {
       "name": "Йдунави",
@@ -40,10 +40,10 @@
       "server": "FreedomUA",
       "class": "Death Knight",
       "spec": "Blood",
-      "totalTaken": 208390550,
+      "totalTaken": 217315903,
       "lichTaken": 43390836,
       "halionTaken": 19284989,
-      "raidCount": 33,
+      "raidCount": 34,
       "guildRank": 4
     },
     {
@@ -333,6 +333,17 @@
       "guildRank": 30
     },
     {
+      "name": "Рейдан",
+      "server": "FreedomUA",
+      "class": "Death Knight",
+      "spec": "Blood",
+      "totalTaken": 5416893,
+      "lichTaken": 0,
+      "halionTaken": 0,
+      "raidCount": 3,
+      "guildRank": 31
+    },
+    {
       "name": "Palm",
       "server": "FreedomUA",
       "class": "Paladin",
@@ -341,7 +352,7 @@
       "lichTaken": 0,
       "halionTaken": 2172075,
       "raidCount": 9,
-      "guildRank": 31
+      "guildRank": 32
     },
     {
       "name": "Hannibal",
@@ -352,17 +363,6 @@
       "lichTaken": 0,
       "halionTaken": 3716610,
       "raidCount": 1,
-      "guildRank": 32
-    },
-    {
-      "name": "Рейдан",
-      "server": "FreedomUA",
-      "class": "Death Knight",
-      "spec": "Blood",
-      "totalTaken": 3165839,
-      "lichTaken": 0,
-      "halionTaken": 0,
-      "raidCount": 2,
       "guildRank": 33
     },
     {
@@ -388,6 +388,17 @@
       "guildRank": 35
     },
     {
+      "name": "Molotok",
+      "server": "FreedomUA",
+      "class": "Paladin",
+      "spec": "Protection",
+      "totalTaken": 2894724,
+      "lichTaken": 0,
+      "halionTaken": 0,
+      "raidCount": 1,
+      "guildRank": 36
+    },
+    {
       "name": "Fistahska",
       "server": "FreedomUA",
       "class": "Paladin",
@@ -396,7 +407,7 @@
       "lichTaken": 0,
       "halionTaken": 992858,
       "raidCount": 1,
-      "guildRank": 36
+      "guildRank": 37
     },
     {
       "name": "Ш'кереберть",
@@ -407,7 +418,7 @@
       "lichTaken": 0,
       "halionTaken": 0,
       "raidCount": 1,
-      "guildRank": 37
+      "guildRank": 38
     },
     {
       "name": "Zarel",
@@ -418,7 +429,7 @@
       "lichTaken": 0,
       "halionTaken": 858,
       "raidCount": 2,
-      "guildRank": 38
+      "guildRank": 39
     },
     {
       "name": "Sanya",
@@ -429,7 +440,7 @@
       "lichTaken": 0,
       "halionTaken": 0,
       "raidCount": 1,
-      "guildRank": 39
+      "guildRank": 40
     },
     {
       "name": "Freemaluy",
@@ -440,7 +451,7 @@
       "lichTaken": 612315,
       "halionTaken": 0,
       "raidCount": 1,
-      "guildRank": 40
+      "guildRank": 41
     },
     {
       "name": "Pedrofil",
@@ -451,7 +462,7 @@
       "lichTaken": 0,
       "halionTaken": 304474,
       "raidCount": 1,
-      "guildRank": 41
+      "guildRank": 42
     },
     {
       "name": "Arahiska",
@@ -462,7 +473,7 @@
       "lichTaken": 0,
       "halionTaken": 0,
       "raidCount": 1,
-      "guildRank": 42
+      "guildRank": 43
     },
     {
       "name": "Sweden",
@@ -473,7 +484,7 @@
       "lichTaken": 0,
       "halionTaken": 0,
       "raidCount": 1,
-      "guildRank": 43
+      "guildRank": 44
     },
     {
       "name": "Могильник",
@@ -484,7 +495,7 @@
       "lichTaken": 0,
       "halionTaken": 0,
       "raidCount": 1,
-      "guildRank": 44
+      "guildRank": 45
     }
   ]
 }
