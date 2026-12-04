@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T05:00:37.811552+00:00",
-  "totalRaids": 299,
+  "generated": "2026-12-04T08:05:42.277771+00:00",
+  "totalRaids": 300,
   "raids": [
     {
       "raidUrl": "https://uwu-logs.xyz/reports/25-12-03--20-44--Bonem--FreedomUA/",
@@ -51137,6 +51137,23 @@
           "indestructiblePotion": 0
         }
       ]
+    },
+    {
+      "raidUrl": "https://uwu-logs.xyz/reports/26-12-04--00-00--Зорекрила--FreedomUA/",
+      "consumablesUrl": "https://uwu-logs.xyz/reports/26-12-04--00-00--Зорекрила--FreedomUA/consumables/",
+      "date": "2026-12-04",
+      "uploader": "Зорекрила",
+      "players": [
+        {
+          "name": "Зорекрила",
+          "total": 18,
+          "potionOfSpeed": 15,
+          "potionOfWildMagic": 3,
+          "insaneStrength": 0,
+          "flameCap": 0,
+          "indestructiblePotion": 0
+        }
+      ]
     }
   ],
   "honorBoard": [
@@ -53495,6 +53512,17 @@
       "avgPerRaid": 5.87
     },
     {
+      "name": "Зорекрила",
+      "raids": 30,
+      "totalPotions": 174,
+      "potionOfSpeed": 44,
+      "potionOfWildMagic": 129,
+      "insaneStrength": 0,
+      "flameCap": 1,
+      "indestructiblePotion": 0,
+      "avgPerRaid": 5.8
+    },
+    {
       "name": "Sweden",
       "raids": 52,
       "totalPotions": 291,
@@ -53570,17 +53598,6 @@
       "flameCap": 0,
       "indestructiblePotion": 221,
       "avgPerRaid": 5.39
-    },
-    {
-      "name": "Зорекрила",
-      "raids": 29,
-      "totalPotions": 156,
-      "potionOfSpeed": 29,
-      "potionOfWildMagic": 126,
-      "insaneStrength": 0,
-      "flameCap": 1,
-      "indestructiblePotion": 0,
-      "avgPerRaid": 5.38
     },
     {
       "name": "Kikdrum",
