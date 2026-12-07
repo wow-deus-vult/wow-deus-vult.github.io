@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06",
-  "totalRaids": 378,
-  "totalTimeSeconds": 2073239,
-  "totalTimeHours": 575.9,
-  "totalTimeDays": 24.0,
+  "updated": "2026-12-07",
+  "totalRaids": 380,
+  "totalTimeSeconds": 2096069,
+  "totalTimeHours": 582.2,
+  "totalTimeDays": 24.3,
   "maxSaurfangDps": 517122.8,
-  "avgSaurfangDpsCurrentSeason": 391145.5,
+  "avgSaurfangDpsCurrentSeason": 395695.1,
   "saurfangKills": [
     {
       "logId": "25-12-03--20-44--Bonem--FreedomUA",
@@ -676,6 +676,11 @@
       "logId": "26-12-04--00-00--Зорекрила--FreedomUA",
       "date": "2026-12-04",
       "dps": 361655.0
+    },
+    {
+      "logId": "26-12-06--20-13--Капуста--FreedomUA",
+      "date": "2026-12-06",
+      "dps": 486686.3
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T12:51:44.981513+00:00",
+  "lastUpdated": "2026-12-07T08:06:55.555754+00:00",
   "bossOrder": [
     "Lord Marrowgar",
     "Lady Deathwhisper",
@@ -1554,6 +1554,32 @@
       "guildRank": 59
     },
     {
+      "name": "Workout",
+      "server": "FreedomUA",
+      "class": "Priest",
+      "spec": "Discipline",
+      "avgHps": 8145.5,
+      "bossCount": 11,
+      "bosses": {
+        "Lord Marrowgar": 7401.9,
+        "Lady Deathwhisper": 8850.7,
+        "Deathbringer Saurfang": 6024.0,
+        "Festergut": 9798.2,
+        "Rotface": 10513.3,
+        "Professor Putricide": 9809.2,
+        "Blood Prince Council": 7410.9,
+        "Blood-Queen Lana'thel": 11504.4,
+        "Sindragosa": 5279.3,
+        "The Lich King": 9283.2,
+        "Valithria Dreamwalker": 3725.4,
+        "Halion": 0,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0
+      },
+      "guildRank": 60
+    },
+    {
       "name": "Вавілон",
       "server": "FreedomUA",
       "class": "Druid",
@@ -1577,7 +1603,7 @@
         "General Zarithrian": 0,
         "Baltharus the Warborn": 0
       },
-      "guildRank": 60
+      "guildRank": 61
     },
     {
       "name": "Powwderr",
@@ -1603,7 +1629,7 @@
         "General Zarithrian": 0,
         "Baltharus the Warborn": 0
       },
-      "guildRank": 61
+      "guildRank": 62
     },
     {
       "name": "Naturalist",
@@ -1629,7 +1655,7 @@
         "General Zarithrian": 0,
         "Baltharus the Warborn": 0
       },
-      "guildRank": 62
+      "guildRank": 63
     },
     {
       "name": "Breylsford",
@@ -1655,7 +1681,7 @@
         "General Zarithrian": 0,
         "Baltharus the Warborn": 0
       },
-      "guildRank": 63
+      "guildRank": 64
     },
     {
       "name": "Amaterasuqb",
@@ -1676,32 +1702,6 @@
         "Sindragosa": 10269.9,
         "The Lich King": 6903.0,
         "Valithria Dreamwalker": 15150.1,
-        "Halion": 0,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0
-      },
-      "guildRank": 64
-    },
-    {
-      "name": "Workout",
-      "server": "FreedomUA",
-      "class": "Priest",
-      "spec": "Discipline",
-      "avgHps": 7841.5,
-      "bossCount": 10,
-      "bosses": {
-        "Lord Marrowgar": 7401.9,
-        "Lady Deathwhisper": 6948.2,
-        "Deathbringer Saurfang": 6024.0,
-        "Festergut": 9798.2,
-        "Rotface": 10513.3,
-        "Professor Putricide": 9809.2,
-        "Blood Prince Council": 7410.9,
-        "Blood-Queen Lana'thel": 11504.4,
-        "Sindragosa": 5279.3,
-        "The Lich King": 0,
-        "Valithria Dreamwalker": 3725.4,
         "Halion": 0,
         "Saviana Ragefire": 0,
         "General Zarithrian": 0,
@@ -2104,7 +2104,7 @@
       "server": "FreedomUA",
       "class": "Priest",
       "spec": "Discipline",
-      "avgHps": 3239.6,
+      "avgHps": 3239.7,
       "bossCount": 4,
       "bosses": {
         "Lord Marrowgar": 0,
