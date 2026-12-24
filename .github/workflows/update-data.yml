@@ -1,11 +1,24 @@
 name: Update Guild Data
 on:
   schedule:
-    - cron: '0 4 * * *'
+    - cron: '0 4 * * *'      # 06:00 Київ узимку / 07:00 улітку
   workflow_dispatch:
+
+# два прогони одночасно посварились би на git push
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PYTHONIOENCODING: utf-8
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -15,33 +28,76 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: pip
+          cache-dependency-path: .github/workflows/update-data.yml
       - name: Install dependencies
         run: pip install requests beautifulsoup4
-      - name: Run DPS collector
+
+      # ── Freedom Logs: один запит, кілька секунд — першим, щоб не чекав uwu
+      - name: Freedom collector
+        id: freedom
         continue-on-error: true
+        timeout-minutes: 10
+        run: python fetch_freedom.py
+
+      # ── Uwu Logs
+      - name: DPS collector
+        id: dps
+        continue-on-error: true
+        timeout-minutes: 60
         run: python fetch_guild_data.py
-      - name: Run Heal collector
+      - name: Heal collector
+        id: heal
         continue-on-error: true
+        timeout-minutes: 60
         run: python fetch_heal_data.py
-      - name: Run Potion collector
+      - name: Total Damage collector (builds duplicate_logs_map)
+        id: total
         continue-on-error: true
-        run: python fetch_potion_data.py
-      - name: Run Total Damage collector
-        continue-on-error: true
+        timeout-minutes: 60
         run: python fetch_total_damage.py
-      - name: Run Guild Stats collector
+      - name: Potion collector
+        id: potion
         continue-on-error: true
+        timeout-minutes: 40
+        run: python fetch_potion_data.py
+      - name: Guild Stats collector
+        id: gstats
+        continue-on-error: true
+        timeout-minutes: 30
         run: python fetch_guild_stats.py
-      - name: Run Raid Stats collector
+      - name: Raid Stats collector
+        id: rstats
         continue-on-error: true
+        timeout-minutes: 30
         run: python fetch_raid_stats.py
+      - name: Tank collector
+        id: tank
+        continue-on-error: true
+        timeout-minutes: 60
+        run: python fetch_tank_data.py
+
+      - name: Validate JSON
+        id: validate
+        run: python validate_json.py
+
+      - name: Discord report
+        if: always()
+        env:
+          STEP_RESULTS: >-
+            Freedom=${{ steps.freedom.outcome }};DPS=${{ steps.dps.outcome }};Heal=${{ steps.heal.outcome }};Total Damage=${{ steps.total.outcome }};Зілля=${{ steps.potion.outcome }};Guild Stats=${{ steps.gstats.outcome }};Raid Stats=${{ steps.rstats.outcome }};Tank=${{ steps.tank.outcome }};Перевірка JSON=${{ steps.validate.outcome }}
+        run: python notify_update.py
+
       - name: Commit and push
+        if: steps.validate.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git stash --include-untracked
-          git pull --rebase origin master
-          git stash pop
-          git add data/guild-data.json data/guild-heal.json data/potion-stats.json data/total-damage.json data/guild-stats.json data/raid-stats.json data/pending_total_damage.json data/pending_potion.json data/pending_guild_stats.json data/pending_raid_stats.json data/potion-stats_cache.json data/total-damage_cache.json data/guild-stats_cache.json data/raid-stats_cache.json
-          git diff --staged --quiet || git commit -m "Auto-update guild data $(date -u '+%Y-%m-%d')"
-          git push origin master
+          git add data/*.json data/freedom/*.json
+          git diff --staged --quiet && { echo "без змін"; exit 0; }
+          git commit -m "Auto-update guild data $(date -u '+%Y-%m-%d')"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin master && git push origin master && exit 0
+            sleep 10
+          done
+          exit 1

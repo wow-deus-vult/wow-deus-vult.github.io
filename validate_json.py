@@ -22,10 +22,16 @@ REQUIRED = {
     "raid-stats.json":    lambda d: d.get("totalRaids", 0) > 0,
 }
 
+# Freedom (data/freedom/) -- ті самі файли й ті самі перевірки.
+# fetch_freedom.py не переписує їх, коли експорт не прийшов, тож тут вони
+# або вчорашні, або свіжі -- але завжди мають бути цілими.
+CHECKS = dict(REQUIRED)
+CHECKS.update({os.path.join("freedom", k): v for k, v in REQUIRED.items()})
+
 errors = []
 warnings = []
 
-for filename, check_fn in REQUIRED.items():
+for filename, check_fn in CHECKS.items():
     path = os.path.join(DATA_DIR, filename)
 
     # Файл існує?
@@ -62,7 +68,7 @@ for filename, check_fn in REQUIRED.items():
             age_hours = (datetime.now(timezone.utc) - updated).total_seconds() / 3600
             if age_hours > 48:
                 warnings.append(f"STALE ({age_hours:.0f}h): {filename}")
-        except Exception:
+        except (ValueError, TypeError):
             pass
 
     print(f"OK: {filename}")

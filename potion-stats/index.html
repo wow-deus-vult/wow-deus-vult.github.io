@@ -126,6 +126,8 @@
   }
 
 </style>
+<style>:root { --page-w:1400px; }</style>
+<link rel="stylesheet" href="../assets/dv.css">
 </head>
 <body>
 
@@ -151,6 +153,7 @@
   <div class="updated-at" id="updatedAt"></div>
 </div>
 
+<div class="src-bar" id="srcBar"></div>
 <div class="stats-bar" id="statsBar" style="display:none">
   <div class="stat">Рейдів: <strong id="statRaids">—</strong></div>
   <div class="stat">Гравців: <strong id="statPlayers">—</strong></div>
@@ -179,9 +182,8 @@
 
 <footer>© Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank">Freedom WoW</a></footer>
 
+<script src="../assets/dv.js"></script>
 <script>
-const DATA_URL = '../data/potion-stats.json';
-const GUILD_DATA_URL = '../data/guild-data.json';
 
 const CLASS_COLORS = {
   'Death Knight': 'cls-Death-Knight',
@@ -196,7 +198,7 @@ const CLASS_COLORS = {
   'Warrior':      'cls-Warrior',
 };
 
-const playerClass = {};
+let playerClass = {};
 
 let allRows = [];
 let sortCol = 'avgPerRaid';
@@ -215,31 +217,28 @@ function numCell(v) {
   return v;
 }
 
-async function loadData() {
+async function loadData(src) {
+  const loading = document.getElementById('loading');
+  loading.style.display = ''; loading.innerHTML = '<div class="loading-spinner"></div><div>Завантаження…</div>';
+  document.getElementById('rankTable').style.display = 'none';
   try {
-    const [res, guildRes] = await Promise.all([fetch(DATA_URL), fetch(GUILD_DATA_URL)]);
-    const data = await res.json();
-    const guildData = await guildRes.json();
-    (guildData.rows || []).forEach(r => {
-      if (!playerClass[r.name]) playerClass[r.name] = r.class;
-    });
+    const [data, guildData] = await Promise.all([
+      DV.loadJson('potion-stats.json', src),
+      DV.loadJson('guild-data.json', src).catch(() => ({ rows: [] })),
+    ]);
+    if (src !== DV.source()) return;
+    playerClass = {};
+    (guildData.rows || []).forEach(r => { if (!playerClass[r.name]) playerClass[r.name] = r.class; });
     allRows = data.honorBoard || [];
-
-    if (data.generated) {
-      const d = new Date(data.generated);
-      document.getElementById('updatedAt').textContent =
-        'Оновлено: ' + d.toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
-    }
-
+    document.getElementById('updatedAt').textContent = DV.updatedText(data.generated);
     document.getElementById('statRaids').textContent = data.totalRaids || 0;
     document.getElementById('statPlayers').textContent = allRows.length;
     document.getElementById('statsBar').style.display = '';
-    document.getElementById('loading').style.display = 'none';
+    loading.style.display = 'none';
     document.getElementById('rankTable').style.display = '';
-
     render();
-  } catch(e) {
-    document.getElementById('loading').innerHTML = '<p style="color:var(--danger)">Помилка завантаження даних</p>';
+  } catch (e) {
+    loading.innerHTML = '<p style="color:var(--danger)">Помилка завантаження даних (' + DV.esc(DV.SOURCES[src]) + ')</p>';
   }
 }
 
@@ -260,7 +259,7 @@ function render() {
 
     tr.innerHTML = `
       <td>${idx + 1}</td>
-      <td><span class="player-name ${CLASS_COLORS[playerClass[row.name]] || ''}">${row.name}</span></td>
+      <td><span class="player-name ${CLASS_COLORS[playerClass[row.name]] || ''}">${DV.esc(row.name)}</span></td>
       <td class="num"><span class="avg-badge" style="color:${col}">${avg.toFixed(2)}</span></td>
       <td class="num">${row.raids}</td>
       <td class="num">${row.totalPotions || 0}</td>
@@ -293,27 +292,11 @@ document.querySelectorAll('thead th[data-col]').forEach(th => {
   });
 });
 
-loadData();
+DV.mountSwitch(document.getElementById('srcBar'), loadData);
+loadData(DV.source());
 </script>
 
-<script>
-(function(){
-  var t = document.querySelector('.nav-toggle');
-  var l = document.querySelector('.nav-links');
-  if (!t || !l) return;
-  var ov = document.createElement('div');
-  ov.className = 'nav-overlay';
-  document.body.appendChild(ov);
-  function close(){ l.classList.remove('open'); ov.classList.remove('show'); }
-  function toggle(){
-    var open = l.classList.toggle('open');
-    ov.classList.toggle('show', open);
-  }
-  t.addEventListener('click', toggle);
-  ov.addEventListener('click', close);
-  l.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', close); });
-})();
-</script>
+
 
 </body>
 </html>

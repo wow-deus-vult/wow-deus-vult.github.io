@@ -45,21 +45,6 @@
   .results-info { margin-left:auto; font-size:12px; color:var(--text-muted); align-self:center; }
   .results-info strong { color:var(--accent); font-size:14px; }
 
-  .champion-card { max-width:1600px; margin:0 auto; padding:0 24px 28px;
-    display:none; align-items:center; gap:28px; }
-  .champion-card.visible { display:flex; }
-  #champion-cat { border-radius:14px; background:rgba(13,18,27,.7);
-    border:1px solid rgba(255,124,10,.22); flex-shrink:0; width:200px; height:165px; }
-  .champion-info .champ-eyebrow { font-family:'Exo 2',sans-serif; font-size:10px; font-weight:700;
-    letter-spacing:.22em; text-transform:uppercase; color:var(--accent-dim); margin-bottom:6px; }
-  .champion-info .champ-name { font-family:'Exo 2',sans-serif; font-size:30px; font-weight:900;
-    color:#ff7c0a; text-shadow:0 0 24px rgba(255,124,10,.4); line-height:1; margin-bottom:4px; }
-  .champion-info .champ-class { font-size:13px; color:var(--text-muted); margin-bottom:10px; }
-  .champion-info .champ-score { font-size:12px; color:var(--text-faint); }
-  .champion-info .champ-score span { color:#ffd96b; font-family:'Exo 2',sans-serif;
-    font-size:22px; font-weight:800; margin-left:6px; }
-  @media (max-width:640px) { .champion-card { gap:16px; }
-    #champion-cat { width:140px; height:120px; } }
 
   .table-wrap { max-width:1600px; margin:0 auto; padding:0 24px 48px; overflow-x:auto; }
   table { width:100%; border-collapse:collapse; font-size:13px; }
@@ -169,6 +154,7 @@
   }
 
 </style>
+<link rel="stylesheet" href="../assets/dv.css">
 </head>
 <body>
 
@@ -194,14 +180,11 @@
   <div class="updated-at" id="updatedAt"></div>
 </div>
 
-<div class="champion-card" id="championCard">
-  <iframe id="champion-cat" src="../cat-3d.html" title="Перелітак Калабані" loading="lazy" style="border:0;display:block;"></iframe>
-  <div class="champion-info">
-    <div class="champ-eyebrow">Топ ДПС гільдії</div>
-    <div class="champ-name" id="champName">—</div>
-    <div class="champ-class" id="champClass">—</div>
-    <div class="champ-score">Score<span id="champScore">—</span></div>
-  </div>
+<div class="src-bar" id="srcBar"></div>
+
+<div class="top5">
+  <div class="top5-head"><span class="top5-title">Топ-5 DPS гільдії</span></div>
+  <div class="top5-grid" id="top5"></div>
 </div>
 
 <div class="controls">
@@ -226,18 +209,14 @@
 
 <footer>© Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank">Freedom WoW</a></footer>
 
+<script src="../assets/dv.js"></script>
 <script>
-const DATA_URL = '../data/guild-data.json';
-
 const ICC_BOSSES = [
   'Lord Marrowgar','Lady Deathwhisper','Deathbringer Saurfang',
   'Festergut','Rotface','Professor Putricide','Blood Prince Council',
   "Blood-Queen Lana'thel",'Sindragosa','The Lich King',
 ];
-const RS_BOSSES = [
-  'Halion','Saviana Ragefire','General Zarithrian','Baltharus the Warborn',
-];
-
+const RS_BOSSES = ['Halion','Saviana Ragefire','General Zarithrian','Baltharus the Warborn'];
 const BOSS_LABELS = {
   'Lord Marrowgar':'Marrowgar','Lady Deathwhisper':'Deathwhisper',
   'Deathbringer Saurfang':'Saurfang','Festergut':'Festergut',
@@ -248,10 +227,10 @@ const BOSS_LABELS = {
   'General Zarithrian':'Zarithrian','Baltharus the Warborn':'Baltharus',
 };
 
-let allRows = [], classes = [], specsByClass = {};
-
+let allRows = [], specsByClass = {};
 const classSelect = document.getElementById('classSelect');
 const specSelect  = document.getElementById('specSelect');
+const esc = DV.esc;
 
 function scoreColor(s) {
   if (s >= 95) return '#ffd96b';
@@ -261,188 +240,97 @@ function scoreColor(s) {
   return '#7c8aa0';
 }
 
-async function loadData() {
+function fillSelect(sel, values, allLabel, keep) {
+  sel.innerHTML = '';
+  const o0 = document.createElement('option'); o0.value = ''; o0.textContent = allLabel; sel.appendChild(o0);
+  values.forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = v; sel.appendChild(o); });
+  sel.value = values.includes(keep) ? keep : '';
+}
+
+async function loadData(src) {
+  const loading = document.getElementById('loading'), table = document.getElementById('rankTable');
+  loading.style.display = ''; loading.innerHTML = '<div class="loading-spinner"></div><div>Завантаження…</div>';
+  table.style.display = 'none';
   try {
-    const res  = await fetch(DATA_URL);
-    const data = await res.json();
-    allRows      = data.rows || [];
-    classes      = data.classes || [];
+    const data = await DV.loadJson('guild-data.json', src);
+    if (src !== DV.source()) return;              // поки вантажилось, перемкнули
+    allRows = data.rows || [];
     specsByClass = data.specsByClass || {};
+    document.getElementById('updatedAt').textContent = DV.updatedText(data.lastUpdated);
+    fillSelect(classSelect, data.classes || Object.keys(specsByClass), 'Всі класи', classSelect.value);
+    fillSelect(specSelect, specsByClass[classSelect.value] || [], 'Всі спеки', specSelect.value);
 
-    if (data.lastUpdated) {
-      const d = new Date(data.lastUpdated);
-      document.getElementById('updatedAt').textContent =
-        'Оновлено: ' + d.toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
-    }
-
-    classes.forEach(cls => {
-      const o = document.createElement('option');
-      o.value = cls; o.textContent = cls;
-      classSelect.appendChild(o);
+    // топ-5: кращий спек кожного гравця, щоб одна людина не займала два місця
+    const seen = new Set(), top = [];
+    [...allRows].sort((a,b) => (b.overallScore||0) - (a.overallScore||0)).forEach(r => {
+      if (seen.has(r.name) || top.length >= 5) return;
+      seen.add(r.name);
+      top.push({ name: r.name, cls: r.class, spec: r.spec,
+        value: (r.overallScore || 0).toFixed(2), label: 'Score',
+        sub: r.overallRank ? 'Server Rank #' + r.overallRank : '' });
     });
+    DV.top5(document.getElementById('top5'), top);
 
-    if (allRows.length > 0) {
-      const top = allRows[0];
-      document.getElementById('champName').textContent  = top.name;
-      document.getElementById('champClass').textContent = top.class + ' · ' + top.spec;
-      document.getElementById('champScore').textContent = top.overallScore || '—';
-      document.getElementById('championCard').classList.add('visible');
-    }
-
-    buildHeader();
     render();
-    document.getElementById('loading').style.display = 'none';
-    document.getElementById('rankTable').style.display = '';
-  } catch(e) {
-    document.getElementById('loading').innerHTML = '<p style="color:var(--danger)">Помилка завантаження даних</p>';
+    loading.style.display = 'none';
+    table.style.display = '';
+  } catch (e) {
+    loading.innerHTML = '<p style="color:var(--danger)">Помилка завантаження даних (' + esc(DV.SOURCES[src]) + ')</p>';
   }
 }
 
 classSelect.addEventListener('change', () => {
-  const cls = classSelect.value;
-  specSelect.innerHTML = '<option value="">Всі спеки</option>';
-  if (cls && specsByClass[cls]) {
-    specsByClass[cls].forEach(sp => {
-      const o = document.createElement('option');
-      o.value = sp; o.textContent = sp;
-      specSelect.appendChild(o);
-    });
-  }
+  fillSelect(specSelect, specsByClass[classSelect.value] || [], 'Всі спеки', '');
   render();
 });
 specSelect.addEventListener('change', render);
 
 function buildHeader() {
   const thead = document.getElementById('tableHead');
-
-  const tr1 = document.createElement('tr');
-  tr1.className = 'group-row';
+  const tr1 = document.createElement('tr'); tr1.className = 'group-row';
   for (let i = 0; i < 7; i++) tr1.appendChild(document.createElement('th'));
-
-  const thIcc = document.createElement('th');
-  thIcc.colSpan = ICC_BOSSES.length;
-  thIcc.className = 'g-icc';
-  thIcc.textContent = 'ICECROWN CITADEL';
-  tr1.appendChild(thIcc);
-
-  const thRs = document.createElement('th');
-  thRs.colSpan = RS_BOSSES.length;
-  thRs.className = 'g-rs';
-  thRs.textContent = 'RUBY SANCTUM';
-  tr1.appendChild(thRs);
-
+  const thIcc = document.createElement('th'); thIcc.colSpan = ICC_BOSSES.length; thIcc.className = 'g-icc'; thIcc.textContent = 'ICECROWN CITADEL'; tr1.appendChild(thIcc);
+  const thRs = document.createElement('th'); thRs.colSpan = RS_BOSSES.length; thRs.className = 'g-rs'; thRs.textContent = 'RUBY SANCTUM'; tr1.appendChild(thRs);
   thead.appendChild(tr1);
-
-  const tr2 = document.createElement('tr');
-  tr2.className = 'col-row';
-
+  const tr2 = document.createElement('tr'); tr2.className = 'col-row';
   ['#','Гравець','Клас / Спек','Guild Rank','Server Rank','Score','Last update'].forEach(t => {
-    const th = document.createElement('th');
-    th.textContent = t;
-    tr2.appendChild(th);
+    const th = document.createElement('th'); th.textContent = t; tr2.appendChild(th);
   });
-
-  ICC_BOSSES.forEach(boss => {
-    const th = document.createElement('th');
-    th.className = 'boss-icc';
-    th.textContent = BOSS_LABELS[boss] || boss;
-    tr2.appendChild(th);
-  });
-  RS_BOSSES.forEach(boss => {
-    const th = document.createElement('th');
-    th.className = 'boss-rs';
-    th.textContent = BOSS_LABELS[boss] || boss;
-    tr2.appendChild(th);
-  });
-
+  ICC_BOSSES.forEach(b => { const th = document.createElement('th'); th.className = 'boss-icc'; th.textContent = BOSS_LABELS[b] || b; tr2.appendChild(th); });
+  RS_BOSSES.forEach(b => { const th = document.createElement('th'); th.className = 'boss-rs'; th.textContent = BOSS_LABELS[b] || b; tr2.appendChild(th); });
   thead.appendChild(tr2);
 }
 
 function render() {
-  const cls  = classSelect.value;
-  const spec = specSelect.value;
+  const cls = classSelect.value, spec = specSelect.value;
+  const rows = allRows.filter(r => (!cls || r.class === cls) && (!spec || r.spec === spec))
+    .sort((a,b) => (b.overallScore||0) - (a.overallScore||0));
+  document.getElementById('resultsInfo').innerHTML = `Знайдено: <strong>${rows.length}</strong>`;
 
-  let rows = allRows.filter(r => {
-    if (cls  && r.class !== cls)  return false;
-    if (spec && r.spec  !== spec) return false;
-    return true;
-  }).sort((a,b) => (b.overallScore||0) - (a.overallScore||0));
-
-  document.getElementById('resultsInfo').innerHTML =
-    `Знайдено: <strong>${rows.length}</strong>`;
-
-  const tbody = document.getElementById('tableBody');
-  tbody.innerHTML = '';
-
-  rows.forEach((row, idx) => {
-    const guildRank  = idx + 1;
-    const serverRank = row.overallRank || 9999;
-    const tr = document.createElement('tr');
-
-    addTd(tr, guildRank, 'text-align:center;color:var(--text-faint);font-size:11px');
-
-    const clsKey = row.class.replace(/ /g, '-');
-    addTd(tr, `<span class="player-name cls-${clsKey}">${row.name}</span>`);
-    addTd(tr, `<span class="cls-${clsKey}" style="font-weight:700">${row.class}</span> <span class="spec-badge">${row.spec}</span>`);
-    addTd(tr, `<span class="rank-badge rank-guild">#${guildRank}</span>`);
-
-    const srCls = serverRank <= 10 ? 'rank-top10' : serverRank <= 50 ? 'rank-top50' : 'rank-other';
-    addTd(tr, `<span class="rank-badge ${srCls}">#${serverRank}</span>`);
-
-    const sc  = row.overallScore || 0;
-    addTd(tr, `<span class="score-val" style="color:${scoreColor(sc)};font-weight:700">${sc.toFixed(2)}</span>`);
-
-    const d = row.lastLogDate || '';
-    const dateDisp = d ? d.split('-').reverse().join('.') : '—';
-    addTd(tr, `<span style="color:var(--text-muted);font-size:12px;white-space:nowrap">${dateDisp}</span>`);
-
-    ICC_BOSSES.forEach(boss => {
-      const val = row.bosses?.[boss] || 0;
-      const td  = document.createElement('td');
-      td.className = 'boss-icc' + (val > 0 ? '' : ' boss-zero');
-      td.textContent = val > 0 ? Math.round(val).toLocaleString('uk-UA') : '—';
-      tr.appendChild(td);
-    });
-    RS_BOSSES.forEach(boss => {
-      const val = row.bosses?.[boss] || 0;
-      const td  = document.createElement('td');
-      td.className = 'boss-rs' + (val > 0 ? '' : ' boss-zero');
-      td.textContent = val > 0 ? Math.round(val).toLocaleString('uk-UA') : '—';
-      tr.appendChild(td);
-    });
-
-    tbody.appendChild(tr);
-  });
+  // один innerHTML замість тисяч appendChild — таблиця на 300 рядків малюється миттєво
+  const html = rows.map((row, idx) => {
+    const guildRank = idx + 1;
+    const serverRank = row.overallRank;
+    const k = DV.clsKey(row.class);
+    const srCls = !serverRank ? 'rank-other' : serverRank <= 10 ? 'rank-top10' : serverRank <= 50 ? 'rank-top50' : 'rank-other';
+    const sc = row.overallScore || 0;
+    let h = `<td style="text-align:center;color:var(--text-faint);font-size:11px">${guildRank}</td>` +
+      `<td><span class="player-name cls-${k}">${esc(row.name)}</span></td>` +
+      `<td><span class="cls-${k}" style="font-weight:700">${esc(row.class)}</span> <span class="spec-badge">${esc(row.spec)}</span></td>` +
+      `<td><span class="rank-badge rank-guild">#${guildRank}</span></td>` +
+      `<td><span class="rank-badge ${srCls}">${serverRank ? '#' + serverRank : '—'}</span></td>` +
+      `<td><span class="score-val" style="color:${scoreColor(sc)}">${sc.toFixed(2)}</span></td>` +
+      `<td><span style="color:var(--text-muted);font-size:12px">${DV.fmtDate(row.lastLogDate)}</span></td>`;
+    ICC_BOSSES.forEach(b => { const v = row.bosses?.[b] || 0; h += `<td class="boss-icc${v > 0 ? '' : ' boss-zero'}">${DV.fmtInt(v)}</td>`; });
+    RS_BOSSES.forEach(b => { const v = row.bosses?.[b] || 0; h += `<td class="boss-rs${v > 0 ? '' : ' boss-zero'}">${DV.fmtInt(v)}</td>`; });
+    return '<tr>' + h + '</tr>';
+  }).join('');
+  document.getElementById('tableBody').innerHTML = html;
 }
 
-function addTd(tr, html, style) {
-  const td = document.createElement('td');
-  if (style) td.style.cssText = style;
-  td.innerHTML = String(html);
-  tr.appendChild(td);
-}
-
-loadData();
-</script>
-
-
-<script>
-(function(){
-  var t = document.querySelector('.nav-toggle');
-  var l = document.querySelector('.nav-links');
-  if (!t || !l) return;
-  var ov = document.createElement('div');
-  ov.className = 'nav-overlay';
-  document.body.appendChild(ov);
-  function close(){ l.classList.remove('open'); ov.classList.remove('show'); }
-  function toggle(){
-    var open = l.classList.toggle('open');
-    ov.classList.toggle('show', open);
-  }
-  t.addEventListener('click', toggle);
-  ov.addEventListener('click', close);
-  l.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', close); });
-})();
+buildHeader();
+DV.mountSwitch(document.getElementById('srcBar'), loadData);
+loadData(DV.source());
 </script>
 
 </body>

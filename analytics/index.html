@@ -131,6 +131,8 @@
   }
 
 </style>
+<style>:root { --page-w:1180px; }</style>
+<link rel="stylesheet" href="../assets/dv.css">
 </head>
 <body>
 
@@ -156,6 +158,7 @@
   <div class="updated" id="updated"></div>
 </div>
 
+<div class="src-bar" id="srcBar"></div>
 <div class="jump">
   <a href="#top3">Топ-3 по спеку</a>
   <a href="#top50">Топ-50 сервера</a>
@@ -202,8 +205,8 @@
 
 <footer>© Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank">Freedom WoW</a></footer>
 
+<script src="../assets/dv.js"></script>
 <script>
-const DATA_URL = '../data/guild-data.json';
 
 const CLASS_COLORS = {
   'Death Knight': '#c41e3a',
@@ -227,14 +230,18 @@ Chart.defaults.color = TICK;
 Chart.defaults.borderColor = GRID;
 Chart.defaults.font.family = 'Manrope';
 
+const CHARTS = {};
 function makeChart(id, config) {
+  if (CHARTS[id]) CHARTS[id].destroy();      // перемикання джерела малює заново
   const ctx = document.getElementById(id).getContext('2d');
-  return new Chart(ctx, config);
+  return (CHARTS[id] = new Chart(ctx, config));
 }
 
-async function loadAndRender() {
-  const res  = await fetch(DATA_URL);
-  const data = await res.json();
+async function loadAndRender(src) {
+  document.getElementById('loading').style.display = '';
+  document.getElementById('loading').innerHTML = '<div class="loading-spinner"></div><div>Завантаження…</div>';
+  const data = await DV.loadJson('guild-data.json', src);
+  if (src !== DV.source()) return;
   const rows = data.rows || [];
 
   // Фільтруємо хіл і танк спеки — в аналітиці тільки DPS
@@ -246,7 +253,11 @@ async function loadAndRender() {
     if (TANK_SPECS.has(r.spec) && TANK_CLASSES.has(r.class)) return false;
     return true;
   }
-  const dpsRows = rows.filter(isDpsRow);
+  // Freedom: танк-бої вже відсічено в експорті, а Blood там — це blood_dps
+  // (Рейдан, №1 DPS гільдії), тож фільтр за назвою спеку викинув би його
+  const dpsRows = data.source === 'freedom'
+    ? rows.filter(r => !HEAL_SPECS.has(r.spec)) : rows.filter(isDpsRow);
+  for (const k in SPEC_CLASS) delete SPEC_CLASS[k];
 
   dpsRows.forEach(r => { SPEC_CLASS[r.spec] = r.class; });
 
@@ -259,11 +270,7 @@ async function loadAndRender() {
   });
   const bestRows = Object.values(bestByPlayer);
 
-  if (data.lastUpdated) {
-    const d = new Date(data.lastUpdated);
-    document.getElementById('updated').textContent =
-      'Оновлено: ' + d.toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
-  }
+  document.getElementById('updated').textContent = DV.updatedText(data.lastUpdated);
 
   document.getElementById('loading').style.display = 'none';
   document.getElementById('chartsWrap').style.display = '';
@@ -279,7 +286,7 @@ async function loadAndRender() {
 function renderTop50(rows) {
   const specCount = {};
   rows.forEach(r => {
-    if (r.overallRank <= 50) specCount[r.spec] = (specCount[r.spec] || 0) + 1;
+    if ((r.specRank ?? r.overallRank) <= 50) specCount[r.spec] = (specCount[r.spec] || 0) + 1;
   });
 
   const sorted = Object.entries(specCount).sort((a,b) => b[1]-a[1]);
@@ -448,29 +455,14 @@ function renderTop3(rows) {
   });
 }
 
-loadAndRender().catch(e => {
-  document.getElementById('loading').innerHTML = '<p style="color:#e06a6a">Помилка завантаження даних</p>';
-  console.error(e);
-});
-</script>
-
-<script>
-(function(){
-  var t = document.querySelector('.nav-toggle');
-  var l = document.querySelector('.nav-links');
-  if (!t || !l) return;
-  var ov = document.createElement('div');
-  ov.className = 'nav-overlay';
-  document.body.appendChild(ov);
-  function close(){ l.classList.remove('open'); ov.classList.remove('show'); }
-  function toggle(){
-    var open = l.classList.toggle('open');
-    ov.classList.toggle('show', open);
-  }
-  t.addEventListener('click', toggle);
-  ov.addEventListener('click', close);
-  l.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', close); });
-})();
+function run(src) {
+  loadAndRender(src).catch(e => {
+    document.getElementById('loading').innerHTML = '<p style="color:#e06a6a">Помилка завантаження даних</p>';
+    console.error(e);
+  });
+}
+DV.mountSwitch(document.getElementById('srcBar'), run);
+run(DV.source());
 </script>
 
 </body>

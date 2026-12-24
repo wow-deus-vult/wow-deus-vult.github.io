@@ -11,9 +11,11 @@
     --border:#1e2836; --border2:#283447;
     --accent:#8fc1e3; --accent-dim:#4a6f8a;
     --text:#dce4ee; --text-muted:#7c8aa0; --text-faint:#566275;
+    --freedom:#ffb84d;
   }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:var(--bg); color:var(--text); font-family:'Manrope',sans-serif; font-size:14px; min-height:100vh; }
+  body { background:var(--bg); color:var(--text); font-family:'Manrope',sans-serif; font-size:14px; min-height:100vh;
+    background-image:radial-gradient(900px 480px at 50% -8%, rgba(143,193,227,.09), transparent 62%); }
 
   nav { background:rgba(13,18,27,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--border);
     padding:0 24px; display:flex; align-items:center; height:56px; position:sticky; top:0; z-index:100; }
@@ -30,106 +32,76 @@
   .nav-toggle:hover { border-color:var(--accent-dim); color:var(--accent); }
 
   /* ── HERO ── */
-  .hero { position:relative; min-height:480px; display:flex; align-items:center; justify-content:center;
-    text-align:center; overflow:hidden; }
-  #hero-canvas { position:absolute; inset:0; width:100%; height:100%; z-index:0; pointer-events:none; }
-  .hero::before { content:''; position:absolute; inset:0;
-    background:
-      radial-gradient(ellipse 60% 55% at 50% 0%, rgba(143,193,227,.12) 0%, transparent 68%),
-      radial-gradient(ellipse 40% 60% at 18% 100%, rgba(74,111,138,.10) 0%, transparent 60%),
-      radial-gradient(ellipse 40% 60% at 82% 100%, rgba(74,111,138,.10) 0%, transparent 60%);
-    animation:pulse 8s ease-in-out infinite alternate; }
-  @keyframes pulse { from{opacity:.55} to{opacity:1} }
+  .hero { text-align:center; padding:44px 24px 28px; position:relative; }
   .hero::after { content:''; position:absolute; top:0; left:0; right:0; height:1px;
-    background:linear-gradient(90deg, transparent, var(--accent), transparent); opacity:.5; }
-
-  .hero-content { position:relative; z-index:1; padding:40px 0; }
-  .hero-logo { width:200px; height:auto; margin-bottom:18px; filter:drop-shadow(0 0 24px rgba(143,193,227,.35)); }
-  .hero h1 { font-family:'Exo 2',sans-serif; font-size:clamp(36px,5vw,64px); font-weight:900; color:var(--text);
-    letter-spacing:.08em; line-height:1; margin-bottom:8px;
-    text-shadow:0 0 50px rgba(143,193,227,.25);
-    animation:hero-glow 3s ease-in-out infinite alternate; }
-  @keyframes hero-glow {
-    from { text-shadow:0 0 30px rgba(143,193,227,.2), 0 0 60px rgba(143,193,227,.1); }
-    to   { text-shadow:0 0 50px rgba(143,193,227,.6), 0 0 100px rgba(143,193,227,.3), 0 0 140px rgba(143,193,227,.15); }
-  }
-  .hero h1 b { color:var(--accent); }
+    background:linear-gradient(90deg, transparent, var(--accent), transparent); opacity:.4; }
+  .hero-logo { width:150px; height:auto; margin-bottom:14px; filter:drop-shadow(0 0 22px rgba(143,193,227,.3)); }
+  .hero h1 { font-family:'Exo 2',sans-serif; font-size:clamp(34px,4.6vw,58px); font-weight:900; color:var(--accent);
+    letter-spacing:.08em; line-height:1; margin-bottom:8px; text-shadow:0 0 44px rgba(143,193,227,.3); }
   .hero-subtitle { font-family:'Exo 2',sans-serif; font-size:12px; color:var(--text-muted);
     letter-spacing:.28em; text-transform:uppercase; }
-  .hero-divider { width:100px; height:1px; background:linear-gradient(90deg,transparent,var(--accent),transparent);
-    margin:12px auto 0; opacity:.5; }
 
-  /* ── STAT КОЛОНКИ (absolute) ── */
-  .stat-col { position:absolute; top:0; display:flex; flex-direction:column; z-index:2; }
-  .stat-col-left  { left:0; align-items:flex-start; }
-  .stat-col-right { right:0; align-items:flex-end; }
-
-  /* Середня ліва колонка — на рівні ICC (другий рядок) */
-  .stat-col-mid { position:absolute; top:0; left:160px; display:flex; flex-direction:column; z-index:2; }
-
-  /* Нижній лівий рядок */
-  .stat-row-bottom { position:absolute; bottom:0; left:0; display:flex; z-index:2; }
-
-  .sc { width:160px; background:var(--bg2); border:1px solid var(--border);
-    padding:14px 16px; text-align:center; margin-bottom:-1px; }
-  .sc-value { font-family:'Exo 2',sans-serif; font-size:20px; font-weight:800;
-    color:var(--accent); display:block; line-height:1; margin-bottom:4px; }
-  .sc-label { font-size:10px; text-transform:uppercase; letter-spacing:.1em; color:var(--text-muted); }
-  .sc-sub { font-size:10px; color:var(--text-faint); margin-top:2px; display:block; }
-
-  /* ── HALL OF FAME ── */
-  .hof-section { border-top:1px solid var(--border); padding:48px 24px 56px; }
-  .hof-title { font-family:'Exo 2',sans-serif; font-size:clamp(22px,3vw,32px); font-weight:900;
-    text-align:center; letter-spacing:.1em; color:var(--text); margin-bottom:32px; }
-  .hof-table { width:100%; max-width:860px; margin:0 auto; border-collapse:collapse; }
-  .hof-table th { font-size:11px; text-transform:uppercase; letter-spacing:.1em; color:var(--text-faint);
-    padding:8px 14px; border-bottom:1px solid var(--border); text-align:left; font-weight:600; }
-  .hof-table th.num { text-align:center; width:40px; }
+  /* ── HALL OF FAME (на місці колишньої анімації) ── */
+  .hof-section { padding:12px 24px 44px; }
+  .hof-inner { max-width:1040px; margin:0 auto; }
+  .hof-title { font-family:'Exo 2',sans-serif; font-size:clamp(28px,3.6vw,42px); font-weight:900;
+    text-align:center; letter-spacing:.12em; color:var(--text); margin-bottom:6px; }
+  .hof-sub { text-align:center; color:var(--text-faint); font-size:13px; margin-bottom:18px; }
+  .hof-section .src-bar { justify-content:center; padding:0 0 18px; }
+  .hof-card { background:var(--bg2); border:1px solid var(--border); border-radius:14px; overflow-x:auto; }
+  .hof-table { width:100%; border-collapse:collapse; }
+  .hof-table th { font-size:12px; text-transform:uppercase; letter-spacing:.1em; color:var(--text-faint);
+    padding:13px 18px; border-bottom:1px solid var(--border); text-align:left; font-weight:700; background:rgba(20,27,38,.6); }
+  .hof-table th.num { text-align:center; width:56px; }
   .hof-table th.right { text-align:right; }
-  .hof-table td { padding:11px 14px; border-bottom:1px solid var(--border); font-size:13px; color:var(--text); }
-  .hof-table td.num { text-align:center; color:var(--text-faint); font-size:12px; }
+  .hof-table td { padding:14px 18px; border-bottom:1px solid var(--border); font-size:16px; color:var(--text); }
+  .hof-table td.num { text-align:center; color:var(--text-faint); font-size:15px; font-family:'Exo 2',sans-serif; font-weight:700; }
   .hof-table td.right { text-align:right; color:var(--text-muted); }
   .hof-table tr:last-child td { border-bottom:none; }
-  .hof-table tr:hover td { background:rgba(143,193,227,.03); }
-  .score-val { font-family:'Exo 2',sans-serif; font-weight:700; font-size:14px; color:var(--text); }
-  .rank-guild { color:var(--text-muted); font-weight:700; font-family:'Exo 2',sans-serif; font-size:13px; }
-  .rank-top10 { color:#ffd96b; font-weight:700; font-family:'Exo 2',sans-serif; font-size:13px; }
-  .rank-top50 { color:var(--accent); font-weight:700; font-family:'Exo 2',sans-serif; font-size:13px; }
-  .rank-other { color:var(--text-muted); font-weight:700; font-family:'Exo 2',sans-serif; font-size:13px; }
+  .hof-table tbody tr:hover td { background:rgba(143,193,227,.035); }
+  .hof-table tbody tr:nth-child(1) td.num { color:#ffd96b; }
+  .hof-table tbody tr:nth-child(2) td.num { color:#d8dee8; }
+  .hof-table tbody tr:nth-child(3) td.num { color:#e0a36a; }
+  .hof-name { font-weight:800; font-size:17px; }
+  .hof-spec { color:var(--text-muted); font-size:14px; }
+  .score-val { font-family:'Exo 2',sans-serif; font-weight:800; font-size:18px; color:var(--text); }
+  .rank-b { font-weight:700; font-family:'Exo 2',sans-serif; font-size:15px; }
+  .hof-date { color:var(--text-muted); font-size:14px; }
+
+  /* ── ЗВЕДЕННЯ: Uwu і Freedom поруч ── */
+  .summary { max-width:1240px; margin:0 auto; padding:0 24px 52px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .sum-panel { min-width:0; background:var(--bg2); border:1px solid var(--border); border-radius:14px; padding:18px 18px 16px;
+    position:relative; overflow:hidden; }
+  .sum-panel::before { content:''; position:absolute; inset:0 0 auto 0; height:2px; background:var(--pc); opacity:.75; }
+  .sum-panel.uwu { --pc:var(--accent); }
+  .sum-panel.freedom { --pc:var(--freedom); }
+  .sum-head { flex-wrap:wrap; display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:14px; }
+  .sum-title { font-family:'Exo 2',sans-serif; font-size:18px; font-weight:800; letter-spacing:.06em; color:var(--pc); }
+  .sum-link { font-size:12px; color:var(--text-faint); text-decoration:none; }
+  .sum-link:hover { color:var(--pc); }
+  .sum-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--border);
+    border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .sc { background:var(--bg2); padding:13px 10px; text-align:center; min-width:0; }
+  .sc-value { font-family:'Exo 2',sans-serif; font-size:21px; font-weight:800; color:var(--text);
+    display:block; line-height:1; margin-bottom:5px; font-variant-numeric:tabular-nums; }
+  .sc-label { font-size:10px; text-transform:uppercase; letter-spacing:.08em; color:var(--text-muted); display:block; }
+  .sc-sub { font-size:10px; color:var(--text-faint); margin-top:3px; display:block; }
+  .sum-foot { font-size:11px; color:var(--text-faint); margin-top:10px; }
 
   footer { text-align:center; padding:36px 24px; color:var(--text-faint); font-size:12px; border-top:1px solid var(--border); }
   footer a { color:var(--accent); text-decoration:none; }
   footer a:hover { text-decoration:underline; }
 
-  /* Банер застарілих даних */
   .stale-banner { display:none; position:fixed; bottom:0; left:0; right:0; z-index:500;
     background:#3a1a00; border-top:1px solid #8a4800; padding:10px 24px;
     text-align:center; font-size:13px; color:#ffa040; font-weight:600; }
-  .stale-banner a { color:#ffd96b; text-decoration:underline; cursor:pointer; }
+  .stale-banner button { background:none; border:0; color:#ffd96b; cursor:pointer; font-size:14px; margin-left:10px; }
 
-  .battle-section { position:relative; width:100%; height:480px; overflow:hidden; background:#000; border-top:1px solid var(--border); }
-  .battle-section > iframe { position:absolute; inset:0; width:100%; height:100%; border:0; display:block; }
-  @media (max-width:768px) { .battle-section { height:300px; } }
-  @media (prefers-reduced-motion:reduce) { *{ animation:none !important; transition:none !important; } }
-
-  /* ── MOBILE ── */
+  @media (max-width:980px) { .summary { grid-template-columns:1fr; } }
   @media (max-width:768px) {
-    .stat-col, .stat-col-mid, .stat-row-bottom { display:none; }
-    .hero { min-height:auto; padding:60px 18px 48px; }
-    .mobile-bar { border-top:1px solid var(--border); border-bottom:1px solid var(--border);
-      background:var(--bg2); display:flex; justify-content:center; flex-wrap:wrap; }
-    .mobile-bar2 { border-bottom:1px solid var(--border); background:var(--bg);
-      display:flex; justify-content:center; flex-wrap:wrap; }
-    .m-stat { padding:16px 20px; text-align:center; border-right:1px solid var(--border); }
-    .m-stat:last-child { border-right:none; }
-    .m-stat-value { font-family:'Exo 2',sans-serif; font-size:20px; font-weight:800;
-      color:var(--accent); display:block; line-height:1; margin-bottom:4px; }
-    .m-stat-label { font-size:10px; text-transform:uppercase; letter-spacing:.1em; color:var(--text-muted); }
-    .m-stat-sub { font-size:10px; color:var(--text-faint); margin-top:2px; display:block; }
-    nav { padding:0 16px; height:52px; flex-wrap:wrap; }
+    nav { padding:0 16px; height:52px; flex-wrap:wrap; z-index:200; }
     .nav-logo { margin-right:0; font-size:15px; }
     .nav-toggle { display:flex; }
-    nav { z-index:200; }
     .nav-links { display:none; flex-direction:column; gap:2px; width:100%;
       padding:10px 16px 16px; order:3; position:absolute; top:52px; left:0; right:0;
       background:#0b1019; border-bottom:1px solid var(--border);
@@ -140,20 +112,26 @@
       background:rgba(4,7,12,.55); backdrop-filter:blur(5px);
       opacity:0; pointer-events:none; transition:opacity .18s; }
     .nav-overlay.show { opacity:1; pointer-events:auto; }
-    .hof-section { padding:32px 16px 40px; }
-    .hof-table th, .hof-table td { padding:8px 10px; }
-  }
-  @media (min-width:769px) {
-    .mobile-bar, .mobile-bar2 { display:none; }
+    .hero { padding:32px 16px 20px; }
+    .hero-logo { width:112px; }
+    .hof-section { padding:8px 12px 32px; }
+    .hof-table th, .hof-table td { padding:10px 8px; }
+    .hof-table th { font-size:10px; letter-spacing:.04em; }
+    .hof-table th.num { width:34px; }
+    .hof-table td { font-size:14px; }
+    .hof-name { font-size:15px; } .score-val { font-size:16px; }
+    .hide-m { display:none; }
+    .summary { padding:0 12px 36px; }
+    .sum-grid { grid-template-columns:repeat(2,1fr); }
   }
 </style>
+<link rel="stylesheet" href="./assets/dv.css">
 </head>
 <body>
 
-
 <div class="stale-banner" id="staleBanner">
-  Дані можуть бути застарілими — останнє оновлення більше 48 годин тому.
-  <a onclick="document.getElementById('staleBanner').style.display='none'">✕</a>
+  Дані Uwu Logs можуть бути застарілими — останнє оновлення більше 48 годин тому.
+  <button type="button" aria-label="Закрити" onclick="this.parentNode.style.display='none'">✕</button>
 </div>
 
 <nav>
@@ -173,264 +151,122 @@
 </nav>
 
 <section class="hero">
-  <canvas id="hero-canvas"></canvas>
+  <img class="hero-logo" src="./logo.png" alt="Deus Vult">
+  <h1>DEUS VULT</h1>
+  <p class="hero-subtitle">Freedom WoW</p>
+</section>
 
-  <!-- Ліва колонка: ICC, Max DPS, Avg DPS, Lich -->
-  <div class="stat-col stat-col-left">
-    <div class="sc">
-      <span class="sc-value" id="statIcc">—</span>
-      <span class="sc-label">Icecrown Citadel Raids</span>
+<section class="hof-section">
+  <div class="hof-inner">
+    <h2 class="hof-title">Hall of Fame</h2>
+    <div class="hof-sub">Десять найсильніших DPS гільдії</div>
+    <div class="src-bar" id="srcBar"></div>
+    <div class="hof-card">
+      <table class="hof-table">
+        <thead>
+          <tr>
+            <th class="num">#</th>
+            <th>Гравець</th>
+            <th class="hide-m">Клас / Спек</th>
+            <th class="right hide-m">Server Rank</th>
+            <th class="right">Score</th>
+            <th class="right hide-m">Last update</th>
+          </tr>
+        </thead>
+        <tbody id="hofBody">
+          <tr><td colspan="6" style="text-align:center;color:var(--text-faint);padding:28px">Завантаження…</td></tr>
+        </tbody>
+      </table>
     </div>
-    <div class="sc">
-      <span class="sc-value" id="statMaxDps">—</span>
-      <span class="sc-label">Max Saurfang DPS</span>
-    </div>
-    <div class="sc">
-      <span class="sc-value" id="statAvgDps">—</span>
-      <span class="sc-label">Avg Saurfang DPS · S1</span>
-    </div>
-    <div class="sc">
-      <span class="sc-value" id="statLich">—</span>
-      <span class="sc-label">Lich King Kills</span>
-      <span class="sc-sub" id="statLichPct"></span>
-    </div>
-  </div>
-
-  <!-- Друга колонка: RS -->
-  <div class="stat-col-mid">
-    <div class="sc">
-      <span class="sc-value" id="statRs">—</span>
-      <span class="sc-label">Ruby Sanctum Raids</span>
-    </div>
-  </div>
-
-  <!-- Права колонка: Гравців, Оновлено -->
-  <div class="stat-col stat-col-right">
-    <div class="sc">
-      <span class="sc-value" id="statPlayers">—</span>
-      <span class="sc-label">Гравців</span>
-    </div>
-    <div class="sc">
-      <span class="sc-value" id="statUpdated">—</span>
-      <span class="sc-label">Оновлено</span>
-    </div>
-  </div>
-
-  <!-- Нижній лівий рядок: Логів, Годин -->
-  <div class="stat-row-bottom">
-    <div class="sc">
-      <span class="sc-value" id="statLogs">—</span>
-      <span class="sc-label">Опрацьовано логів</span>
-    </div>
-    <div class="sc">
-      <span class="sc-value" id="statTime">—</span>
-      <span class="sc-label">Годин в рейді</span>
-      <span class="sc-sub" id="statDays"></span>
-    </div>
-  </div>
-
-  <div class="hero-content">
-    <img class="hero-logo" src="./logo.png" alt="Deus Vult">
-    <h1><b>DEUS VULT</b></h1>
-    <p class="hero-subtitle">Freedom WoW</p>
-    <div class="hero-divider"></div>
   </div>
 </section>
 
-<!-- MOBILE -->
-<!-- Мобільний ряд 1: основна статистика гільдії -->
-<div class="mobile-bar">
-  <div class="m-stat"><span class="m-stat-value" id="mStatPlayers">—</span><span class="m-stat-label">Гравців</span></div>
-  <div class="m-stat"><span class="m-stat-value" id="mStatIcc">—</span><span class="m-stat-label">ICC Raids</span></div>
-  <div class="m-stat"><span class="m-stat-value" id="mStatRs">—</span><span class="m-stat-label">RS Raids</span></div>
-  <div class="m-stat"><span class="m-stat-value" id="mStatLich">—</span><span class="m-stat-label">Lich King Kills</span></div>
-</div>
-<!-- Мобільний ряд 2: рейд статистика -->
-<div class="mobile-bar2">
-  <div class="m-stat"><span class="m-stat-value" id="mStatLogs">—</span><span class="m-stat-label">Логів</span></div>
-  <div class="m-stat"><span class="m-stat-value" id="mStatTime">—</span><span class="m-stat-label">Годин в рейді</span><span class="m-stat-sub" id="mStatDays"></span></div>
-  <div class="m-stat"><span class="m-stat-value" id="mStatUpdated">—</span><span class="m-stat-label">Оновлено</span></div>
-</div>
-<!-- Мобільний ряд 3: Saurfang DPS -->
-<div class="mobile-bar2">
-  <div class="m-stat"><span class="m-stat-value" id="mStatMaxDps">—</span><span class="m-stat-label">Max Saurfang DPS</span></div>
-  <div class="m-stat"><span class="m-stat-value" id="mStatAvgDps">—</span><span class="m-stat-label">Avg Saurfang S1</span></div>
-</div>
-
-<section class="battle-section">
-  <iframe src="battle-3d.html" title="Icecrown Citadel" loading="lazy"></iframe>
+<section class="summary">
+  <div class="sum-panel uwu" id="sumUwu"></div>
+  <div class="sum-panel freedom" id="sumFreedom"></div>
 </section>
-
-<!-- HALL OF FAME -->
-<div class="hof-section">
-  <h2 class="hof-title">Hall of Fame</h2>
-  <table class="hof-table">
-    <thead>
-      <tr>
-        <th class="num">#</th>
-        <th>Гравець</th>
-        <th>Клас / Спек</th>
-        <th class="right">Guild Rank</th>
-        <th class="right">Server Rank</th>
-        <th class="right">Score</th>
-        <th class="right">Last update</th>
-      </tr>
-    </thead>
-    <tbody id="hofBody">
-      <tr><td colspan="7" style="text-align:center;color:var(--text-faint);padding:24px">Завантаження...</td></tr>
-    </tbody>
-  </table>
-</div>
 
 <footer>
-  © Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank">Freedom WoW</a>
+  © Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank" rel="noopener">Freedom WoW</a>
 </footer>
 
+<script src="./assets/dv.js"></script>
 <script>
-function fmt(n){ return Math.round(n).toLocaleString('uk-UA'); }
-function set2(a,b,v){ var ea=document.getElementById(a),eb=document.getElementById(b); if(ea)ea.textContent=v; if(eb)eb.textContent=v; }
+const esc = DV.esc;
 
-fetch('./data/guild-data.json').then(r=>r.json()).then(data=>{
-  var players = new Set(data.rows.map(r=>r.name)).size;
-  var diff = data.lastUpdated ? Math.floor((new Date()-new Date(data.lastUpdated))/86400000) : -1;
-  var upd = diff===0?'Сьогодні':diff===1?'Вчора':diff>1?diff+' дн. тому':'—';
-  set2('statPlayers','mStatPlayers', players);
-  set2('statUpdated','mStatUpdated', upd);
-  var tbody=document.getElementById('hofBody'); tbody.innerHTML='';
-  data.rows.slice(0,10).forEach(function(row,i){
-    var tr=document.createElement('tr');
-    var d=row.lastLogDate||'';
-    var dateStr=d?d.split('-').reverse().join('.'):'—';
-    tr.innerHTML='<td class="num">'+(i+1)+'</td><td>'+row.name+'</td><td style="color:var(--text-muted)">'+row.class+' · '+row.spec+'</td><td class="right"><span class="rank-guild">#'+(i+1)+'</span></td><td class="right"><span class="'+(row.overallRank<=10?'rank-top10':row.overallRank<=50?'rank-top50':'rank-other')+'">#'+(row.overallRank||'—')+'</span></td><td class="right"><span class="score-val">'+(row.overallScore||'—')+'</span></td><td class="right" style="color:var(--text-muted);font-size:12px">'+dateStr+'</td>';
-    tbody.appendChild(tr);
-  });
-}).catch(()=>{});
+function rankClass(r) { return !r ? 'rank-other' : r <= 10 ? 'rank-top10' : r <= 50 ? 'rank-top50' : 'rank-other'; }
 
-fetch('./data/guild-stats.json').then(r=>r.json()).then(data=>{
-  var icc=data.icc_raids||0, rs=data.rs_raids||0, lich=data.lich_king_kills||0;
-  set2('statIcc','mStatIcc', icc||'—');
-  set2('statRs','mStatRs', rs||'—');
-  set2('statLich','mStatLich', lich||'—');
-  var pctEl=document.getElementById('statLichPct');
-  if(pctEl) pctEl.textContent=icc>0?'Killcount '+Math.round(lich/icc*100)+'%':'';
-}).catch(()=>{});
-
-fetch('./data/raid-stats.json').then(r=>r.json()).then(data=>{
-  var logs=data.totalRaids||'—', hours=data.totalTimeHours||0, days=data.totalTimeDays||0;
-  var maxDps=data.maxSaurfangDps||0, avgDps=data.avgSaurfangDpsCurrentSeason||0;
-  set2('statLogs','mStatLogs', logs);
-  set2('statTime','mStatTime', hours?hours.toLocaleString('uk-UA'):'—');
-  set2('statDays','mStatDays', days?'~'+days+' днів':'');
-  set2('statMaxDps','mStatMaxDps', maxDps?fmt(maxDps):'—');
-  set2('statAvgDps','mStatAvgDps', avgDps?fmt(avgDps):'—');
-}).catch(()=>{});
-
-// Перевірка свіжості даних
-function checkDataFreshness(dateStr) {
-  if (!dateStr) return;
-  try {
-    var d = new Date(dateStr);
-    var ageHours = (Date.now() - d.getTime()) / 3600000;
-    if (ageHours > 48) {
-      document.getElementById('staleBanner').style.display = 'block';
-    }
-  } catch(e) {}
+function ago(iso) {
+  if (!iso) return '—';
+  const diff = Math.floor((Date.now() - new Date(iso)) / 86400000);
+  return diff <= 0 ? 'Сьогодні' : diff === 1 ? 'Вчора' : diff + ' дн. тому';
 }
-</script>
 
-<script>
-(function(){
-  if(window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
-  var canvas=document.getElementById('hero-canvas');
-  var ctx=canvas.getContext('2d');
-  var W,H,particles=[];
-  var COLORS=['#8fc1e3','#a8d4ef','#ffd96b','#c8e8f8','#ffffff'];
-
-  function resize(){
-    W=canvas.width=canvas.offsetWidth;
-    H=canvas.height=canvas.offsetHeight;
+/* ── Hall of Fame: топ-10, кращий спек кожного гравця ── */
+async function loadHof(src) {
+  const tbody = document.getElementById('hofBody');
+  try {
+    const data = await DV.loadJson('guild-data.json', src);
+    if (src !== DV.source()) return;
+    const seen = new Set(), top = [];
+    [...(data.rows || [])].sort((a,b) => (b.overallScore||0) - (a.overallScore||0)).forEach(r => {
+      if (top.length < 10 && !seen.has(r.name)) { seen.add(r.name); top.push(r); }
+    });
+    tbody.innerHTML = top.map((r, i) => {
+      const k = DV.clsKey(r.class);
+      return '<tr>' +
+        `<td class="num">${i + 1}</td>` +
+        `<td><span class="hof-name cls-${k}">${esc(r.name)}</span></td>` +
+        `<td class="hide-m"><span class="hof-spec"><span class="cls-${k}">${esc(r.class)}</span> · ${esc(r.spec)}</span></td>` +
+        `<td class="right hide-m"><span class="rank-b ${rankClass(r.overallRank)}">${r.overallRank ? '#' + r.overallRank : '—'}</span></td>` +
+        `<td class="right"><span class="score-val">${(r.overallScore || 0).toFixed(2)}</span></td>` +
+        `<td class="right hide-m"><span class="hof-date">${DV.fmtDate(r.lastLogDate)}</span></td></tr>`;
+    }).join('') || '<tr><td colspan="6" style="text-align:center;color:var(--text-faint);padding:28px">Немає даних</td></tr>';
+  } catch (e) {
+    tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:#e06a6a;padding:28px">Помилка завантаження даних</td></tr>';
   }
+}
 
-  function Particle(){
-    this.reset(true);
+/* ── Зведення по джерелу: завжди обидва, поруч ── */
+async function loadSummary(src, el) {
+  const name = DV.SOURCES[src], site = DV.SITES[src];
+  const head = `<div class="sum-head"><span class="sum-title">${esc(name)}</span>` +
+    `<a class="sum-link" href="${site}" target="_blank" rel="noopener">${esc(site.replace('https://',''))} ↗</a></div>`;
+  const pick = p => p.then(x => x, () => null);       // одне джерело лягло — решта живе
+  const [gd, gs, rs] = await Promise.all([
+    pick(DV.loadJson('guild-data.json', src)),
+    pick(DV.loadJson('guild-stats.json', src)),
+    pick(DV.loadJson('raid-stats.json', src)),
+  ]);
+  if (!gd && !gs && !rs) {
+    el.innerHTML = head + '<div class="sum-foot">Дані ще не зібрані</div>';
+    return;
   }
-  Particle.prototype.reset=function(init){
-    this.x=Math.random()*W;
-    this.y=init?Math.random()*H:H+5;
-    this.vx=(Math.random()-.5)*.35;
-    this.vy=-(Math.random()*.55+.1);
-    this.r=Math.random()*1.6+.4;
-    this.baseAlpha=Math.random()*.5+.2;
-    this.color=COLORS[Math.floor(Math.random()*COLORS.length)];
-    this.phase=Math.random()*Math.PI*2;
-    this.phaseSpeed=.018+Math.random()*.022;
-  };
-  Particle.prototype.update=function(){
-    this.x+=this.vx; this.y+=this.vy; this.phase+=this.phaseSpeed;
-    if(this.y<-6||this.x<-6||this.x>W+6) this.reset(false);
-  };
-  Particle.prototype.draw=function(){
-    var a=this.baseAlpha*(.7+.3*Math.sin(this.phase));
-    ctx.save();
-    ctx.globalAlpha=a;
-    ctx.shadowColor=this.color; ctx.shadowBlur=8;
-    ctx.fillStyle=this.color;
-    ctx.beginPath(); ctx.arc(this.x,this.y,this.r,0,Math.PI*2); ctx.fill();
-    ctx.restore();
-  };
-
-  function drawLines(){
-    var maxD=110, maxD2=maxD*maxD;
-    for(var i=0;i<particles.length;i++){
-      for(var j=i+1;j<particles.length;j++){
-        var dx=particles[i].x-particles[j].x, dy=particles[i].y-particles[j].y;
-        var d2=dx*dx+dy*dy;
-        if(d2<maxD2){
-          ctx.save();
-          ctx.globalAlpha=(1-Math.sqrt(d2)/maxD)*.12;
-          ctx.strokeStyle='#8fc1e3'; ctx.lineWidth=.5;
-          ctx.beginPath(); ctx.moveTo(particles[i].x,particles[i].y);
-          ctx.lineTo(particles[j].x,particles[j].y); ctx.stroke();
-          ctx.restore();
-        }
-      }
-    }
+  const icc = gs?.icc_raids || 0, lich = gs?.lich_king_kills || 0;
+  const players = gd ? new Set((gd.rows || []).map(r => r.name)).size : 0;
+  const tile = (v, label, sub) => `<div class="sc"><span class="sc-value">${esc(v)}</span>` +
+    `<span class="sc-label">${esc(label)}</span>${sub ? `<span class="sc-sub">${esc(sub)}</span>` : ''}</div>`;
+  el.innerHTML = head + '<div class="sum-grid">' +
+    tile(icc || '—', 'ICC Raids') +
+    tile(gs?.rs_raids || '—', 'RS Raids') +
+    tile(lich || '—', 'Lich King Kills', icc ? 'Killcount ' + Math.round(lich / icc * 100) + '%' : '') +
+    tile(players || '—', 'Гравців') +
+    tile(rs?.totalRaids || '—', 'Опрацьовано логів') +
+    tile(rs?.totalTimeHours ? rs.totalTimeHours.toLocaleString('uk-UA') : '—', 'Годин в рейді',
+         rs?.totalTimeDays ? '~' + rs.totalTimeDays + ' днів' : '') +
+    tile(DV.fmtInt(rs?.maxSaurfangDps), 'Max Saurfang DPS') +
+    tile(DV.fmtInt(rs?.avgSaurfangDpsCurrentSeason), 'Avg Saurfang DPS', 'поточний сезон') +
+    '</div>' +
+    `<div class="sum-foot">Оновлено: ${esc(ago(gd?.lastUpdated))}</div>`;
+  if (src === 'uwu' && gd?.lastUpdated && (Date.now() - new Date(gd.lastUpdated)) / 3600000 > 48) {
+    document.getElementById('staleBanner').style.display = 'block';
   }
+}
 
-  function init(){
-    resize();
-    var count=Math.min(Math.floor(W*H/7000),130);
-    particles=[];
-    for(var i=0;i<count;i++) particles.push(new Particle());
-  }
-
-  function animate(){
-    ctx.clearRect(0,0,W,H);
-    drawLines();
-    particles.forEach(function(p){p.update();p.draw();});
-    requestAnimationFrame(animate);
-  }
-
-  window.addEventListener('resize',function(){
-    resize();
-    particles.forEach(function(p){ if(p.x>W||p.y>H) p.reset(true); });
-  });
-
-  init(); animate();
-})();
-</script>
-
-
-<script>
-(function(){
-  var t=document.querySelector('.nav-toggle'),l=document.querySelector('.nav-links');
-  if(!t||!l)return;
-  var ov=document.createElement('div'); ov.className='nav-overlay'; document.body.appendChild(ov);
-  function close(){l.classList.remove('open');ov.classList.remove('show');}
-  function toggle(){var open=l.classList.toggle('open');ov.classList.toggle('show',open);}
-  t.addEventListener('click',toggle); ov.addEventListener('click',close);
-  l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
-})();
+DV.mountSwitch(document.getElementById('srcBar'), loadHof);
+loadHof(DV.source());
+loadSummary('uwu', document.getElementById('sumUwu'));
+loadSummary('freedom', document.getElementById('sumFreedom'));
 </script>
 </body>
 </html>

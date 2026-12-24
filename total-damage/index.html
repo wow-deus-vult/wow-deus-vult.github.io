@@ -148,6 +148,8 @@
   }
 
 </style>
+<style>:root { --page-w:1500px; }</style>
+<link rel="stylesheet" href="../assets/dv.css">
 </head>
 <body>
 
@@ -171,6 +173,18 @@
   <div class="eyebrow">Сумарний урон</div>
   <h1>Total Damage <b>Deus Vult</b></h1>
   <div class="updated-at" id="updatedAt"></div>
+</div>
+
+<div class="src-bar" id="srcBar"></div>
+<div class="top5" id="top5Wrap" style="display:none">
+  <div class="top5-head">
+    <span class="top5-title">Топ-5 Total Damage</span>
+    <div class="seg" id="periodSeg">
+      <button type="button" data-v="season" class="on">Поточний сезон</button>
+      <button type="button" data-v="all">За весь час</button>
+    </div>
+  </div>
+  <div class="top5-grid" id="top5"></div>
 </div>
 
 <div class="loading" id="loading"><div class="loading-spinner"></div><div>Завантаження…</div></div>
@@ -234,121 +248,119 @@
 
 <footer>© Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank">Freedom WoW</a></footer>
 
+<script src="../assets/dv.js"></script>
 <script>
-const DATA_URL = '../data/total-damage.json';
+const esc = DV.esc, fmtDate = DV.fmtDate;
+let DATA = null, period = 'season';
 
 function shortSpec(spec, cls) {
   if (!spec) return '';
   if (cls && spec.endsWith(cls)) return spec.slice(0, spec.length - cls.length).trim();
   return spec;
 }
-function fmtDate(iso) {
-  if (!iso) return '';
-  const [y,m,d] = iso.split('-');
-  return `${d}.${m}.${y}`;
-}
 
 function renderRows(tbody, rows, barClass) {
-  tbody.innerHTML = '';
   if (!rows || !rows.length) {
     tbody.innerHTML = '<tr><td colspan="4" class="empty">Немає даних за цей період</td></tr>';
     return;
   }
   const max = Math.max(1, ...rows.map(r => r.totalDamage || 0));
-  rows.forEach((row, idx) => {
-    const clsKey = (row.class || '').replace(/ /g, '-');
+  tbody.innerHTML = rows.map((row, idx) => {
+    const k = DV.clsKey(row.class);
     const dmg = row.totalDamage || 0;
     const pct = Math.max(2, (dmg / max) * 100);
-    const tr = document.createElement('tr');
-    tr.innerHTML =
+    return '<tr>' +
       `<td>${idx + 1}</td>` +
-      `<td><span class="player-name cls-${clsKey}">${row.name}</span></td>` +
-      `<td><span class="cls-${clsKey}" style="font-weight:700">${row.class || ''}</span> <span class="spec-badge">${shortSpec(row.spec, row.class)}</span></td>` +
-      `<td class="dmg-cell"><span class="dmg-bar ${barClass||''}" style="width:${pct}%"></span><span class="dmg-val">${dmg.toLocaleString('uk-UA')}</span></td>`;
-    tbody.appendChild(tr);
-  });
+      `<td><span class="player-name cls-${k}">${esc(row.name)}</span></td>` +
+      `<td><span class="cls-${k}" style="font-weight:700">${esc(row.class)}</span> <span class="spec-badge">${esc(shortSpec(row.spec, row.class))}</span></td>` +
+      `<td class="dmg-cell"><span class="dmg-bar ${barClass || ''}" style="width:${pct}%"></span><span class="dmg-val">${dmg.toLocaleString('uk-UA')}</span></td></tr>`;
+  }).join('');
 }
 
-async function load() {
+function currentOf(data) {
+  const seasons = data.seasons || [];
+  return seasons.find(s => s.id === data.currentSeasonId) || seasons[seasons.length - 1] || null;
+}
+
+function renderTop5() {
+  if (!DATA) return;
+  const cur = currentOf(DATA);
+  const block = period === 'all' ? DATA.allTime : cur;
+  const rows = (block && block.rows) || [];
+  DV.top5(document.getElementById('top5'), rows.slice(0, 5).map(r => ({
+    name: r.name, cls: r.class, spec: shortSpec(r.spec, r.class),
+    value: DV.fmtShort(r.totalDamage), label: period === 'all' ? 'Damage · All Time' : 'Damage · ' + (cur ? cur.name : ''),
+    sub: (r.totalDamage || 0).toLocaleString('uk-UA') })), 'Немає даних за цей період');
+}
+
+document.querySelectorAll('#periodSeg button').forEach(b => b.addEventListener('click', () => {
+  period = b.dataset.v;
+  document.querySelectorAll('#periodSeg button').forEach(x => x.classList.toggle('on', x === b));
+  renderTop5();
+}));
+
+const sel = document.getElementById('archiveSelect');
+sel.addEventListener('change', showArchive);
+
+function showArchive() {
+  const s = DATA && (DATA.seasons || []).find(x => x.id === sel.value);
+  const win = document.getElementById('archiveWindow');
+  if (!s) { win.style.display = 'none'; return; }
+  document.getElementById('archTitle').textContent = `Total Damage Deus Vult — ${s.name}`;
+  document.getElementById('archSub').textContent = `${fmtDate(s.start)} – ${fmtDate(s.end)}`;
+  document.getElementById('archRaids').textContent = s.raidsCount ?? '—';
+  document.getElementById('archPlayers').textContent = (s.rows || []).length;
+  renderRows(document.getElementById('archBody'), s.rows, '');
+  win.style.display = 'block';
+}
+
+async function load(src) {
+  const loading = document.getElementById('loading'), content = document.getElementById('content');
+  loading.style.display = ''; loading.innerHTML = '<div class="loading-spinner"></div><div>Завантаження…</div>';
+  content.style.display = 'none';
   try {
-    const data = await (await fetch(DATA_URL)).json();
+    const data = await DV.loadJson('total-damage.json', src);
+    if (src !== DV.source()) return;
+    DATA = data;
+    document.getElementById('updatedAt').textContent = DV.updatedText(data.lastUpdated);
+    const current = currentOf(data);
 
-    if (data.lastUpdated) {
-      const d = new Date(data.lastUpdated);
-      document.getElementById('updatedAt').textContent =
-        'Оновлено: ' + d.toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
-    }
-
-    const seasons = data.seasons || [];
-    const byId = Object.fromEntries(seasons.map(s => [s.id, s]));
-    const current = byId[data.currentSeasonId] || seasons[seasons.length - 1] || null;
-
-    // ── ліве: поточний сезон
     if (current) {
-      document.getElementById('seasonTitle').textContent =
-        `Total Damage Deus Vult — ${current.name}`;
-      document.getElementById('seasonSub').textContent =
-        `${fmtDate(current.start)} – ${fmtDate(current.end)}`;
+      document.getElementById('seasonTitle').textContent = `Total Damage Deus Vult — ${current.name}`;
+      document.getElementById('seasonSub').textContent = `${fmtDate(current.start)} – ${fmtDate(current.end)}`;
       document.getElementById('seasonRaids').textContent = current.raidsCount ?? '—';
-      document.getElementById('seasonPlayers').textContent = (current.rows||[]).length;
-      renderRows(document.getElementById('seasonBody'), current.rows, '');
+      document.getElementById('seasonPlayers').textContent = (current.rows || []).length;
     }
+    renderRows(document.getElementById('seasonBody'), current ? current.rows : [], '');
 
-    // ── праве: All Time
-    const all = data.allTime || {rows:[], raidsCount:0};
+    const all = data.allTime || { rows: [], raidsCount: 0 };
     document.getElementById('allRaids').textContent = all.raidsCount ?? '—';
-    document.getElementById('allPlayers').textContent = (all.rows||[]).length;
+    document.getElementById('allPlayers').textContent = (all.rows || []).length;
     renderRows(document.getElementById('allBody'), all.rows, 'alltime-bar');
 
-    // ── архів: усі сезони, крім поточного
-    const sel = document.getElementById('archiveSelect');
-    seasons.filter(s => !current || s.id !== current.id)
-           .sort((a,b) => (b.end||'').localeCompare(a.end||''))
-           .forEach(s => {
-      const o = document.createElement('option');
-      o.value = s.id; o.textContent = `${s.name} (${fmtDate(s.start)} – ${fmtDate(s.end)})`;
-      sel.appendChild(o);
-    });
+    const keep = sel.value;
+    sel.innerHTML = '<option value="">— оберіть сезон —</option>';
+    (data.seasons || []).filter(s => !current || s.id !== current.id)
+      .sort((a,b) => (b.end || '').localeCompare(a.end || ''))
+      .forEach(s => {
+        const o = document.createElement('option');
+        o.value = s.id; o.textContent = `${s.name} (${fmtDate(s.start)} – ${fmtDate(s.end)})`;
+        sel.appendChild(o);
+      });
+    sel.value = [...sel.options].some(o => o.value === keep) ? keep : '';
+    showArchive();
 
-    sel.addEventListener('change', () => {
-      const s = byId[sel.value];
-      const win = document.getElementById('archiveWindow');
-      if (!s) { win.style.display = 'none'; return; }
-      document.getElementById('archTitle').textContent = `Total Damage Deus Vult — ${s.name}`;
-      document.getElementById('archSub').textContent = `${fmtDate(s.start)} – ${fmtDate(s.end)}`;
-      document.getElementById('archRaids').textContent = s.raidsCount ?? '—';
-      document.getElementById('archPlayers').textContent = (s.rows||[]).length;
-      renderRows(document.getElementById('archBody'), s.rows, '');
-      win.style.display = 'block';
-    });
-
-    document.getElementById('loading').style.display = 'none';
-    document.getElementById('content').style.display = '';
-  } catch(e) {
-    document.getElementById('loading').innerHTML = '<p style="color:var(--danger)">Помилка завантаження даних</p>';
+    renderTop5();
+    document.getElementById('top5Wrap').style.display = '';
+    loading.style.display = 'none';
+    content.style.display = '';
+  } catch (e) {
+    loading.innerHTML = '<p style="color:var(--danger)">Помилка завантаження даних (' + esc(DV.SOURCES[src]) + ')</p>';
   }
 }
-load();
-</script>
 
-<script>
-(function(){
-  var t = document.querySelector('.nav-toggle');
-  var l = document.querySelector('.nav-links');
-  if (!t || !l) return;
-  var ov = document.createElement('div');
-  ov.className = 'nav-overlay';
-  document.body.appendChild(ov);
-  function close(){ l.classList.remove('open'); ov.classList.remove('show'); }
-  function toggle(){
-    var open = l.classList.toggle('open');
-    ov.classList.toggle('show', open);
-  }
-  t.addEventListener('click', toggle);
-  ov.addEventListener('click', close);
-  l.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', close); });
-})();
+DV.mountSwitch(document.getElementById('srcBar'), load);
+load(DV.source());
 </script>
-
 </body>
 </html>

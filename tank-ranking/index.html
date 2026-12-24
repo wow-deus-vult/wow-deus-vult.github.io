@@ -85,6 +85,8 @@
     .controls, .table-wrap { padding-left:16px; padding-right:16px; }
   }
 </style>
+<style>:root { --page-w:900px; }</style>
+<link rel="stylesheet" href="../assets/dv.css">
 </head>
 <body>
 <nav>
@@ -106,6 +108,11 @@
   <div class="eyebrow">Рейтинг танків</div>
   <h1>Рейтинг Tank <b>Deus Vult</b></h1>
   <div class="updated-at" id="updatedAt"></div>
+</div>
+<div class="src-bar" id="srcBar"></div>
+<div class="top5">
+  <div class="top5-head"><span class="top5-title">Топ-5 танків гільдії · Damage Taken</span></div>
+  <div class="top5-grid" id="top5"></div>
 </div>
 <div class="controls">
   <div class="control-group">
@@ -131,57 +138,60 @@
   </table>
 </div>
 <footer>© Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank">Freedom WoW</a></footer>
+<script src="../assets/dv.js"></script>
 <script>
-const DATA_URL = '../data/guild-tank.json';
-let allRows = [], classesSet = new Set();
+let allRows = [];
 const classSelect = document.getElementById('classSelect');
+const esc = DV.esc, fmt = DV.fmtInt;
 
-async function loadData() {
+async function loadData(src) {
+  const loading = document.getElementById('loading'), table = document.getElementById('rankTable');
+  loading.style.display = ''; loading.innerHTML = '<div class="loading-spinner"></div><div>Завантаження…</div>';
+  table.style.display = 'none';
   try {
-    const res=await fetch(DATA_URL), data=await res.json();
-    allRows=data.rows||[];
-    if(data.lastUpdated){const d=new Date(data.lastUpdated);document.getElementById('updatedAt').textContent='Оновлено: '+d.toLocaleString('uk-UA',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});}
-    allRows.forEach(r=>classesSet.add(r.class));
-    [...classesSet].sort().forEach(cls=>{const o=document.createElement('option');o.value=cls;o.textContent=cls;classSelect.appendChild(o);});
+    const data = await DV.loadJson('guild-tank.json', src);
+    if (src !== DV.source()) return;
+    allRows = data.rows || [];
+    document.getElementById('updatedAt').textContent = DV.updatedText(data.lastUpdated);
+    const keep = classSelect.value;
+    const classes = [...new Set(allRows.map(r => r.class))].sort();
+    classSelect.innerHTML = '<option value="">Всі класи</option>' + classes.map(c => `<option>${esc(c)}</option>`).join('');
+    classSelect.value = classes.includes(keep) ? keep : '';
+
+    const top = [...allRows].sort((a,b) => (b.totalTaken||0) - (a.totalTaken||0)).slice(0, 5);
+    DV.top5(document.getElementById('top5'), top.map(r => ({
+      name: r.name, cls: r.class, spec: r.spec, value: DV.fmtShort(r.totalTaken), label: 'Damage Taken',
+      sub: (r.raidCount || 0) + ' рейдів · Lich King ' + DV.fmtShort(r.lichTaken) })));
+
     render();
-    document.getElementById('loading').style.display='none';
-    document.getElementById('rankTable').style.display='';
-  } catch(e){document.getElementById('loading').innerHTML='<p style="color:var(--danger)">Помилка завантаження даних</p>';}
+    loading.style.display = 'none';
+    table.style.display = '';
+  } catch (e) {
+    loading.innerHTML = '<p style="color:var(--danger)">Помилка завантаження даних (' + esc(DV.SOURCES[src]) + ')</p>';
+  }
 }
 
-classSelect.addEventListener('change',render);
-function fmt(n){return n>0?Math.round(n).toLocaleString('uk-UA'):'—';}
+classSelect.addEventListener('change', render);
 
-function render(){
-  const cls=classSelect.value;
-  const rows=[...allRows].filter(r=>!cls||r.class===cls).sort((a,b)=>(b.totalTaken||0)-(a.totalTaken||0));
-  document.getElementById('resultsInfo').innerHTML=`Знайдено: <strong>${rows.length}</strong>`;
-  const tbody=document.getElementById('tableBody');tbody.innerHTML='';
-  rows.forEach((row,idx)=>{
-    const tr=document.createElement('tr');
-    const clsKey=(row.class||'').replace(/ /g,'-');
-    addTd(tr,idx+1,'text-align:center;color:var(--text-faint);font-size:11px');
-    addTd(tr,`<span class="player-name cls-${clsKey}">${row.name}</span>`);
-    addTd(tr,`<span class="cls-${clsKey}" style="font-weight:700">${row.class||''}</span>`+(row.spec?` <span class="spec-badge">${row.spec}</span>`:''));
-    const rc=document.createElement('td');rc.className='special-cell';rc.textContent=row.raidCount||0;tr.appendChild(rc);const t1=document.createElement('td');t1.className='tank-cell';t1.textContent=fmt(row.totalTaken);tr.appendChild(t1);
-    const t2=document.createElement('td');t2.className='special-cell';t2.textContent=fmt(row.lichTaken);tr.appendChild(t2);
-    const t3=document.createElement('td');t3.className='special-cell';t3.textContent=fmt(row.halionTaken);tr.appendChild(t3);
-    tbody.appendChild(tr);
-  });
+function render() {
+  const cls = classSelect.value;
+  const rows = allRows.filter(r => !cls || r.class === cls).sort((a,b) => (b.totalTaken||0) - (a.totalTaken||0));
+  document.getElementById('resultsInfo').innerHTML = `Знайдено: <strong>${rows.length}</strong>`;
+  document.getElementById('tableBody').innerHTML = rows.map((row, idx) => {
+    const k = DV.clsKey(row.class);
+    return '<tr>' +
+      `<td style="text-align:center;color:var(--text-faint);font-size:11px">${idx + 1}</td>` +
+      `<td><span class="player-name cls-${k}">${esc(row.name)}</span></td>` +
+      `<td><span class="cls-${k}" style="font-weight:700">${esc(row.class)}</span>${row.spec ? ` <span class="spec-badge">${esc(row.spec)}</span>` : ''}</td>` +
+      `<td class="special-cell">${row.raidCount || 0}</td>` +
+      `<td class="tank-cell">${fmt(row.totalTaken)}</td>` +
+      `<td class="special-cell">${fmt(row.lichTaken)}</td>` +
+      `<td class="special-cell">${fmt(row.halionTaken)}</td></tr>`;
+  }).join('');
 }
-function addTd(tr,html,style){const td=document.createElement('td');if(style)td.style.cssText=style;td.innerHTML=String(html);tr.appendChild(td);}
-loadData();
-</script>
-<script>
-(function(){
-  var t=document.querySelector('.nav-toggle'),l=document.querySelector('.nav-links');
-  if(!t||!l)return;
-  var ov=document.createElement('div');ov.className='nav-overlay';document.body.appendChild(ov);
-  function close(){l.classList.remove('open');ov.classList.remove('show');}
-  function toggle(){var open=l.classList.toggle('open');ov.classList.toggle('show',open);}
-  t.addEventListener('click',toggle);ov.addEventListener('click',close);
-  l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
-})();
+
+DV.mountSwitch(document.getElementById('srcBar'), loadData);
+loadData(DV.source());
 </script>
 </body>
 </html>
