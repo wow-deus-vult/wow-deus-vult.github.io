@@ -102,6 +102,16 @@ def main() -> int:
         logger.error("у ростері EPGP лише %d персонажів -- не переписуємо мапу", len(ep))
         return 1
     alts = build_map(ep)
+    push = "--push" in sys.argv
+    if push:
+        # спершу підтягнути свіже: GitHub Actions щодня комітить дані,
+        # а в робочій копії можуть бути чужі незакомічені зміни
+        try:
+            subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "master"],
+                           cwd=BASE, check=True)
+        except (subprocess.CalledProcessError, OSError) as e:
+            logger.error("git pull не вдався: %s", e)
+            return 1
     old = None
     if os.path.exists(OUT):
         with open(OUT, encoding="utf-8") as f:
@@ -119,12 +129,21 @@ def main() -> int:
     mains = len(set(alts.values()))
     logger.info("мапа твінів: %d персонажів, %d мейнів (знімок %s)",
                 len(alts), mains, data["snapshot"])
-    if "--push" in sys.argv:
+    if push:
         try:
-            subprocess.run(["git", "pull", "-q", "--rebase", "origin", "master"], cwd=BASE, check=True)
             subprocess.run(["git", "add", OUT], cwd=BASE, check=True)
-            subprocess.run(["git", "commit", "-q", "-m", "EPGP: update alts map"], cwd=BASE, check=True)
-            subprocess.run(["git", "push", "-q", "origin", "master"], cwd=BASE, check=True)
+            # комітимо лише мапу, хоч би що ще лежало в індексі
+            subprocess.run(["git", "commit", "-q", "-m", "EPGP: update alts map", "--", OUT],
+                           cwd=BASE, check=True)
+            for attempt in range(3):
+                if subprocess.run(["git", "push", "-q", "origin", "master"], cwd=BASE).returncode == 0:
+                    break
+                logger.warning("push відхилено (спроба %d), підтягую і пробую ще", attempt + 1)
+                subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "master"],
+                               cwd=BASE, check=True)
+            else:
+                raise subprocess.CalledProcessError(1, "git push")
+            logger.info("мапу запушено -- сайт підхопить її при наступному оновленні")
         except (subprocess.CalledProcessError, OSError) as e:
             logger.error("git push мапи не вдався: %s", e)
             return 1
