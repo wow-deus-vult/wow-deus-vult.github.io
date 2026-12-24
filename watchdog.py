@@ -46,4 +46,6 @@ def check():
 
 
 if __name__ == "__main__":
-    check()
+    # ВИМКНЕНО 24.12.2026: watchdog тепер -- щоденний звіт notify_update.py
+    # у GitHub Actions (приходить у #deus-vult навіть коли нічого не змінилось).
+    print("watchdog вимкнено: див. notify_update.py")

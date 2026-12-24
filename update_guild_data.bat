@@ -1,4 +1,10 @@
 @echo off
+REM DISABLED 2026-12-24: updates run only in GitHub Actions now
+REM (.github/workflows/update-data.yml: uwu + Freedom + Tank, report to Discord #deus-vult).
+REM A local run did git reset/push and would race with Actions.
+REM To re-enable: delete these 6 lines.
+exit /b 0
+@echo off
 cd /d D:\Uwu-parcer-DEUS
 
 set LOGFILE=D:\Uwu-parcer-DEUS\update_log.txt
