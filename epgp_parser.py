@@ -71,13 +71,38 @@ def _resolve_epgp_path():
     return max(candidates, key=_os.path.getmtime)
 
 
+ALTS_FILE = "data/epgp_alts.json"
+
+
+def _alts_members(verbose):
+    """Персонажі з data/epgp_alts.json -- свіжа мапа, яку щотижня пушить
+    sync_epgp.py з живого EPGP. На GitHub Actions гри нема, тож без неї
+    збирачі брали б лише копію EPGP.lua в репо (застиглу на 26.06)."""
+    import json as _json
+    import os as _os
+    path = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), ALTS_FILE)
+    try:
+        with open(path, encoding="utf-8") as f:
+            names = set(_json.load(f).get("members", {}))
+    except (OSError, ValueError) as e:
+        if verbose:
+            print(f"   {ALTS_FILE} не прочитано ({e})")
+        return set()
+    if verbose:
+        print(f"   {ALTS_FILE}: {len(names)} гравців")
+    return names
+
+
 def parse_epgp_members(path=None, our_guilds=OUR_GUILD_NAMES, verbose=True):
     """
     Повертає set імен гравців з ростерів нашої гільдії (обидва написання).
     Чужі гільдії (Blue Oyster Bar, End point тощо) ігноруються.
-    path=None → найсвіжіший epgp.lua з інсталяцій (див. _resolve_epgp_path).
+    path=None → найсвіжіший epgp.lua з інсталяцій (див. _resolve_epgp_path)
+    плюс свіжа мапа data/epgp_alts.json; явний path -- лише цей файл.
     """
+    fresh = set()
     if path is None:
+        fresh = _alts_members(verbose)
         path = _resolve_epgp_path()
     if verbose:
         print(f"   EPGP файл: {path}")
@@ -118,7 +143,8 @@ def parse_epgp_members(path=None, our_guilds=OUR_GUILD_NAMES, verbose=True):
             if cls in KNOWN_CLASSES:
                 names.add(pm.group(1))
 
-    # Додаємо ручний список
+    # Свіжий ростер (з тижневої мапи) + ручний список
+    names.update(fresh)
     names.update(EXTRA_MEMBERS)
 
     if verbose:
