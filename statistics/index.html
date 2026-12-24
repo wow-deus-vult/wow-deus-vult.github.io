@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Статистика — Deus Vult</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap');
+  :root {
+    --bg:#070a0f; --bg2:#0d121b; --bg3:#141b26;
+    --border:#1e2836; --border2:#283447;
+    --accent:#8fc1e3; --accent-dim:#4a6f8a;
+    --text:#dce4ee; --text-muted:#7c8aa0; --text-faint:#566275;
+    --dps:#e06a6a; --heal:#6fd08c; --tank:#e8a85f; --raid:#8fc1e3; --out:#a99be0;
+    --hl:var(--raid); --danger:#e06a6a; --page-w:1400px;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:'Manrope',sans-serif; font-size:14px;
+    background-image:radial-gradient(900px 500px at 80% -10%, rgba(143,193,227,.05), transparent 60%); }
+  nav { background:rgba(13,18,27,.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--border);
+    padding:0 24px; display:flex; align-items:center; height:56px; position:sticky; top:0; z-index:100; }
+  .nav-logo { font-family:'Exo 2',sans-serif; font-weight:800; font-size:16px; color:var(--accent);
+    letter-spacing:.08em; margin-right:36px; text-decoration:none; display:flex; align-items:center; gap:8px; }
+  .nav-logo span { width:8px; height:8px; background:var(--accent); border-radius:2px; transform:rotate(45deg); box-shadow:0 0 12px var(--accent); }
+  .nav-links { display:flex; gap:2px; flex-wrap:wrap; }
+  .nav-links a { color:var(--text-muted); text-decoration:none; padding:7px 14px; border-radius:7px; font-size:13px; font-weight:600; transition:.15s; }
+  .nav-links a:hover { color:var(--text); background:var(--bg3); }
+  .nav-links a.active { color:var(--accent); background:rgba(143,193,227,.1); }
+  .wrap { max-width:var(--page-w); margin:0 auto; padding:0 24px; }
+  .page-header { padding:40px 0 18px; }
+  .eyebrow { font-family:'Exo 2',sans-serif; font-size:11px; font-weight:700; letter-spacing:.22em; text-transform:uppercase; color:var(--accent-dim); margin-bottom:10px; }
+  .page-header h1 { font-family:'Exo 2',sans-serif; font-size:32px; font-weight:800; margin-bottom:8px; }
+  .page-header h1 b { color:var(--accent); }
+  .sub { font-size:13px; color:var(--text-muted); line-height:1.6; max-width:880px; }
+  .sub a { color:#ffb84d; text-decoration:none; }
+  .updated-at { font-size:12px; color:var(--text-faint); margin-top:6px; }
+
+  .bar { display:flex; gap:14px 22px; align-items:center; flex-wrap:wrap; padding:6px 0 14px; }
+  .bar-label { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.12em; color:var(--text-muted); }
+  .grp { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .seg button.on { background:rgba(143,193,227,.14); color:var(--accent); }
+  .tabs { display:flex; gap:6px; flex-wrap:wrap; border-bottom:1px solid var(--border); margin-bottom:18px; }
+  .tabs button { background:none; border:0; border-bottom:2px solid transparent; color:var(--text-muted);
+    font:700 13px 'Manrope',sans-serif; padding:10px 14px; cursor:pointer; margin-bottom:-1px; transition:.15s; }
+  .tabs button:hover { color:var(--text); }
+  .tabs button.on { color:var(--c); border-bottom-color:var(--c); }
+  .tabs .n { font-weight:600; color:var(--text-faint); margin-left:6px; font-size:11px; }
+
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin-bottom:18px; }
+  .kpi { background:var(--bg2); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+  .kpi .v { font-family:'Exo 2',sans-serif; font-size:22px; font-weight:800; color:var(--text); }
+  .kpi .l { font-size:11px; color:var(--text-muted); margin-top:2px; }
+
+  .tools { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:16px 0 10px; }
+  input[type=search] { background:var(--bg2); border:1px solid var(--border2); color:var(--text); padding:9px 13px;
+    border-radius:8px; font:13px 'Manrope',sans-serif; outline:none; min-width:240px; }
+  input[type=search]:focus { border-color:var(--accent-dim); }
+  .info { margin-left:auto; font-size:12px; color:var(--text-muted); }
+  .info strong { color:var(--accent); font-size:14px; }
+
+  .table-wrap { overflow-x:auto; padding-bottom:48px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  thead th { padding:9px 10px; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.07em;
+    color:var(--text-muted); border-bottom:1px solid var(--border2); text-align:right; white-space:nowrap;
+    cursor:pointer; user-select:none; position:sticky; top:0; background:var(--bg); }
+  thead th.l { text-align:left; }
+  thead th:hover { color:var(--text); }
+  thead th.sorted { color:var(--hl); }
+  thead th.sorted::after { content:' \25BE'; }
+  thead th.sorted.asc::after { content:' \25B4'; }
+  tbody tr { border-bottom:1px solid rgba(30,40,54,.6); }
+  tbody tr:hover { background:var(--bg2); }
+  td { padding:8px 10px; text-align:right; vertical-align:top; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  td.l { text-align:left; }
+  td.pos { text-align:center; color:var(--text-faint); font-size:11px; width:36px; }
+  td.main-c { font-weight:700; }
+  td.chars { white-space:normal; color:var(--text-muted); font-size:12px; min-width:200px; max-width:380px; line-height:1.45; }
+  td.hl { font-weight:700; color:var(--hl); }
+  td.mut { color:var(--text-muted); }
+  td.grpstart { border-left:1px solid var(--border); }
+  th.grpstart { border-left:1px solid var(--border); }
+  .tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:5px; border:1px solid var(--border2); color:var(--text-muted); }
+  .tag.epgp { color:var(--heal); border-color:rgba(111,208,140,.35); }
+  .tag.no { color:var(--tank); border-color:rgba(232,168,95,.35); }
+  .loading { text-align:center; padding:80px 24px; color:var(--text-muted); }
+  .loading-spinner { width:34px; height:34px; border:2px solid var(--border2); border-top-color:var(--accent); border-radius:50%; animation:spin .8s linear infinite; margin:0 auto 18px; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  .note { font-size:12px; color:var(--text-faint); line-height:1.6; margin:4px 0 0; }
+  footer { text-align:center; padding:32px 24px; color:var(--text-faint); font-size:12px; border-top:1px solid var(--border); }
+  footer a { color:var(--accent); text-decoration:none; }
+  @media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+  .nav-toggle { display:none; background:none; border:1px solid var(--border2); border-radius:8px;
+    color:var(--text); width:38px; height:38px; cursor:pointer; margin-left:auto; align-items:center;
+    justify-content:center; font-size:18px; line-height:1; }
+  .nav-toggle:hover { border-color:var(--accent-dim); color:var(--accent); }
+  @media (max-width:640px) {
+    nav { padding:0 16px; height:52px; flex-wrap:wrap; z-index:200; }
+    .nav-logo { margin-right:0; font-size:15px; }
+    .nav-toggle { display:flex; }
+    .nav-links { display:none; flex-direction:column; gap:2px; width:100%;
+      padding:10px 16px 16px; order:3; position:absolute; top:52px; left:0; right:0;
+      background:#0b1019; border-bottom:1px solid var(--border);
+      box-shadow:0 18px 40px rgba(0,0,0,.55); z-index:210; }
+    .nav-links.open { display:flex; }
+    .nav-links a { padding:13px 14px; font-size:15px; border-radius:8px; }
+    .nav-overlay { position:fixed; inset:52px 0 0 0; z-index:150;
+      background:rgba(4,7,12,.55); backdrop-filter:blur(5px);
+      opacity:0; pointer-events:none; transition:opacity .18s; }
+    .nav-overlay.show { opacity:1; pointer-events:auto; }
+    .wrap { padding:0 16px; }
+    .page-header { padding:24px 0 12px; }
+    .page-header h1 { font-size:23px; }
+    .tabs button { padding:9px 10px; font-size:12px; }
+    input[type=search] { min-width:0; width:100%; }
+    .info { margin-left:0; }
+    .hide-m { display:none; }
+    td.chars { min-width:150px; }
+  }
+</style>
+<link rel="stylesheet" href="../assets/dv.css">
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="../"><span></span>DEUS VULT</a>
+  <div class="nav-links">
+    <a href="../">Головна</a>
+    <a href="../guild-ranking/">Рейтинг DPS</a>
+    <a href="../heal-ranking/">Рейтинг Heal</a>
+    <a href="../tank-ranking/">Рейтинг Tank</a>
+    <a href="../potion-stats/">Статистика Зіль</a>
+    <a href="../total-damage/">Total Damage</a>
+    <a href="../analytics/">Аналітика</a>
+    <a href="../statistics/" class="active">Статистика</a>
+    <a href="../dont-push/">Dont Push</a>
+    <a href="../invaders/">Invaders Must Die</a>
+  </div>
+  <button class="nav-toggle" aria-label="Меню">☰</button>
+</nav>
+
+<div class="wrap">
+  <div class="page-header">
+    <div class="eyebrow">Статистика гільдії</div>
+    <h1>Статистика <b>Deus Vult</b></h1>
+    <p class="sub">Рейди, урон, хіл і отриманий урон по мейнах: твіни зведені під мейна за нотатками EPGP.
+      Рахуються всі бої з логів гільдії, з трешем; рейд — один захід в інст (ЦЛК 25 і ЦЛК 10 одного вечора — два рейди),
+      той самий рейд, залитий двома людьми, рахується раз. Дані — <a href="https://freedomwow-logs.com" target="_blank" rel="noopener">freedomwow-logs.com</a>.</p>
+    <div class="updated-at" id="updatedAt"></div>
+  </div>
+
+  <div class="bar">
+    <div class="grp"><span class="bar-label">Період</span><div class="seg" id="periodSeg"></div></div>
+    <div class="grp"><span class="bar-label" id="rangeText"></span></div>
+  </div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="top5" style="padding:0;max-width:none">
+    <div class="top5-head"><span class="top5-title" id="top5Title"></span></div>
+    <div class="top5-grid" id="top5"></div>
+  </div>
+
+  <div class="tools">
+    <input type="search" id="search" placeholder="Пошук: мейн або твін" autocomplete="off">
+    <div class="info" id="info"></div>
+  </div>
+
+  <div class="table-wrap">
+    <div class="loading" id="loading"><div class="loading-spinner"></div><div>Завантаження…</div></div>
+    <table id="tbl" style="display:none"><thead id="thead"></thead><tbody id="tbody"></tbody></table>
+    <p class="note" id="sheetNote"></p>
+  </div>
+</div>
+
+<footer>© Гільдія «Deus Vult», сервер <a href="https://freedom-wow.in.ua" target="_blank">Freedom WoW</a></footer>
+<script src="../assets/dv.js"></script>
+<script>
+(function () {
+  'use strict';
+  var esc = DV.esc, fmt = DV.fmtInt;
+  var PERIODS = [['3m', '3 міс'], ['6m', '6 міс'], ['9m', '9 міс'], ['12m', '12 міс'], ['all', 'Весь час']];
+
+  function n(v) { return v > 0 ? fmt(v) : '—'; }
+  function cnt(v) { return v > 0 ? String(v) : '—'; }
+
+  // Колонки аркушів. k -- поле рядка (за columns з stats.json), h -- заголовок,
+  // f -- формат, cls -- клас комірки, l -- вирівнювання ліворуч, grp -- роздільник.
+  var SHEETS = {
+    raids: {
+      title: 'Рейди', color: 'var(--raid)', top: 'Топ-5 за кількістю рейдів', topLbl: 'рейдів',
+      sort: 'raids',
+      cols: [
+        { k: 'main', h: 'Мейн', l: 1, cls: 'main-c' },
+        { k: 'chars', h: 'Персонажі (твіни)', l: 1, cls: 'chars', nosort: 1 },
+        { k: 'raids', h: 'Рейдів усього', f: cnt, cls: 'hl' },
+        { k: 'icc', h: 'ЦЛК', f: cnt }, { k: 'rs', h: 'РС', f: cnt }, { k: 'other', h: 'Інше', f: cnt, cls: 'mut' },
+        { k: 'last', h: 'Останній рейд', f: DV.fmtDate, cls: 'mut' },
+        { k: 'status', h: 'Статус', f: function (v) {
+          return v === 'epgp' ? '<span class="tag epgp">мейн EPGP</span>' : '<span class="tag no">нема в EPGP</span>'; }, html: 1 }
+      ],
+      sub: function (r) { return r.icc + ' ЦЛК · ' + r.rs + ' РС · ' + r.other + ' інше'; },
+      note: 'Рейд рахується, якщо персонаж був хоча б на одному босі заходу. «Інше» — ToC, Ulduar, Naxx тощо.'
+    },
+    dps: {
+      title: 'ДД — урон', color: 'var(--dps)', top: 'Топ-5 ДД · урон усього', topLbl: 'урону', sort: 'total',
+      cols: [
+        { k: 'main', h: 'Мейн', l: 1, cls: 'main-c' },
+        { k: 'chars', h: 'Персонажі', l: 1, cls: 'chars', nosort: 1 },
+        { k: 'total', h: 'Урон усього (боси + треш)', f: n, cls: 'hl' },
+        { k: 'boss', h: 'На босах', f: n }, { k: 'trash', h: 'На треші', f: n, cls: 'mut' },
+        { k: 'pure', h: 'З них по самому босу', f: n },
+        { k: 'dps', h: 'Середній DPS', f: n },
+        { k: 'fights', h: 'Боїв ДД (з трешем)', f: cnt, cls: 'mut' },
+        { k: 'raids', h: 'Рейдів', f: cnt, cls: 'mut' }
+      ],
+      sub: function (r) { return 'DPS ' + fmt(r.dps) + ' · ' + r.raids + ' рейдів'; },
+      note: 'Лише бої, де персонаж грав ДД. Середній DPS = урон усього / час у боях (з трешем). «По самому босу» — без аддів.'
+    },
+    heal: {
+      title: 'Хіли — хіл', color: 'var(--heal)', top: 'Топ-5 хілів · ефективний хіл', topLbl: 'хілу', sort: 'total',
+      cols: [
+        { k: 'main', h: 'Мейн', l: 1, cls: 'main-c' },
+        { k: 'chars', h: 'Персонажі', l: 1, cls: 'chars', nosort: 1 },
+        { k: 'total', h: 'Хіл усього, ефективний (боси + треш)', f: n, cls: 'hl' },
+        { k: 'boss', h: 'На босах', f: n }, { k: 'trash', h: 'На треші', f: n, cls: 'mut' },
+        { k: 'hps', h: 'Середній HPS', f: n },
+        { k: 'fights', h: 'Боїв хілом (з трешем)', f: cnt, cls: 'mut' },
+        { k: 'raids', h: 'Рейдів', f: cnt, cls: 'mut' }
+      ],
+      sub: function (r) { return 'HPS ' + fmt(r.hps) + ' · ' + r.raids + ' рейдів'; },
+      note: 'Лише бої в хіл-спеку. Хіл ефективний (без оверхілу).'
+    },
+    tank: {
+      title: 'Танки — отриманий урон', color: 'var(--tank)', top: 'Топ-5 танків · отримано урону', topLbl: 'отримано',
+      sort: 'total',
+      cols: [
+        { k: 'main', h: 'Мейн', l: 1, cls: 'main-c' },
+        { k: 'chars', h: 'Персонажі', l: 1, cls: 'chars', nosort: 1 },
+        { k: 'total', h: 'Отримано (боси + треш)', f: n, cls: 'hl' },
+        { k: 'boss', h: 'На босах', f: n }, { k: 'trash', h: 'На треші', f: n, cls: 'mut' },
+        { k: 'dtps', h: 'Отримано за секунду', f: n },
+        { k: 'fights', h: 'Боїв танком (з трешем)', f: cnt, cls: 'mut' },
+        { k: 'raids', h: 'Рейдів', f: cnt, cls: 'mut' }
+      ],
+      sub: function (r) { return fmt(r.dtps) + '/с · ' + r.raids + ' рейдів'; },
+      note: 'Танк визначається по кожному бою окремо (хто тримав босів), тож ДК чи друїд у ДД-спеку сюди не потрапляє.'
+    },
+    outsiders: {
+      title: 'Не враховано (не Деус)', color: 'var(--out)', top: 'Найчастіші гості в рейдах', topLbl: 'рейдів',
+      sort: 'raids',
+      cols: [
+        { k: 'name', h: 'Персонаж', l: 1, cls: 'main-c' },
+        { k: 'guild', h: 'Гільдія за арморі', l: 1, cls: 'mut', f: function (v) { return esc(v || '—'); }, html: 1 },
+        { k: 'raids', h: 'Рейдів', f: cnt, cls: 'hl' },
+        { k: 'icc', h: 'ЦЛК', f: cnt, hm: 1 }, { k: 'rs', h: 'РС', f: cnt, hm: 1 }, { k: 'other', h: 'Інше', f: cnt, cls: 'mut', hm: 1 },
+        { k: 'last', h: 'Останній', f: DV.fmtDate, cls: 'mut' },
+        { k: 'dps', h: 'ДД: урон', f: n, grp: 1 }, { k: 'dpsPure', h: 'по босу', f: n, cls: 'mut', hm: 1 },
+        { k: 'dpsFights', h: 'боїв', f: cnt, cls: 'mut', hm: 1 },
+        { k: 'heal', h: 'Хіл', f: n, grp: 1 }, { k: 'healFights', h: 'боїв', f: cnt, cls: 'mut', hm: 1 },
+        { k: 'tank', h: 'Танк: отримано', f: n, grp: 1 }, { k: 'tankFights', h: 'боїв', f: cnt, cls: 'mut', hm: 1 }
+      ],
+      sub: function (r) { return (r.guild || 'без гільдії') + ' · ' + r.icc + ' ЦЛК / ' + r.rs + ' РС'; },
+      note: 'Персонажі з чужим тегом гільдії, яких нема в EPGP. Якщо тут свій твін — допишіть мейна в нотатку EPGP.'
+    }
+  };
+  var ORDER = ['raids', 'dps', 'heal', 'tank', 'outsiders'];
+
+  var state = { data: null, period: '3m', sheet: 'raids', sortKey: null, asc: false, q: '' };
+  try {
+    var saved = JSON.parse(localStorage.getItem('dvStats') || '{}');
+    if (saved.period) state.period = saved.period;
+    if (SHEETS[saved.sheet]) state.sheet = saved.sheet;
+  } catch (e) { /* приватний режим */ }
+  var qs = new URLSearchParams(location.search);
+  if (qs.get('p')) state.period = qs.get('p');
+  if (SHEETS[qs.get('t')]) state.sheet = qs.get('t');
+
+  function persist() {
+    try { localStorage.setItem('dvStats', JSON.stringify({ period: state.period, sheet: state.sheet })); } catch (e) { /* */ }
+    var u = new URL(location.href);
+    u.searchParams.set('p', state.period); u.searchParams.set('t', state.sheet);
+    history.replaceState(null, '', u);
+  }
+
+  function rows() {
+    var p = state.data.periods[state.period], names = state.data.columns[state.sheet];
+    return (p[state.sheet] || []).map(function (a) {
+      var o = {};
+      names.forEach(function (nm, i) { o[nm] = a[i]; });
+      return o;
+    });
+  }
+
+  function paintPeriods() {
+    var seg = document.getElementById('periodSeg');
+    seg.innerHTML = PERIODS.map(function (p) {
+      return '<button type="button" data-v="' + p[0] + '" class="' + (p[0] === state.period ? 'on' : '') + '">' + p[1] + '</button>';
+    }).join('');
+    var m = state.data.periods[state.period].meta;
+    document.getElementById('rangeText').textContent = m.runs
+      ? DV.fmtDate(m.from) + ' — ' + DV.fmtDate(m.to) : 'немає рейдів';
+  }
+
+  function paintKpis() {
+    var p = state.data.periods[state.period], m = p.meta;
+    var sum = function (sheet, idx) { return (p[sheet] || []).reduce(function (s, r) { return s + (r[idx] || 0); }, 0); };
+    var k = [
+      [m.runs, 'рейдів гільдії'],
+      [p.raids.length, 'мейнів у рейдах'],
+      [DV.fmtShort(sum('dps', 3)), 'урону ДД (боси + треш)'],
+      [DV.fmtShort(sum('heal', 3)), 'ефективного хілу'],
+      [DV.fmtShort(sum('tank', 3)), 'отримали танки'],
+      [p.outsiders.length, 'гостей не з Деусу']
+    ];
+    document.getElementById('kpis').innerHTML = k.map(function (x) {
+      return '<div class="kpi"><div class="v">' + esc(x[0]) + '</div><div class="l">' + esc(x[1]) + '</div></div>';
+    }).join('');
+  }
+
+  function paintTabs() {
+    var p = state.data.periods[state.period];
+    document.getElementById('tabs').innerHTML = ORDER.map(function (s) {
+      return '<button type="button" data-v="' + s + '" style="--c:' + SHEETS[s].color + '" class="' +
+        (s === state.sheet ? 'on' : '') + '">' + esc(SHEETS[s].title) + '<span class="n">' + (p[s] || []).length + '</span></button>';
+    }).join('');
+  }
+
+  function render() {
+    var sh = SHEETS[state.sheet], all = rows();
+    document.documentElement.style.setProperty('--hl', sh.color);
+    var key = state.sortKey || sh.sort;
+    var col = sh.cols.filter(function (c) { return c.k === key; })[0] || sh.cols[2];
+    var isText = col.l;
+    all.sort(function (a, b) {
+      var x = a[key], y = b[key], r;
+      if (isText) r = String(x || '').localeCompare(String(y || ''), 'uk');
+      else r = (x || 0) - (y || 0);
+      if (!state.sortKey && !isText) r = -r;
+      else if (!state.asc) r = -r;
+      return r || String(a.main || a.name).localeCompare(String(b.main || b.name), 'uk');
+    });
+    var top = all.slice().sort(function (a, b) { return (b[sh.sort] || 0) - (a[sh.sort] || 0); }).slice(0, 5);
+    document.getElementById('top5Title').textContent = sh.top;
+    DV.top5(document.getElementById('top5'), top.map(function (r) {
+      var v = r[sh.sort];
+      return { name: r.main || r.name, cls: r['class'], spec: '',
+        value: sh.sort === 'raids' ? String(v) : DV.fmtShort(v), label: sh.topLbl, sub: sh.sub(r) };
+    }), 'Немає даних за цей період');
+
+    var q = state.q.trim().toLowerCase();
+    var shown = !q ? all : all.filter(function (r) {
+      var names = [r.main || r.name].concat(r.chars || []);
+      return names.some(function (x) { return String(x).toLowerCase().indexOf(q) >= 0; });
+    });
+
+    document.getElementById('thead').innerHTML = '<tr><th style="text-align:center;cursor:default">#</th>' +
+      sh.cols.map(function (c) {
+        var cl = [c.l ? 'l' : '', c.k === key ? 'sorted' : '', c.k === key && state.asc ? 'asc' : '',
+                  c.grp ? 'grpstart' : '', c.hm ? 'hide-m' : ''].join(' ');
+        return '<th class="' + cl + '" data-k="' + c.k + '"' + (c.nosort ? ' style="cursor:default"' : '') + '>' + esc(c.h) + '</th>';
+      }).join('') + '</tr>';
+
+    document.getElementById('tbody').innerHTML = shown.map(function (r, i) {
+      var ck = DV.clsKey(r['class']);
+      return '<tr><td class="pos">' + (i + 1) + '</td>' + sh.cols.map(function (c) {
+        var v = r[c.k], cl = [c.l ? 'l' : '', c.cls || '', c.grp ? 'grpstart' : '', c.hm ? 'hide-m' : ''].join(' '), html;
+        if (c.k === 'main' || c.k === 'name') html = '<span class="cls-' + ck + '">' + esc(v) + '</span>';
+        else if (c.k === 'chars') html = esc((v || []).join(', '));
+        else html = c.f ? (c.html ? c.f(v) : esc(c.f(v))) : esc(v);
+        return '<td class="' + cl + '">' + html + '</td>';
+      }).join('') + '</tr>';
+    }).join('');
+    document.getElementById('info').innerHTML = 'Показано: <strong>' + shown.length + '</strong>' +
+      (shown.length !== all.length ? ' з ' + all.length : '');
+    document.getElementById('sheetNote').textContent = sh.note;
+  }
+
+  function paintAll() { paintPeriods(); paintKpis(); paintTabs(); render(); }
+
+  document.getElementById('periodSeg').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b || b.dataset.v === state.period) return;
+    state.period = b.dataset.v; persist(); paintAll();
+  });
+  document.getElementById('tabs').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b || b.dataset.v === state.sheet) return;
+    state.sheet = b.dataset.v; state.sortKey = null; state.asc = false; persist(); paintTabs(); render();
+  });
+  document.getElementById('thead').addEventListener('click', function (e) {
+    var th = e.target.closest('th'); if (!th || !th.dataset.k) return;
+    var c = SHEETS[state.sheet].cols.filter(function (x) { return x.k === th.dataset.k; })[0];
+    if (!c || c.nosort) return;
+    if (state.sortKey === c.k) state.asc = !state.asc;
+    else { state.sortKey = c.k; state.asc = !!c.l; }
+    render();
+  });
+  var t;
+  document.getElementById('search').addEventListener('input', function (e) {
+    clearTimeout(t); var v = e.target.value; t = setTimeout(function () { state.q = v; render(); }, 120);
+  });
+
+  DV.loadJson('stats.json', 'freedom').then(function (data) {
+    state.data = data;
+    if (!data.periods[state.period]) state.period = '3m';
+    document.getElementById('updatedAt').textContent = DV.updatedText(data.updated);
+    document.getElementById('loading').style.display = 'none';
+    document.getElementById('tbl').style.display = '';
+    paintAll();
+  }).catch(function () {
+    document.getElementById('loading').innerHTML = '<p style="color:var(--danger)">Помилка завантаження статистики</p>';
+  });
+})();
+</script>
+</body>
+</html>

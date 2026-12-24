@@ -39,6 +39,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
         run: python fetch_freedom.py
+      - name: Freedom statistics
+        id: fstats
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python fetch_stats.py
 
       # ── Uwu Logs
       - name: DPS collector
@@ -85,7 +90,7 @@ jobs:
         if: always()
         env:
           STEP_RESULTS: >-
-            Freedom=${{ steps.freedom.outcome }};DPS=${{ steps.dps.outcome }};Heal=${{ steps.heal.outcome }};Total Damage=${{ steps.total.outcome }};Зілля=${{ steps.potion.outcome }};Guild Stats=${{ steps.gstats.outcome }};Raid Stats=${{ steps.rstats.outcome }};Tank=${{ steps.tank.outcome }};Перевірка JSON=${{ steps.validate.outcome }}
+            Freedom=${{ steps.freedom.outcome }};Статистика=${{ steps.fstats.outcome }};DPS=${{ steps.dps.outcome }};Heal=${{ steps.heal.outcome }};Total Damage=${{ steps.total.outcome }};Зілля=${{ steps.potion.outcome }};Guild Stats=${{ steps.gstats.outcome }};Raid Stats=${{ steps.rstats.outcome }};Tank=${{ steps.tank.outcome }};Перевірка JSON=${{ steps.validate.outcome }}
         run: python notify_update.py
 
       - name: Commit and push

@@ -27,6 +27,8 @@ REQUIRED = {
 # або вчорашні, або свіжі -- але завжди мають бути цілими.
 CHECKS = dict(REQUIRED)
 CHECKS.update({os.path.join("freedom", k): v for k, v in REQUIRED.items()})
+# вкладка «Статистика» (fetch_stats.py) -- лише Freedom
+CHECKS[os.path.join("freedom", "stats.json")] =     lambda d: len(d.get("periods", {}).get("all", {}).get("raids", [])) > 0
 
 errors = []
 warnings = []
