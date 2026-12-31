@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-30T11:33:51.897503+00:00",
-  "totalPlayersInSource": 406,
-  "totalRows": 520,
+  "lastUpdated": "2026-12-31T11:53:51.128673+00:00",
+  "totalPlayersInSource": 407,
+  "totalRows": 521,
   "bossOrder": [
     "Lord Marrowgar",
     "Lady Deathwhisper",
@@ -415,7 +415,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 15,
-      "overallScore": 99.12,
+      "overallScore": 99.13,
       "lastLogDate": "2026-07-05",
       "bosses": {
         "Lord Marrowgar": 26863.3,
@@ -442,7 +442,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 6,
-      "overallScore": 99.11,
+      "overallScore": 99.12,
       "lastLogDate": "2026-09-20",
       "bosses": {
         "Lord Marrowgar": 22554.2,
@@ -469,7 +469,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 7,
-      "overallScore": 98.78,
+      "overallScore": 98.77,
       "lastLogDate": "2026-11-23",
       "bosses": {
         "Lord Marrowgar": 21332.3,
@@ -496,7 +496,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 8,
-      "overallScore": 98.67,
+      "overallScore": 98.68,
       "lastLogDate": "2026-06-01",
       "bosses": {
         "Lord Marrowgar": 23827.5,
@@ -523,7 +523,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 7,
-      "overallScore": 98.66,
+      "overallScore": 98.67,
       "lastLogDate": "2026-05-25",
       "bosses": {
         "Lord Marrowgar": 20546.0,
@@ -541,6 +541,33 @@
         "General Zarithrian": 15551.9,
         "Baltharus the Warborn": 10285.5,
         "Valithria Dreamwalker": 241.8
+      }
+    },
+    {
+      "name": "Ice",
+      "server": "FreedomUA",
+      "class": "Rogue",
+      "spec": "Combat",
+      "specIndex": 2,
+      "overallRank": 8,
+      "overallScore": 98.61,
+      "lastLogDate": "2026-09-22",
+      "bosses": {
+        "Lord Marrowgar": 20997.8,
+        "Lady Deathwhisper": 21072.3,
+        "Deathbringer Saurfang": 21963.3,
+        "Festergut": 19124.2,
+        "Rotface": 19902.5,
+        "Professor Putricide": 14740.5,
+        "Blood Prince Council": 15301.0,
+        "Blood-Queen Lana'thel": 27478.0,
+        "Sindragosa": 14491.4,
+        "The Lich King": 13320.0,
+        "Halion": 13950.1,
+        "Saviana Ragefire": 10651.2,
+        "General Zarithrian": 16589.6,
+        "Baltharus the Warborn": 13207.4,
+        "Valithria Dreamwalker": 0
       }
     },
     {
@@ -568,33 +595,6 @@
         "General Zarithrian": 14293.3,
         "Baltharus the Warborn": 9246.0,
         "Valithria Dreamwalker": 16131.4
-      }
-    },
-    {
-      "name": "Ice",
-      "server": "FreedomUA",
-      "class": "Rogue",
-      "spec": "Combat",
-      "specIndex": 2,
-      "overallRank": 12,
-      "overallScore": 98.4,
-      "lastLogDate": "2026-09-22",
-      "bosses": {
-        "Lord Marrowgar": 20997.8,
-        "Lady Deathwhisper": 18914.1,
-        "Deathbringer Saurfang": 21963.3,
-        "Festergut": 19124.2,
-        "Rotface": 19902.5,
-        "Professor Putricide": 14740.5,
-        "Blood Prince Council": 15301.0,
-        "Blood-Queen Lana'thel": 27478.0,
-        "Sindragosa": 14491.4,
-        "The Lich King": 13320.0,
-        "Halion": 13950.1,
-        "Saviana Ragefire": 10651.2,
-        "General Zarithrian": 16589.6,
-        "Baltharus the Warborn": 13207.4,
-        "Valithria Dreamwalker": 0
       }
     },
     {
@@ -679,6 +679,33 @@
       }
     },
     {
+      "name": "Imperators",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Feral Combat",
+      "specIndex": 2,
+      "overallRank": 12,
+      "overallScore": 98.11,
+      "lastLogDate": "2026-06-01",
+      "bosses": {
+        "Lord Marrowgar": 28054.8,
+        "Lady Deathwhisper": 23626.3,
+        "Deathbringer Saurfang": 29477.6,
+        "Festergut": 29364.0,
+        "Rotface": 26079.1,
+        "Professor Putricide": 19796.2,
+        "Blood Prince Council": 19124.4,
+        "Blood-Queen Lana'thel": 42390.1,
+        "Sindragosa": 18553.7,
+        "The Lich King": 17470.9,
+        "Halion": 18952.3,
+        "Saviana Ragefire": 13928.2,
+        "General Zarithrian": 23018.5,
+        "Baltharus the Warborn": 14230.1,
+        "Valithria Dreamwalker": 475.6
+      }
+    },
+    {
       "name": "Slicendice",
       "server": "FreedomUA",
       "class": "Rogue",
@@ -706,40 +733,13 @@
       }
     },
     {
-      "name": "Imperators",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Feral Combat",
-      "specIndex": 2,
-      "overallRank": 12,
-      "overallScore": 98.1,
-      "lastLogDate": "2026-06-01",
-      "bosses": {
-        "Lord Marrowgar": 28054.8,
-        "Lady Deathwhisper": 23626.3,
-        "Deathbringer Saurfang": 29477.6,
-        "Festergut": 29364.0,
-        "Rotface": 26079.1,
-        "Professor Putricide": 19796.2,
-        "Blood Prince Council": 19124.4,
-        "Blood-Queen Lana'thel": 42390.1,
-        "Sindragosa": 18553.7,
-        "The Lich King": 17470.9,
-        "Halion": 18952.3,
-        "Saviana Ragefire": 13928.2,
-        "General Zarithrian": 23018.5,
-        "Baltharus the Warborn": 14230.1,
-        "Valithria Dreamwalker": 475.6
-      }
-    },
-    {
       "name": "Norway",
       "server": "FreedomUA",
       "class": "Priest",
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 10,
-      "overallScore": 98.05,
+      "overallScore": 98.06,
       "lastLogDate": "2026-12-06",
       "bosses": {
         "Lord Marrowgar": 19714.1,
@@ -757,6 +757,60 @@
         "General Zarithrian": 13921.2,
         "Baltharus the Warborn": 13647.6,
         "Valithria Dreamwalker": 217.4
+      }
+    },
+    {
+      "name": "Зорекрила",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Balance",
+      "specIndex": 1,
+      "overallRank": 13,
+      "overallScore": 97.97,
+      "lastLogDate": "2026-12-21",
+      "bosses": {
+        "Lord Marrowgar": 21594.8,
+        "Lady Deathwhisper": 18311.2,
+        "Deathbringer Saurfang": 21796.6,
+        "Festergut": 18766.8,
+        "Rotface": 20629.1,
+        "Professor Putricide": 16753.5,
+        "Blood Prince Council": 18245.5,
+        "Blood-Queen Lana'thel": 31699.2,
+        "Sindragosa": 13214.0,
+        "The Lich King": 12510.2,
+        "Halion": 12609.9,
+        "Saviana Ragefire": 11154.7,
+        "General Zarithrian": 14097.4,
+        "Baltharus the Warborn": 14726.6,
+        "Valithria Dreamwalker": 412.9
+      }
+    },
+    {
+      "name": "Foxxyy",
+      "server": "FreedomUA",
+      "class": "Paladin",
+      "spec": "Retribution",
+      "specIndex": 3,
+      "overallRank": 13,
+      "overallScore": 97.9,
+      "lastLogDate": "2026-11-18",
+      "bosses": {
+        "Lord Marrowgar": 20827.4,
+        "Lady Deathwhisper": 18529.9,
+        "Deathbringer Saurfang": 21214.2,
+        "Festergut": 19675.1,
+        "Rotface": 19691.6,
+        "Professor Putricide": 14210.2,
+        "Blood Prince Council": 15499.9,
+        "Blood-Queen Lana'thel": 27493.6,
+        "Sindragosa": 13698.1,
+        "The Lich King": 12497.3,
+        "Halion": 14636.3,
+        "Saviana Ragefire": 10097.6,
+        "General Zarithrian": 13699.0,
+        "Baltharus the Warborn": 9554.3,
+        "Valithria Dreamwalker": 1808.1
       }
     },
     {
@@ -784,33 +838,6 @@
         "General Zarithrian": 17710.0,
         "Baltharus the Warborn": 15498.3,
         "Valithria Dreamwalker": 0
-      }
-    },
-    {
-      "name": "Foxxyy",
-      "server": "FreedomUA",
-      "class": "Paladin",
-      "spec": "Retribution",
-      "specIndex": 3,
-      "overallRank": 13,
-      "overallScore": 97.89,
-      "lastLogDate": "2026-11-18",
-      "bosses": {
-        "Lord Marrowgar": 20827.4,
-        "Lady Deathwhisper": 18529.9,
-        "Deathbringer Saurfang": 21214.2,
-        "Festergut": 19675.1,
-        "Rotface": 19691.6,
-        "Professor Putricide": 14210.2,
-        "Blood Prince Council": 15499.9,
-        "Blood-Queen Lana'thel": 27493.6,
-        "Sindragosa": 13698.1,
-        "The Lich King": 12497.3,
-        "Halion": 14636.3,
-        "Saviana Ragefire": 10097.6,
-        "General Zarithrian": 13699.0,
-        "Baltharus the Warborn": 9554.3,
-        "Valithria Dreamwalker": 1808.1
       }
     },
     {
@@ -919,33 +946,6 @@
         "General Zarithrian": 15601.3,
         "Baltharus the Warborn": 12322.1,
         "Valithria Dreamwalker": 0
-      }
-    },
-    {
-      "name": "Зорекрила",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Balance",
-      "specIndex": 1,
-      "overallRank": 15,
-      "overallScore": 97.57,
-      "lastLogDate": "2026-12-21",
-      "bosses": {
-        "Lord Marrowgar": 21594.8,
-        "Lady Deathwhisper": 18311.2,
-        "Deathbringer Saurfang": 21796.6,
-        "Festergut": 18766.8,
-        "Rotface": 18918.0,
-        "Professor Putricide": 16578.1,
-        "Blood Prince Council": 18245.5,
-        "Blood-Queen Lana'thel": 31699.2,
-        "Sindragosa": 13214.0,
-        "The Lich King": 12510.2,
-        "Halion": 12609.9,
-        "Saviana Ragefire": 11154.7,
-        "General Zarithrian": 14097.4,
-        "Baltharus the Warborn": 14726.6,
-        "Valithria Dreamwalker": 412.9
       }
     },
     {
@@ -1063,7 +1063,7 @@
       "spec": "Frost",
       "specIndex": 2,
       "overallRank": 3,
-      "overallScore": 97.24,
+      "overallScore": 97.25,
       "lastLogDate": "2026-10-04",
       "bosses": {
         "Lord Marrowgar": 21542.3,
@@ -1198,7 +1198,7 @@
       "spec": "Fury",
       "specIndex": 2,
       "overallRank": 37,
-      "overallScore": 96.35,
+      "overallScore": 96.36,
       "lastLogDate": "2026-12-06",
       "bosses": {
         "Lord Marrowgar": 23386.1,
@@ -1279,7 +1279,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 26,
-      "overallScore": 95.71,
+      "overallScore": 95.7,
       "lastLogDate": "2026-08-08",
       "bosses": {
         "Lord Marrowgar": 19454.7,
@@ -1306,7 +1306,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 23,
-      "overallScore": 95.4,
+      "overallScore": 95.41,
       "lastLogDate": "2026-08-02",
       "bosses": {
         "Lord Marrowgar": 18217.0,
@@ -1333,7 +1333,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 18,
-      "overallScore": 94.83,
+      "overallScore": 94.84,
       "lastLogDate": "2026-07-26",
       "bosses": {
         "Lord Marrowgar": 23068.0,
@@ -1360,7 +1360,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 31,
-      "overallScore": 94.83,
+      "overallScore": 94.84,
       "lastLogDate": "2026-09-13",
       "bosses": {
         "Lord Marrowgar": 18933.0,
@@ -1387,7 +1387,7 @@
       "spec": "Fury",
       "specIndex": 2,
       "overallRank": 51,
-      "overallScore": 94.52,
+      "overallScore": 94.53,
       "lastLogDate": "2026-07-20",
       "bosses": {
         "Lord Marrowgar": 23847.4,
@@ -1414,7 +1414,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 29,
-      "overallScore": 94.4,
+      "overallScore": 94.39,
       "lastLogDate": "2026-05-10",
       "bosses": {
         "Lord Marrowgar": 20072.1,
@@ -1441,7 +1441,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 29,
-      "overallScore": 94.32,
+      "overallScore": 94.33,
       "lastLogDate": "2026-01-04",
       "bosses": {
         "Lord Marrowgar": 27267.7,
@@ -1468,7 +1468,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 20,
-      "overallScore": 94.25,
+      "overallScore": 94.26,
       "lastLogDate": "2026-09-22",
       "bosses": {
         "Lord Marrowgar": 21027.5,
@@ -1495,7 +1495,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 56,
-      "overallScore": 94.23,
+      "overallScore": 94.24,
       "lastLogDate": "2026-08-09",
       "bosses": {
         "Lord Marrowgar": 25456.8,
@@ -1522,7 +1522,7 @@
       "spec": "Elemental",
       "specIndex": 1,
       "overallRank": 9,
-      "overallScore": 94.19,
+      "overallScore": 94.2,
       "lastLogDate": "2026-08-23",
       "bosses": {
         "Lord Marrowgar": 18165.4,
@@ -1549,7 +1549,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 21,
-      "overallScore": 94.18,
+      "overallScore": 94.19,
       "lastLogDate": "2026-06-01",
       "bosses": {
         "Lord Marrowgar": 23974.3,
@@ -1576,7 +1576,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 17,
-      "overallScore": 94.1,
+      "overallScore": 94.11,
       "lastLogDate": "2026-08-03",
       "bosses": {
         "Lord Marrowgar": 18537.6,
@@ -1603,7 +1603,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 29,
-      "overallScore": 94.08,
+      "overallScore": 94.09,
       "lastLogDate": "2025-11-02",
       "bosses": {
         "Lord Marrowgar": 19564.9,
@@ -1630,7 +1630,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 34,
-      "overallScore": 93.76,
+      "overallScore": 93.84,
       "lastLogDate": "2026-10-28",
       "bosses": {
         "Lord Marrowgar": 19678.7,
@@ -1638,7 +1638,7 @@
         "Deathbringer Saurfang": 19546.9,
         "Festergut": 18090.4,
         "Rotface": 19488.4,
-        "Professor Putricide": 12995.7,
+        "Professor Putricide": 13106.7,
         "Blood Prince Council": 13309.1,
         "Blood-Queen Lana'thel": 19525.5,
         "Sindragosa": 13211.2,
@@ -1657,7 +1657,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 11,
-      "overallScore": 93.75,
+      "overallScore": 93.76,
       "lastLogDate": "2025-11-04",
       "bosses": {
         "Lord Marrowgar": 4830.9,
@@ -1684,7 +1684,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 32,
-      "overallScore": 93.72,
+      "overallScore": 93.71,
       "lastLogDate": "2025-12-02",
       "bosses": {
         "Lord Marrowgar": 20160.2,
@@ -1711,7 +1711,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 33,
-      "overallScore": 92.93,
+      "overallScore": 92.94,
       "lastLogDate": "2025-12-09",
       "bosses": {
         "Lord Marrowgar": 25418.1,
@@ -1738,7 +1738,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 39,
-      "overallScore": 92.89,
+      "overallScore": 92.9,
       "lastLogDate": "2026-10-17",
       "bosses": {
         "Lord Marrowgar": 18433.1,
@@ -1765,7 +1765,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 40,
-      "overallScore": 92.87,
+      "overallScore": 92.88,
       "lastLogDate": "2026-11-01",
       "bosses": {
         "Lord Marrowgar": 20792.8,
@@ -1792,7 +1792,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 20,
-      "overallScore": 92.85,
+      "overallScore": 92.86,
       "lastLogDate": "2026-12-07",
       "bosses": {
         "Lord Marrowgar": 16743.9,
@@ -1819,7 +1819,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 66,
-      "overallScore": 92.73,
+      "overallScore": 92.74,
       "lastLogDate": "2026-06-30",
       "bosses": {
         "Lord Marrowgar": 23522.4,
@@ -1846,7 +1846,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 14,
-      "overallScore": 92.52,
+      "overallScore": 92.53,
       "lastLogDate": "2026-08-25",
       "bosses": {
         "Lord Marrowgar": 4761.2,
@@ -1873,7 +1873,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 44,
-      "overallScore": 92.52,
+      "overallScore": 92.53,
       "lastLogDate": "2026-11-02",
       "bosses": {
         "Lord Marrowgar": 18650.3,
@@ -1900,7 +1900,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 71,
-      "overallScore": 92.11,
+      "overallScore": 92.12,
       "lastLogDate": "2025-12-28",
       "bosses": {
         "Lord Marrowgar": 22255.7,
@@ -1927,7 +1927,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 72,
-      "overallScore": 92.1,
+      "overallScore": 92.11,
       "lastLogDate": "2026-06-21",
       "bosses": {
         "Lord Marrowgar": 23339.4,
@@ -1954,7 +1954,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 73,
-      "overallScore": 91.87,
+      "overallScore": 91.88,
       "lastLogDate": "2026-06-16",
       "bosses": {
         "Lord Marrowgar": 21446.2,
@@ -2008,7 +2008,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 24,
-      "overallScore": 91.51,
+      "overallScore": 91.52,
       "lastLogDate": "2026-10-13",
       "bosses": {
         "Lord Marrowgar": 17297.2,
@@ -2035,7 +2035,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 18,
-      "overallScore": 91.21,
+      "overallScore": 91.22,
       "lastLogDate": "2026-08-16",
       "bosses": {
         "Lord Marrowgar": 4331.0,
@@ -2143,7 +2143,7 @@
       "spec": "Affliction",
       "specIndex": 1,
       "overallRank": 13,
-      "overallScore": 90.81,
+      "overallScore": 90.82,
       "lastLogDate": "2026-08-03",
       "bosses": {
         "Lord Marrowgar": 21992.6,
@@ -2164,13 +2164,40 @@
       }
     },
     {
+      "name": "Вісімрук",
+      "server": "FreedomUA",
+      "class": "Priest",
+      "spec": "Discipline",
+      "specIndex": 1,
+      "overallRank": 16,
+      "overallScore": 90.76,
+      "lastLogDate": "2025-04-15",
+      "bosses": {
+        "Lord Marrowgar": 668.5,
+        "Lady Deathwhisper": 411.3,
+        "Deathbringer Saurfang": 1373.3,
+        "Festergut": 181.6,
+        "Rotface": 640.4,
+        "Professor Putricide": 247.0,
+        "Blood Prince Council": 145.8,
+        "Blood-Queen Lana'thel": 317.1,
+        "Sindragosa": 363.6,
+        "The Lich King": 286.3,
+        "Halion": 545.2,
+        "Saviana Ragefire": 438.0,
+        "General Zarithrian": 562.3,
+        "Baltharus the Warborn": 451.8,
+        "Valithria Dreamwalker": 668.3
+      }
+    },
+    {
       "name": "Fanatik",
       "server": "FreedomUA",
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 57,
-      "overallScore": 90.66,
+      "overallScore": 90.67,
       "lastLogDate": "2026-06-21",
       "bosses": {
         "Lord Marrowgar": 20470.2,
@@ -2197,7 +2224,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 28,
-      "overallScore": 90.45,
+      "overallScore": 90.46,
       "lastLogDate": "2026-10-04",
       "bosses": {
         "Lord Marrowgar": 18051.6,
@@ -2331,7 +2358,7 @@
       "class": "Priest",
       "spec": "Discipline",
       "specIndex": 1,
-      "overallRank": 17,
+      "overallRank": 18,
       "overallScore": 89.86,
       "lastLogDate": "2026-09-01",
       "bosses": {
@@ -2386,7 +2413,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 34,
-      "overallScore": 89.56,
+      "overallScore": 89.55,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 17595.9,
@@ -2403,33 +2430,6 @@
         "Saviana Ragefire": 10771.2,
         "General Zarithrian": 13934.1,
         "Baltharus the Warborn": 12533.7,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
-      "name": "Мутіпуті",
-      "server": "FreedomUA",
-      "class": "Rogue",
-      "spec": "Assassination",
-      "specIndex": 1,
-      "overallRank": 5,
-      "overallScore": 89.52,
-      "lastLogDate": "2026-12-07",
-      "bosses": {
-        "Lord Marrowgar": 16518.0,
-        "Lady Deathwhisper": 13799.1,
-        "Deathbringer Saurfang": 16668.3,
-        "Festergut": 15792.5,
-        "Rotface": 17603.0,
-        "Professor Putricide": 10886.5,
-        "Blood Prince Council": 13194.0,
-        "Blood-Queen Lana'thel": 15090.2,
-        "Sindragosa": 11634.6,
-        "The Lich King": 9616.6,
-        "Halion": 4109.9,
-        "Saviana Ragefire": 10312.9,
-        "General Zarithrian": 11021.5,
-        "Baltharus the Warborn": 10795.6,
         "Valithria Dreamwalker": 0
       }
     },
@@ -2467,7 +2467,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 15,
-      "overallScore": 89.32,
+      "overallScore": 89.33,
       "lastLogDate": "2026-06-01",
       "bosses": {
         "Lord Marrowgar": 5476.9,
@@ -2494,7 +2494,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 35,
-      "overallScore": 89.28,
+      "overallScore": 89.29,
       "lastLogDate": "2026-06-01",
       "bosses": {
         "Lord Marrowgar": 17427.7,
@@ -2521,7 +2521,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 40,
-      "overallScore": 89.2,
+      "overallScore": 89.19,
       "lastLogDate": "2026-10-18",
       "bosses": {
         "Lord Marrowgar": 17719.7,
@@ -2575,7 +2575,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 42,
-      "overallScore": 88.88,
+      "overallScore": 88.89,
       "lastLogDate": "2025-11-04",
       "bosses": {
         "Lord Marrowgar": 21550.0,
@@ -2629,7 +2629,7 @@
       "spec": "Holy",
       "specIndex": 1,
       "overallRank": 37,
-      "overallScore": 88.73,
+      "overallScore": 88.74,
       "lastLogDate": "2026-11-30",
       "bosses": {
         "Lord Marrowgar": 599.0,
@@ -2656,7 +2656,7 @@
       "spec": "Enhancement",
       "specIndex": 2,
       "overallRank": 10,
-      "overallScore": 88.72,
+      "overallScore": 88.74,
       "lastLogDate": "2026-05-03",
       "bosses": {
         "Lord Marrowgar": 19788.2,
@@ -2677,13 +2677,40 @@
       }
     },
     {
+      "name": "Мутіпуті",
+      "server": "FreedomUA",
+      "class": "Rogue",
+      "spec": "Assassination",
+      "specIndex": 1,
+      "overallRank": 5,
+      "overallScore": 88.72,
+      "lastLogDate": "2026-12-07",
+      "bosses": {
+        "Lord Marrowgar": 16518.0,
+        "Lady Deathwhisper": 13799.1,
+        "Deathbringer Saurfang": 16668.3,
+        "Festergut": 15792.5,
+        "Rotface": 17603.0,
+        "Professor Putricide": 10886.5,
+        "Blood Prince Council": 13194.0,
+        "Blood-Queen Lana'thel": 15090.2,
+        "Sindragosa": 11634.6,
+        "The Lich King": 9616.6,
+        "Halion": 4109.9,
+        "Saviana Ragefire": 10312.9,
+        "General Zarithrian": 11021.5,
+        "Baltharus the Warborn": 10795.6,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Desti",
       "server": "FreedomUA",
       "class": "Druid",
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 47,
-      "overallScore": 88.5,
+      "overallScore": 88.52,
       "lastLogDate": "2026-05-11",
       "bosses": {
         "Lord Marrowgar": 23809.8,
@@ -2710,7 +2737,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 26,
-      "overallScore": 88.46,
+      "overallScore": 88.48,
       "lastLogDate": "2026-04-05",
       "bosses": {
         "Lord Marrowgar": 4978.5,
@@ -2737,7 +2764,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 47,
-      "overallScore": 88.36,
+      "overallScore": 88.33,
       "lastLogDate": "2026-04-13",
       "bosses": {
         "Lord Marrowgar": 19316.5,
@@ -2790,7 +2817,7 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 40,
+      "overallRank": 41,
       "overallScore": 88.3,
       "lastLogDate": "2026-06-15",
       "bosses": {
@@ -2812,40 +2839,13 @@
       }
     },
     {
-      "name": "Імператорс",
-      "server": "FreedomUA",
-      "class": "Priest",
-      "spec": "Shadow",
-      "specIndex": 3,
-      "overallRank": 58,
-      "overallScore": 87.92,
-      "lastLogDate": "2026-06-29",
-      "bosses": {
-        "Lord Marrowgar": 16968.9,
-        "Lady Deathwhisper": 16923.4,
-        "Deathbringer Saurfang": 19781.0,
-        "Festergut": 17881.9,
-        "Rotface": 18880.1,
-        "Professor Putricide": 14207.5,
-        "Blood Prince Council": 16734.2,
-        "Blood-Queen Lana'thel": 17925.2,
-        "Sindragosa": 12933.4,
-        "The Lich King": 9972.2,
-        "Halion": 13150.9,
-        "Saviana Ragefire": 11562.1,
-        "General Zarithrian": 13766.3,
-        "Baltharus the Warborn": 12631.6,
-        "Valithria Dreamwalker": 2749.0
-      }
-    },
-    {
       "name": "Йдунави",
       "server": "FreedomUA",
       "class": "Death Knight",
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 28,
-      "overallScore": 87.91,
+      "overallScore": 87.93,
       "lastLogDate": "2026-11-15",
       "bosses": {
         "Lord Marrowgar": 4042.8,
@@ -2863,6 +2863,33 @@
         "General Zarithrian": 3912.2,
         "Baltharus the Warborn": 2576.0,
         "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Імператорс",
+      "server": "FreedomUA",
+      "class": "Priest",
+      "spec": "Shadow",
+      "specIndex": 3,
+      "overallRank": 58,
+      "overallScore": 87.93,
+      "lastLogDate": "2026-06-29",
+      "bosses": {
+        "Lord Marrowgar": 16968.9,
+        "Lady Deathwhisper": 16923.4,
+        "Deathbringer Saurfang": 19781.0,
+        "Festergut": 17881.9,
+        "Rotface": 18880.1,
+        "Professor Putricide": 14207.5,
+        "Blood Prince Council": 16734.2,
+        "Blood-Queen Lana'thel": 17925.2,
+        "Sindragosa": 12933.4,
+        "The Lich King": 9972.2,
+        "Halion": 13150.9,
+        "Saviana Ragefire": 11562.1,
+        "General Zarithrian": 13766.3,
+        "Baltharus the Warborn": 12631.6,
+        "Valithria Dreamwalker": 2749.0
       }
     },
     {
@@ -2899,7 +2926,7 @@
       "spec": "Enhancement",
       "specIndex": 2,
       "overallRank": 13,
-      "overallScore": 87.54,
+      "overallScore": 87.56,
       "lastLogDate": "2026-09-06",
       "bosses": {
         "Lord Marrowgar": 19309.0,
@@ -2926,7 +2953,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 30,
-      "overallScore": 87.39,
+      "overallScore": 87.4,
       "lastLogDate": "2026-05-03",
       "bosses": {
         "Lord Marrowgar": 4110.5,
@@ -2980,7 +3007,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 88,
-      "overallScore": 87.27,
+      "overallScore": 87.29,
       "lastLogDate": "2026-12-06",
       "bosses": {
         "Lord Marrowgar": 22522.3,
@@ -3061,15 +3088,15 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 52,
-      "overallScore": 86.1,
+      "overallScore": 86.26,
       "lastLogDate": "2026-09-06",
       "bosses": {
         "Lord Marrowgar": 24694.9,
-        "Lady Deathwhisper": 19160.3,
+        "Lady Deathwhisper": 19370.7,
         "Deathbringer Saurfang": 25716.8,
         "Festergut": 23303.7,
         "Rotface": 23571.5,
-        "Professor Putricide": 16132.9,
+        "Professor Putricide": 16148.4,
         "Blood Prince Council": 17894.8,
         "Blood-Queen Lana'thel": 28235.3,
         "Sindragosa": 14597.8,
@@ -3087,8 +3114,8 @@
       "class": "Priest",
       "spec": "Discipline",
       "specIndex": 1,
-      "overallRank": 25,
-      "overallScore": 86.03,
+      "overallRank": 26,
+      "overallScore": 86.02,
       "lastLogDate": "2025-11-26",
       "bosses": {
         "Lord Marrowgar": 417.2,
@@ -3115,7 +3142,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 37,
-      "overallScore": 85.9,
+      "overallScore": 85.92,
       "lastLogDate": "2026-10-04",
       "bosses": {
         "Lord Marrowgar": 4079.9,
@@ -3142,7 +3169,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 64,
-      "overallScore": 85.74,
+      "overallScore": 85.75,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 18306.8,
@@ -3169,7 +3196,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 95,
-      "overallScore": 85.23,
+      "overallScore": 85.24,
       "lastLogDate": "2025-12-21",
       "bosses": {
         "Lord Marrowgar": 21399.3,
@@ -3223,7 +3250,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 43,
-      "overallScore": 84.91,
+      "overallScore": 84.92,
       "lastLogDate": "2026-07-26",
       "bosses": {
         "Lord Marrowgar": 4011.5,
@@ -3250,7 +3277,7 @@
       "spec": "Holy",
       "specIndex": 1,
       "overallRank": 51,
-      "overallScore": 84.83,
+      "overallScore": 84.84,
       "lastLogDate": "2025-09-10",
       "bosses": {
         "Lord Marrowgar": 443.3,
@@ -3277,7 +3304,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 60,
-      "overallScore": 84.49,
+      "overallScore": 84.46,
       "lastLogDate": "2026-08-09",
       "bosses": {
         "Lord Marrowgar": 18734.1,
@@ -3294,6 +3321,33 @@
         "Saviana Ragefire": 10111.4,
         "General Zarithrian": 12597.5,
         "Baltharus the Warborn": 10729.1,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Imperatrisa",
+      "server": "FreedomUA",
+      "class": "Mage",
+      "spec": "Fire",
+      "specIndex": 2,
+      "overallRank": 101,
+      "overallScore": 84.04,
+      "lastLogDate": "2026-12-30",
+      "bosses": {
+        "Lord Marrowgar": 21386.4,
+        "Lady Deathwhisper": 18962.3,
+        "Deathbringer Saurfang": 24357.6,
+        "Festergut": 20243.3,
+        "Rotface": 20397.8,
+        "Professor Putricide": 17104.9,
+        "Blood Prince Council": 15895.4,
+        "Blood-Queen Lana'thel": 31638.8,
+        "Sindragosa": 14495.0,
+        "The Lich King": 12891.1,
+        "Halion": 14938.0,
+        "Saviana Ragefire": 12243.8,
+        "General Zarithrian": 16946.3,
+        "Baltharus the Warborn": 12401.1,
         "Valithria Dreamwalker": 0
       }
     },
@@ -3331,7 +3385,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 88,
-      "overallScore": 83.52,
+      "overallScore": 83.54,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 18298.8,
@@ -3358,7 +3412,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 65,
-      "overallScore": 83.45,
+      "overallScore": 83.44,
       "lastLogDate": "2026-04-05",
       "bosses": {
         "Lord Marrowgar": 19755.4,
@@ -3385,7 +3439,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 89,
-      "overallScore": 83.39,
+      "overallScore": 83.4,
       "lastLogDate": "2026-07-05",
       "bosses": {
         "Lord Marrowgar": 18391.0,
@@ -3412,7 +3466,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 59,
-      "overallScore": 82.47,
+      "overallScore": 82.49,
       "lastLogDate": "2026-11-22",
       "bosses": {
         "Lord Marrowgar": 23543.4,
@@ -3439,7 +3493,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 96,
-      "overallScore": 82.43,
+      "overallScore": 82.45,
       "lastLogDate": "2025-09-07",
       "bosses": {
         "Lord Marrowgar": 17595.7,
@@ -3465,8 +3519,8 @@
       "class": "Priest",
       "spec": "Discipline",
       "specIndex": 1,
-      "overallRank": 35,
-      "overallScore": 82.05,
+      "overallRank": 36,
+      "overallScore": 82.04,
       "lastLogDate": "2026-07-05",
       "bosses": {
         "Lord Marrowgar": 531.6,
@@ -3493,7 +3547,7 @@
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 61,
-      "overallScore": 81.9,
+      "overallScore": 81.91,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 20314.4,
@@ -3520,7 +3574,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 53,
-      "overallScore": 81.82,
+      "overallScore": 81.84,
       "lastLogDate": "2026-06-15",
       "bosses": {
         "Lord Marrowgar": 3820.1,
@@ -3547,7 +3601,7 @@
       "spec": "Fury",
       "specIndex": 2,
       "overallRank": 127,
-      "overallScore": 81.67,
+      "overallScore": 81.66,
       "lastLogDate": "2026-11-29",
       "bosses": {
         "Lord Marrowgar": 19079.4,
@@ -3573,8 +3627,8 @@
       "class": "Paladin",
       "spec": "Protection",
       "specIndex": 2,
-      "overallRank": 32,
-      "overallScore": 81.62,
+      "overallRank": 31,
+      "overallScore": 81.65,
       "lastLogDate": "2026-05-25",
       "bosses": {
         "Lord Marrowgar": 5264.9,
@@ -3628,7 +3682,7 @@
       "spec": "Fury",
       "specIndex": 2,
       "overallRank": 128,
-      "overallScore": 81.52,
+      "overallScore": 81.51,
       "lastLogDate": "2026-10-05",
       "bosses": {
         "Lord Marrowgar": 21027.9,
@@ -3655,7 +3709,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 89,
-      "overallScore": 81.45,
+      "overallScore": 81.46,
       "lastLogDate": "2026-07-05",
       "bosses": {
         "Lord Marrowgar": 17940.7,
@@ -3682,7 +3736,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 30,
-      "overallScore": 81.21,
+      "overallScore": 81.24,
       "lastLogDate": "2026-03-29",
       "bosses": {
         "Lord Marrowgar": 241.3,
@@ -3709,7 +3763,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 34,
-      "overallScore": 81.13,
+      "overallScore": 81.16,
       "lastLogDate": "2026-06-10",
       "bosses": {
         "Lord Marrowgar": 5336.2,
@@ -3736,7 +3790,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 8,
-      "overallScore": 81.04,
+      "overallScore": 81.01,
       "lastLogDate": "2026-08-18",
       "bosses": {
         "Lord Marrowgar": 208.8,
@@ -3757,40 +3811,13 @@
       }
     },
     {
-      "name": "Вісімрук",
-      "server": "FreedomUA",
-      "class": "Priest",
-      "spec": "Discipline",
-      "specIndex": 1,
-      "overallRank": 38,
-      "overallScore": 81.01,
-      "lastLogDate": "2025-04-15",
-      "bosses": {
-        "Lord Marrowgar": 668.5,
-        "Lady Deathwhisper": 411.3,
-        "Deathbringer Saurfang": 1373.3,
-        "Festergut": 181.6,
-        "Rotface": 640.4,
-        "Professor Putricide": 247.0,
-        "Blood Prince Council": 145.8,
-        "Blood-Queen Lana'thel": 317.1,
-        "Sindragosa": 363.6,
-        "The Lich King": 0,
-        "Halion": 545.2,
-        "Saviana Ragefire": 438.0,
-        "General Zarithrian": 562.3,
-        "Baltharus the Warborn": 451.8,
-        "Valithria Dreamwalker": 395.0
-      }
-    },
-    {
       "name": "Maxishere",
       "server": "FreedomUA",
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
       "overallRank": 19,
-      "overallScore": 80.92,
+      "overallScore": 80.94,
       "lastLogDate": "2026-11-29",
       "bosses": {
         "Lord Marrowgar": 19230.3,
@@ -3844,7 +3871,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 35,
-      "overallScore": 80.62,
+      "overallScore": 80.65,
       "lastLogDate": "2025-08-25",
       "bosses": {
         "Lord Marrowgar": 5271.1,
@@ -3870,8 +3897,8 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 117,
-      "overallScore": 80.54,
+      "overallRank": 118,
+      "overallScore": 80.55,
       "lastLogDate": "2026-12-28",
       "bosses": {
         "Lord Marrowgar": 21307.8,
@@ -3897,8 +3924,8 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 119,
-      "overallScore": 80.11,
+      "overallRank": 120,
+      "overallScore": 80.13,
       "lastLogDate": "2026-12-14",
       "bosses": {
         "Lord Marrowgar": 21833.3,
@@ -3925,7 +3952,7 @@
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 67,
-      "overallScore": 79.86,
+      "overallScore": 79.87,
       "lastLogDate": "2026-05-24",
       "bosses": {
         "Lord Marrowgar": 19018.3,
@@ -3946,30 +3973,30 @@
       }
     },
     {
-      "name": "Imperatrisa",
+      "name": "Axenta",
       "server": "FreedomUA",
-      "class": "Mage",
-      "spec": "Fire",
-      "specIndex": 2,
-      "overallRank": 131,
-      "overallScore": 78.9,
-      "lastLogDate": "2026-07-26",
+      "class": "Priest",
+      "spec": "Shadow",
+      "specIndex": 3,
+      "overallRank": 100,
+      "overallScore": 79.03,
+      "lastLogDate": "2026-12-30",
       "bosses": {
-        "Lord Marrowgar": 20494.3,
-        "Lady Deathwhisper": 18962.3,
-        "Deathbringer Saurfang": 23020.0,
-        "Festergut": 19700.4,
-        "Rotface": 19717.5,
-        "Professor Putricide": 14853.0,
-        "Blood Prince Council": 15895.4,
-        "Blood-Queen Lana'thel": 31638.8,
-        "Sindragosa": 14495.0,
-        "The Lich King": 12891.1,
-        "Halion": 14938.0,
-        "Saviana Ragefire": 12243.8,
-        "General Zarithrian": 16946.3,
-        "Baltharus the Warborn": 12401.1,
-        "Valithria Dreamwalker": 0
+        "Lord Marrowgar": 17271.6,
+        "Lady Deathwhisper": 15790.4,
+        "Deathbringer Saurfang": 18191.1,
+        "Festergut": 15280.3,
+        "Rotface": 14719.6,
+        "Professor Putricide": 12417.8,
+        "Blood Prince Council": 14204.7,
+        "Blood-Queen Lana'thel": 23711.7,
+        "Sindragosa": 12414.7,
+        "The Lich King": 9583.3,
+        "Halion": 10818.9,
+        "Saviana Ragefire": 10803.2,
+        "General Zarithrian": 12188.3,
+        "Baltharus the Warborn": 11566.5,
+        "Valithria Dreamwalker": 248.8
       }
     },
     {
@@ -4059,8 +4086,8 @@
       "class": "Priest",
       "spec": "Shadow",
       "specIndex": 3,
-      "overallRank": 107,
-      "overallScore": 78.17,
+      "overallRank": 108,
+      "overallScore": 78.18,
       "lastLogDate": "2026-09-27",
       "bosses": {
         "Lord Marrowgar": 14967.5,
@@ -4087,7 +4114,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 46,
-      "overallScore": 77.89,
+      "overallScore": 77.88,
       "lastLogDate": "2026-09-27",
       "bosses": {
         "Lord Marrowgar": 336.7,
@@ -4114,7 +4141,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 66,
-      "overallScore": 77.85,
+      "overallScore": 77.87,
       "lastLogDate": "2026-04-05",
       "bosses": {
         "Lord Marrowgar": 19922.8,
@@ -4141,7 +4168,7 @@
       "spec": "Holy",
       "specIndex": 1,
       "overallRank": 73,
-      "overallScore": 77.84,
+      "overallScore": 77.86,
       "lastLogDate": "2025-08-24",
       "bosses": {
         "Lord Marrowgar": 802.2,
@@ -4195,7 +4222,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 69,
-      "overallScore": 77.77,
+      "overallScore": 77.79,
       "lastLogDate": "2026-06-22",
       "bosses": {
         "Lord Marrowgar": 22413.7,
@@ -4249,7 +4276,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 82,
-      "overallScore": 77.56,
+      "overallScore": 77.53,
       "lastLogDate": "2026-06-22",
       "bosses": {
         "Lord Marrowgar": 17853.3,
@@ -4330,7 +4357,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 68,
-      "overallScore": 77.1,
+      "overallScore": 77.13,
       "lastLogDate": "2026-10-20",
       "bosses": {
         "Lord Marrowgar": 19784.9,
@@ -4357,7 +4384,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 124,
-      "overallScore": 76.69,
+      "overallScore": 76.7,
       "lastLogDate": "2025-10-05",
       "bosses": {
         "Lord Marrowgar": 16714.3,
@@ -4378,13 +4405,40 @@
       }
     },
     {
+      "name": "Kalmar",
+      "server": "FreedomUA",
+      "class": "Death Knight",
+      "spec": "Unholy",
+      "specIndex": 3,
+      "overallRank": 69,
+      "overallScore": 76.67,
+      "lastLogDate": "2026-12-30",
+      "bosses": {
+        "Lord Marrowgar": 22599.9,
+        "Lady Deathwhisper": 14443.8,
+        "Deathbringer Saurfang": 20965.6,
+        "Festergut": 17758.1,
+        "Rotface": 17826.4,
+        "Professor Putricide": 13226.6,
+        "Blood Prince Council": 11213.1,
+        "Blood-Queen Lana'thel": 15708.4,
+        "Sindragosa": 14205.7,
+        "The Lich King": 11532.4,
+        "Halion": 10706.8,
+        "Saviana Ragefire": 5715.3,
+        "General Zarithrian": 11375.8,
+        "Baltharus the Warborn": 4247.9,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Лісовиця",
       "server": "FreedomUA",
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 128,
-      "overallScore": 76.23,
+      "overallScore": 76.24,
       "lastLogDate": "2026-06-15",
       "bosses": {
         "Lord Marrowgar": 16652.5,
@@ -4411,7 +4465,7 @@
       "spec": "Combat",
       "specIndex": 2,
       "overallRank": 88,
-      "overallScore": 76.13,
+      "overallScore": 76.1,
       "lastLogDate": "2026-10-18",
       "bosses": {
         "Lord Marrowgar": 18372.4,
@@ -4438,7 +4492,7 @@
       "spec": "Arcane",
       "specIndex": 1,
       "overallRank": 21,
-      "overallScore": 76.07,
+      "overallScore": 76.08,
       "lastLogDate": "2025-06-30",
       "bosses": {
         "Lord Marrowgar": 20447.9,
@@ -4459,40 +4513,13 @@
       }
     },
     {
-      "name": "Axenta",
-      "server": "FreedomUA",
-      "class": "Priest",
-      "spec": "Shadow",
-      "specIndex": 3,
-      "overallRank": 120,
-      "overallScore": 75.7,
-      "lastLogDate": "2026-12-06",
-      "bosses": {
-        "Lord Marrowgar": 15860.8,
-        "Lady Deathwhisper": 15790.4,
-        "Deathbringer Saurfang": 18191.1,
-        "Festergut": 15222.4,
-        "Rotface": 14719.6,
-        "Professor Putricide": 12417.8,
-        "Blood Prince Council": 14204.7,
-        "Blood-Queen Lana'thel": 18284.1,
-        "Sindragosa": 12414.7,
-        "The Lich King": 9583.3,
-        "Halion": 10818.9,
-        "Saviana Ragefire": 10803.2,
-        "General Zarithrian": 12188.3,
-        "Baltharus the Warborn": 11566.5,
-        "Valithria Dreamwalker": 248.8
-      }
-    },
-    {
       "name": "Selinjax",
       "server": "FreedomUA",
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 153,
-      "overallScore": 75.58,
+      "overallScore": 75.59,
       "lastLogDate": "2026-02-11",
       "bosses": {
         "Lord Marrowgar": 19872.4,
@@ -4540,13 +4567,40 @@
       }
     },
     {
+      "name": "Dubstep",
+      "server": "FreedomUA",
+      "class": "Death Knight",
+      "spec": "Blood",
+      "specIndex": 1,
+      "overallRank": 71,
+      "overallScore": 75.22,
+      "lastLogDate": "2026-11-09",
+      "bosses": {
+        "Lord Marrowgar": 3854.1,
+        "Lady Deathwhisper": 3737.5,
+        "Deathbringer Saurfang": 4328.6,
+        "Festergut": 5063.8,
+        "Rotface": 4004.7,
+        "Professor Putricide": 3346.3,
+        "Blood Prince Council": 2521.1,
+        "Blood-Queen Lana'thel": 3397.3,
+        "Sindragosa": 2703.8,
+        "The Lich King": 2870.8,
+        "Halion": 3240.6,
+        "Saviana Ragefire": 2734.4,
+        "General Zarithrian": 3065.7,
+        "Baltharus the Warborn": 2435.0,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Чудачка",
       "server": "FreedomUA",
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 10,
-      "overallScore": 75.25,
+      "overallScore": 75.22,
       "lastLogDate": "2025-09-13",
       "bosses": {
         "Lord Marrowgar": 205.5,
@@ -4572,9 +4626,9 @@
       "class": "Death Knight",
       "spec": "Blood",
       "specIndex": 1,
-      "overallRank": 71,
-      "overallScore": 74.98,
-      "lastLogDate": "2026-11-18",
+      "overallRank": 72,
+      "overallScore": 75.0,
+      "lastLogDate": "2026-12-30",
       "bosses": {
         "Lord Marrowgar": 3663.8,
         "Lady Deathwhisper": 3835.5,
@@ -4599,8 +4653,8 @@
       "class": "Warrior",
       "spec": "Fury",
       "specIndex": 2,
-      "overallRank": 139,
-      "overallScore": 74.94,
+      "overallRank": 140,
+      "overallScore": 74.93,
       "lastLogDate": "2026-05-24",
       "bosses": {
         "Lord Marrowgar": 18903.5,
@@ -4626,8 +4680,8 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 136,
-      "overallScore": 74.76,
+      "overallRank": 135,
+      "overallScore": 74.78,
       "lastLogDate": "2026-12-07",
       "bosses": {
         "Lord Marrowgar": 16407.2,
@@ -4654,7 +4708,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 80,
-      "overallScore": 74.61,
+      "overallScore": 74.6,
       "lastLogDate": "2026-05-18",
       "bosses": {
         "Lord Marrowgar": 15008.7,
@@ -4680,8 +4734,8 @@
       "class": "Death Knight",
       "spec": "Unholy",
       "specIndex": 3,
-      "overallRank": 76,
-      "overallScore": 74.17,
+      "overallRank": 77,
+      "overallScore": 74.21,
       "lastLogDate": "2026-09-02",
       "bosses": {
         "Lord Marrowgar": 17929.2,
@@ -4735,7 +4789,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 129,
-      "overallScore": 73.83,
+      "overallScore": 73.84,
       "lastLogDate": "2026-05-20",
       "bosses": {
         "Lord Marrowgar": 14765.0,
@@ -4762,7 +4816,7 @@
       "spec": "Affliction",
       "specIndex": 1,
       "overallRank": 32,
-      "overallScore": 73.45,
+      "overallScore": 73.46,
       "lastLogDate": "2026-10-04",
       "bosses": {
         "Lord Marrowgar": 16963.3,
@@ -4789,7 +4843,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 83,
-      "overallScore": 73.37,
+      "overallScore": 73.36,
       "lastLogDate": "2026-02-24",
       "bosses": {
         "Lord Marrowgar": 16192.2,
@@ -4816,7 +4870,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 59,
-      "overallScore": 73.19,
+      "overallScore": 73.21,
       "lastLogDate": "2026-06-15",
       "bosses": {
         "Lord Marrowgar": 5559.8,
@@ -4834,33 +4888,6 @@
         "General Zarithrian": 2680.6,
         "Baltharus the Warborn": 2294.3,
         "Valithria Dreamwalker": 514.8
-      }
-    },
-    {
-      "name": "Золотий",
-      "server": "FreedomUA",
-      "class": "Rogue",
-      "spec": "Combat",
-      "specIndex": 2,
-      "overallRank": 98,
-      "overallScore": 73.12,
-      "lastLogDate": "2025-05-12",
-      "bosses": {
-        "Lord Marrowgar": 17770.5,
-        "Lady Deathwhisper": 16003.2,
-        "Deathbringer Saurfang": 18022.0,
-        "Festergut": 15309.4,
-        "Rotface": 16382.7,
-        "Professor Putricide": 10119.0,
-        "Blood Prince Council": 11035.6,
-        "Blood-Queen Lana'thel": 17763.1,
-        "Sindragosa": 10773.5,
-        "The Lich King": 9927.3,
-        "Halion": 11654.2,
-        "Saviana Ragefire": 9892.3,
-        "General Zarithrian": 12739.6,
-        "Baltharus the Warborn": 8921.4,
-        "Valithria Dreamwalker": 0
       }
     },
     {
@@ -4891,13 +4918,40 @@
       }
     },
     {
+      "name": "Золотий",
+      "server": "FreedomUA",
+      "class": "Rogue",
+      "spec": "Combat",
+      "specIndex": 2,
+      "overallRank": 98,
+      "overallScore": 73.1,
+      "lastLogDate": "2025-05-12",
+      "bosses": {
+        "Lord Marrowgar": 17770.5,
+        "Lady Deathwhisper": 16003.2,
+        "Deathbringer Saurfang": 18022.0,
+        "Festergut": 15309.4,
+        "Rotface": 16382.7,
+        "Professor Putricide": 10119.0,
+        "Blood Prince Council": 11035.6,
+        "Blood-Queen Lana'thel": 17763.1,
+        "Sindragosa": 10773.5,
+        "The Lich King": 9927.3,
+        "Halion": 11654.2,
+        "Saviana Ragefire": 9892.3,
+        "General Zarithrian": 12739.6,
+        "Baltharus the Warborn": 8921.4,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Некро",
       "server": "FreedomUA",
       "class": "Death Knight",
       "spec": "Blood",
       "specIndex": 1,
-      "overallRank": 76,
-      "overallScore": 72.97,
+      "overallRank": 77,
+      "overallScore": 72.99,
       "lastLogDate": "2025-09-24",
       "bosses": {
         "Lord Marrowgar": 4006.1,
@@ -4924,7 +4978,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 56,
-      "overallScore": 72.97,
+      "overallScore": 72.96,
       "lastLogDate": "2026-08-02",
       "bosses": {
         "Lord Marrowgar": 311.4,
@@ -4945,40 +4999,13 @@
       }
     },
     {
-      "name": "Dubstep",
-      "server": "FreedomUA",
-      "class": "Death Knight",
-      "spec": "Blood",
-      "specIndex": 1,
-      "overallRank": 77,
-      "overallScore": 72.9,
-      "lastLogDate": "2026-11-09",
-      "bosses": {
-        "Lord Marrowgar": 3854.1,
-        "Lady Deathwhisper": 3458.2,
-        "Deathbringer Saurfang": 4328.6,
-        "Festergut": 5063.8,
-        "Rotface": 4004.7,
-        "Professor Putricide": 3292.6,
-        "Blood Prince Council": 2521.1,
-        "Blood-Queen Lana'thel": 3397.3,
-        "Sindragosa": 2597.4,
-        "The Lich King": 2870.8,
-        "Halion": 3240.6,
-        "Saviana Ragefire": 2734.4,
-        "General Zarithrian": 3065.7,
-        "Baltharus the Warborn": 2435.0,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
       "name": "Piceduke",
       "server": "FreedomUA",
       "class": "Paladin",
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 60,
-      "overallScore": 72.72,
+      "overallScore": 72.75,
       "lastLogDate": "2026-11-01",
       "bosses": {
         "Lord Marrowgar": 5108.6,
@@ -4996,33 +5023,6 @@
         "General Zarithrian": 208.4,
         "Baltharus the Warborn": 110.3,
         "Valithria Dreamwalker": 397.4
-      }
-    },
-    {
-      "name": "Sttormshadow",
-      "server": "FreedomUA",
-      "class": "Rogue",
-      "spec": "Combat",
-      "specIndex": 2,
-      "overallRank": 101,
-      "overallScore": 72.62,
-      "lastLogDate": "2026-07-16",
-      "bosses": {
-        "Lord Marrowgar": 16036.3,
-        "Lady Deathwhisper": 16728.4,
-        "Deathbringer Saurfang": 19172.2,
-        "Festergut": 15623.4,
-        "Rotface": 17098.7,
-        "Professor Putricide": 11348.5,
-        "Blood Prince Council": 12787.2,
-        "Blood-Queen Lana'thel": 15664.4,
-        "Sindragosa": 9538.9,
-        "The Lich King": 9894.4,
-        "Halion": 13332.0,
-        "Saviana Ragefire": 10658.5,
-        "General Zarithrian": 12613.1,
-        "Baltharus the Warborn": 11351.8,
-        "Valithria Dreamwalker": 0
       }
     },
     {
@@ -5080,6 +5080,33 @@
       }
     },
     {
+      "name": "Sttormshadow",
+      "server": "FreedomUA",
+      "class": "Rogue",
+      "spec": "Combat",
+      "specIndex": 2,
+      "overallRank": 101,
+      "overallScore": 72.61,
+      "lastLogDate": "2026-07-16",
+      "bosses": {
+        "Lord Marrowgar": 16036.3,
+        "Lady Deathwhisper": 16728.4,
+        "Deathbringer Saurfang": 19172.2,
+        "Festergut": 15623.4,
+        "Rotface": 17098.7,
+        "Professor Putricide": 11348.5,
+        "Blood Prince Council": 12787.2,
+        "Blood-Queen Lana'thel": 15664.4,
+        "Sindragosa": 9538.9,
+        "The Lich King": 9894.4,
+        "Halion": 13332.0,
+        "Saviana Ragefire": 10658.5,
+        "General Zarithrian": 12613.1,
+        "Baltharus the Warborn": 11351.8,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Amorius",
       "server": "FreedomUA",
       "class": "Warlock",
@@ -5113,7 +5140,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 81,
-      "overallScore": 72.17,
+      "overallScore": 72.18,
       "lastLogDate": "2026-07-07",
       "bosses": {
         "Lord Marrowgar": 4008.6,
@@ -5139,7 +5166,7 @@
       "class": "Warrior",
       "spec": "Fury",
       "specIndex": 2,
-      "overallRank": 145,
+      "overallRank": 146,
       "overallScore": 71.92,
       "lastLogDate": "2026-07-13",
       "bosses": {
@@ -5167,7 +5194,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 61,
-      "overallScore": 71.83,
+      "overallScore": 71.88,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 4996.8,
@@ -5221,7 +5248,7 @@
       "spec": "Frost",
       "specIndex": 2,
       "overallRank": 28,
-      "overallScore": 71.65,
+      "overallScore": 71.66,
       "lastLogDate": "2026-03-30",
       "bosses": {
         "Lord Marrowgar": 17553.5,
@@ -5248,7 +5275,7 @@
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 94,
-      "overallScore": 71.62,
+      "overallScore": 71.64,
       "lastLogDate": "2026-06-20",
       "bosses": {
         "Lord Marrowgar": 16788.9,
@@ -5275,7 +5302,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 178,
-      "overallScore": 71.51,
+      "overallScore": 71.52,
       "lastLogDate": "2026-08-18",
       "bosses": {
         "Lord Marrowgar": 20647.5,
@@ -5350,40 +5377,13 @@
       }
     },
     {
-      "name": "Kalmar",
-      "server": "FreedomUA",
-      "class": "Death Knight",
-      "spec": "Unholy",
-      "specIndex": 3,
-      "overallRank": 84,
-      "overallScore": 70.71,
-      "lastLogDate": "2026-11-18",
-      "bosses": {
-        "Lord Marrowgar": 19059.6,
-        "Lady Deathwhisper": 14443.8,
-        "Deathbringer Saurfang": 19544.5,
-        "Festergut": 17523.4,
-        "Rotface": 17826.4,
-        "Professor Putricide": 12365.4,
-        "Blood Prince Council": 11213.1,
-        "Blood-Queen Lana'thel": 15016.2,
-        "Sindragosa": 14205.7,
-        "The Lich King": 10608.4,
-        "Halion": 10706.8,
-        "Saviana Ragefire": 5715.3,
-        "General Zarithrian": 11375.8,
-        "Baltharus the Warborn": 4247.9,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
       "name": "Purple",
       "server": "FreedomUA",
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
       "overallRank": 94,
-      "overallScore": 70.7,
+      "overallScore": 70.69,
       "lastLogDate": "2026-12-07",
       "bosses": {
         "Lord Marrowgar": 359.4,
@@ -5401,6 +5401,33 @@
         "General Zarithrian": 329.9,
         "Baltharus the Warborn": 151.8,
         "Valithria Dreamwalker": 32706.7
+      }
+    },
+    {
+      "name": "Покоління",
+      "server": "FreedomUA",
+      "class": "Priest",
+      "spec": "Shadow",
+      "specIndex": 3,
+      "overallRank": 145,
+      "overallScore": 70.69,
+      "lastLogDate": "2026-12-06",
+      "bosses": {
+        "Lord Marrowgar": 15083.7,
+        "Lady Deathwhisper": 15855.2,
+        "Deathbringer Saurfang": 16779.5,
+        "Festergut": 14927.1,
+        "Rotface": 15092.0,
+        "Professor Putricide": 11984.6,
+        "Blood Prince Council": 12070.5,
+        "Blood-Queen Lana'thel": 17414.8,
+        "Sindragosa": 11400.3,
+        "The Lich King": 10018.7,
+        "Halion": 7460.9,
+        "Saviana Ragefire": 10786.5,
+        "General Zarithrian": 11366.9,
+        "Baltharus the Warborn": 9416.5,
+        "Valithria Dreamwalker": 247.4
       }
     },
     {
@@ -5437,7 +5464,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 81,
-      "overallScore": 70.48,
+      "overallScore": 70.49,
       "lastLogDate": "2026-10-02",
       "bosses": {
         "Lord Marrowgar": 20702.3,
@@ -5464,7 +5491,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 100,
-      "overallScore": 70.43,
+      "overallScore": 70.42,
       "lastLogDate": "2026-06-21",
       "bosses": {
         "Lord Marrowgar": 16538.1,
@@ -5491,7 +5518,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 101,
-      "overallScore": 70.38,
+      "overallScore": 70.37,
       "lastLogDate": "2026-07-05",
       "bosses": {
         "Lord Marrowgar": 16624.6,
@@ -5517,8 +5544,8 @@
       "class": "Priest",
       "spec": "Shadow",
       "specIndex": 3,
-      "overallRank": 145,
-      "overallScore": 70.32,
+      "overallRank": 146,
+      "overallScore": 70.33,
       "lastLogDate": "2026-11-13",
       "bosses": {
         "Lord Marrowgar": 15526.8,
@@ -5545,7 +5572,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 64,
-      "overallScore": 69.93,
+      "overallScore": 69.97,
       "lastLogDate": "2026-11-30",
       "bosses": {
         "Lord Marrowgar": 5657.7,
@@ -5572,7 +5599,7 @@
       "spec": "Retribution",
       "specIndex": 3,
       "overallRank": 158,
-      "overallScore": 69.91,
+      "overallScore": 69.92,
       "lastLogDate": "2026-11-01",
       "bosses": {
         "Lord Marrowgar": 16347.5,
@@ -5598,8 +5625,8 @@
       "class": "Warlock",
       "spec": "Affliction",
       "specIndex": 1,
-      "overallRank": 44,
-      "overallScore": 69.71,
+      "overallRank": 45,
+      "overallScore": 69.72,
       "lastLogDate": "2026-12-07",
       "bosses": {
         "Lord Marrowgar": 15753.6,
@@ -5653,7 +5680,7 @@
       "spec": "Enhancement",
       "specIndex": 2,
       "overallRank": 30,
-      "overallScore": 69.19,
+      "overallScore": 69.2,
       "lastLogDate": "2026-02-24",
       "bosses": {
         "Lord Marrowgar": 16045.9,
@@ -5671,33 +5698,6 @@
         "General Zarithrian": 12707.2,
         "Baltharus the Warborn": 9123.7,
         "Valithria Dreamwalker": 578.0
-      }
-    },
-    {
-      "name": "Покоління",
-      "server": "FreedomUA",
-      "class": "Priest",
-      "spec": "Shadow",
-      "specIndex": 3,
-      "overallRank": 152,
-      "overallScore": 69.17,
-      "lastLogDate": "2026-12-06",
-      "bosses": {
-        "Lord Marrowgar": 15083.7,
-        "Lady Deathwhisper": 15009.7,
-        "Deathbringer Saurfang": 16779.5,
-        "Festergut": 14927.1,
-        "Rotface": 13831.3,
-        "Professor Putricide": 11984.6,
-        "Blood Prince Council": 12070.5,
-        "Blood-Queen Lana'thel": 17414.8,
-        "Sindragosa": 11400.3,
-        "The Lich King": 10018.7,
-        "Halion": 7460.9,
-        "Saviana Ragefire": 10786.5,
-        "General Zarithrian": 11366.9,
-        "Baltharus the Warborn": 9416.5,
-        "Valithria Dreamwalker": 247.4
       }
     },
     {
@@ -5734,7 +5734,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 108,
-      "overallScore": 68.93,
+      "overallScore": 68.92,
       "lastLogDate": "2025-10-08",
       "bosses": {
         "Lord Marrowgar": 15478.0,
@@ -5755,40 +5755,13 @@
       }
     },
     {
-      "name": "Missdru",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Balance",
-      "specIndex": 1,
-      "overallRank": 109,
-      "overallScore": 68.66,
-      "lastLogDate": "2026-06-15",
-      "bosses": {
-        "Lord Marrowgar": 14915.7,
-        "Lady Deathwhisper": 13748.4,
-        "Deathbringer Saurfang": 18267.2,
-        "Festergut": 15402.9,
-        "Rotface": 15878.5,
-        "Professor Putricide": 10514.2,
-        "Blood Prince Council": 9013.9,
-        "Blood-Queen Lana'thel": 16087.5,
-        "Sindragosa": 11198.6,
-        "The Lich King": 8407.9,
-        "Halion": 9181.8,
-        "Saviana Ragefire": 11451.7,
-        "General Zarithrian": 11082.8,
-        "Baltharus the Warborn": 10580.3,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
       "name": "Говерла",
       "server": "FreedomUA",
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
       "overallRank": 31,
-      "overallScore": 68.66,
+      "overallScore": 68.74,
       "lastLogDate": "2026-08-23",
       "bosses": {
         "Lord Marrowgar": 16511.3,
@@ -5805,6 +5778,33 @@
         "Saviana Ragefire": 9908.8,
         "General Zarithrian": 14656.9,
         "Baltharus the Warborn": 9823.3,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Missdru",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Balance",
+      "specIndex": 1,
+      "overallRank": 109,
+      "overallScore": 68.67,
+      "lastLogDate": "2026-06-15",
+      "bosses": {
+        "Lord Marrowgar": 14915.7,
+        "Lady Deathwhisper": 13748.4,
+        "Deathbringer Saurfang": 18267.2,
+        "Festergut": 15402.9,
+        "Rotface": 15878.5,
+        "Professor Putricide": 10514.2,
+        "Blood Prince Council": 9013.9,
+        "Blood-Queen Lana'thel": 16087.5,
+        "Sindragosa": 11198.6,
+        "The Lich King": 8407.9,
+        "Halion": 9181.8,
+        "Saviana Ragefire": 11451.7,
+        "General Zarithrian": 11082.8,
+        "Baltharus the Warborn": 10580.3,
         "Valithria Dreamwalker": 0
       }
     },
@@ -5842,7 +5842,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 194,
-      "overallScore": 68.48,
+      "overallScore": 68.49,
       "lastLogDate": "2026-05-04",
       "bosses": {
         "Lord Marrowgar": 19910.0,
@@ -5890,6 +5890,33 @@
       }
     },
     {
+      "name": "Хотабич",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Feral Combat",
+      "specIndex": 2,
+      "overallRank": 86,
+      "overallScore": 68.2,
+      "lastLogDate": "2026-12-06",
+      "bosses": {
+        "Lord Marrowgar": 21360.0,
+        "Lady Deathwhisper": 15669.1,
+        "Deathbringer Saurfang": 24580.5,
+        "Festergut": 19159.5,
+        "Rotface": 21487.2,
+        "Professor Putricide": 12129.7,
+        "Blood Prince Council": 14683.0,
+        "Blood-Queen Lana'thel": 20372.6,
+        "Sindragosa": 14083.1,
+        "The Lich King": 11120.9,
+        "Halion": 7889.1,
+        "Saviana Ragefire": 11566.4,
+        "General Zarithrian": 16854.9,
+        "Baltharus the Warborn": 12325.1,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Tosi",
       "server": "FreedomUA",
       "class": "Priest",
@@ -5914,33 +5941,6 @@
         "General Zarithrian": 11249.4,
         "Baltharus the Warborn": 10251.9,
         "Valithria Dreamwalker": 1261.1
-      }
-    },
-    {
-      "name": "Хотабич",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Feral Combat",
-      "specIndex": 2,
-      "overallRank": 86,
-      "overallScore": 68.18,
-      "lastLogDate": "2026-12-06",
-      "bosses": {
-        "Lord Marrowgar": 21360.0,
-        "Lady Deathwhisper": 15669.1,
-        "Deathbringer Saurfang": 24580.5,
-        "Festergut": 19159.5,
-        "Rotface": 21487.2,
-        "Professor Putricide": 12129.7,
-        "Blood Prince Council": 14683.0,
-        "Blood-Queen Lana'thel": 20372.6,
-        "Sindragosa": 14083.1,
-        "The Lich King": 11120.9,
-        "Halion": 7889.1,
-        "Saviana Ragefire": 11566.4,
-        "General Zarithrian": 16854.9,
-        "Baltharus the Warborn": 12325.1,
-        "Valithria Dreamwalker": 0
       }
     },
     {
@@ -5977,7 +5977,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 156,
-      "overallScore": 67.93,
+      "overallScore": 67.94,
       "lastLogDate": "2026-07-13",
       "bosses": {
         "Lord Marrowgar": 13154.3,
@@ -6004,7 +6004,7 @@
       "spec": "Affliction",
       "specIndex": 1,
       "overallRank": 48,
-      "overallScore": 67.68,
+      "overallScore": 67.69,
       "lastLogDate": "2026-10-20",
       "bosses": {
         "Lord Marrowgar": 16985.9,
@@ -6058,7 +6058,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 162,
-      "overallScore": 67.19,
+      "overallScore": 67.2,
       "lastLogDate": "2026-09-01",
       "bosses": {
         "Lord Marrowgar": 17208.1,
@@ -6084,8 +6084,8 @@
       "class": "Priest",
       "spec": "Shadow",
       "specIndex": 3,
-      "overallRank": 163,
-      "overallScore": 67.0,
+      "overallRank": 164,
+      "overallScore": 67.01,
       "lastLogDate": "2026-06-07",
       "bosses": {
         "Lord Marrowgar": 15859.5,
@@ -6112,7 +6112,7 @@
       "spec": "Shadow",
       "specIndex": 3,
       "overallRank": 165,
-      "overallScore": 66.93,
+      "overallScore": 66.92,
       "lastLogDate": "2025-08-17",
       "bosses": {
         "Lord Marrowgar": 15567.0,
@@ -6133,40 +6133,13 @@
       }
     },
     {
-      "name": "Killhouse",
-      "server": "FreedomUA",
-      "class": "Priest",
-      "spec": "Shadow",
-      "specIndex": 3,
-      "overallRank": 169,
-      "overallScore": 66.68,
-      "lastLogDate": "2026-12-21",
-      "bosses": {
-        "Lord Marrowgar": 16075.7,
-        "Lady Deathwhisper": 15255.4,
-        "Deathbringer Saurfang": 16864.3,
-        "Festergut": 13994.0,
-        "Rotface": 14784.2,
-        "Professor Putricide": 10957.9,
-        "Blood Prince Council": 12418.0,
-        "Blood-Queen Lana'thel": 17387.6,
-        "Sindragosa": 9505.0,
-        "The Lich King": 7760.0,
-        "Halion": 5945.4,
-        "Saviana Ragefire": 9733.4,
-        "General Zarithrian": 11001.5,
-        "Baltharus the Warborn": 9917.1,
-        "Valithria Dreamwalker": 499.7
-      }
-    },
-    {
       "name": "Жасмин",
       "server": "FreedomUA",
       "class": "Paladin",
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 70,
-      "overallScore": 66.64,
+      "overallScore": 66.69,
       "lastLogDate": "2026-11-02",
       "bosses": {
         "Lord Marrowgar": 5137.3,
@@ -6187,13 +6160,40 @@
       }
     },
     {
+      "name": "Killhouse",
+      "server": "FreedomUA",
+      "class": "Priest",
+      "spec": "Shadow",
+      "specIndex": 3,
+      "overallRank": 169,
+      "overallScore": 66.67,
+      "lastLogDate": "2026-12-21",
+      "bosses": {
+        "Lord Marrowgar": 16075.7,
+        "Lady Deathwhisper": 15255.4,
+        "Deathbringer Saurfang": 16864.3,
+        "Festergut": 13994.0,
+        "Rotface": 14784.2,
+        "Professor Putricide": 10957.9,
+        "Blood Prince Council": 12418.0,
+        "Blood-Queen Lana'thel": 17387.6,
+        "Sindragosa": 9505.0,
+        "The Lich King": 7760.0,
+        "Halion": 5945.4,
+        "Saviana Ragefire": 9733.4,
+        "General Zarithrian": 11001.5,
+        "Baltharus the Warborn": 9917.1,
+        "Valithria Dreamwalker": 499.7
+      }
+    },
+    {
       "name": "Johnnysins",
       "server": "FreedomUA",
       "class": "Death Knight",
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 99,
-      "overallScore": 66.32,
+      "overallScore": 66.34,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 17094.9,
@@ -6220,7 +6220,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 95,
-      "overallScore": 66.18,
+      "overallScore": 66.19,
       "lastLogDate": "2026-10-26",
       "bosses": {
         "Lord Marrowgar": 20295.0,
@@ -6247,7 +6247,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 96,
-      "overallScore": 66.03,
+      "overallScore": 66.04,
       "lastLogDate": "2026-09-23",
       "bosses": {
         "Lord Marrowgar": 20263.4,
@@ -6328,7 +6328,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 104,
-      "overallScore": 65.11,
+      "overallScore": 65.12,
       "lastLogDate": "2026-12-07",
       "bosses": {
         "Lord Marrowgar": 19377.7,
@@ -6354,8 +6354,8 @@
       "class": "Priest",
       "spec": "Discipline",
       "specIndex": 1,
-      "overallRank": 74,
-      "overallScore": 65.02,
+      "overallRank": 73,
+      "overallScore": 65.04,
       "lastLogDate": "2026-08-13",
       "bosses": {
         "Lord Marrowgar": 178.5,
@@ -6408,7 +6408,7 @@
       "class": "Hunter",
       "spec": "Marksmanship",
       "specIndex": 2,
-      "overallRank": 125,
+      "overallRank": 127,
       "overallScore": 64.96,
       "lastLogDate": "2026-04-30",
       "bosses": {
@@ -6436,7 +6436,7 @@
       "spec": "Affliction",
       "specIndex": 1,
       "overallRank": 51,
-      "overallScore": 64.88,
+      "overallScore": 64.89,
       "lastLogDate": "2026-06-01",
       "bosses": {
         "Lord Marrowgar": 15763.7,
@@ -6463,7 +6463,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 21,
-      "overallScore": 64.8,
+      "overallScore": 64.75,
       "lastLogDate": "2026-03-16",
       "bosses": {
         "Lord Marrowgar": 71.2,
@@ -6516,7 +6516,7 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 209,
+      "overallRank": 210,
       "overallScore": 64.73,
       "lastLogDate": "2026-06-10",
       "bosses": {
@@ -6570,7 +6570,7 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 173,
+      "overallRank": 174,
       "overallScore": 64.61,
       "lastLogDate": "2026-10-10",
       "bosses": {
@@ -6624,8 +6624,8 @@
       "class": "Death Knight",
       "spec": "Blood",
       "specIndex": 1,
-      "overallRank": 106,
-      "overallScore": 64.48,
+      "overallRank": 107,
+      "overallScore": 64.49,
       "lastLogDate": "2026-02-12",
       "bosses": {
         "Lord Marrowgar": 3418.3,
@@ -6652,7 +6652,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 106,
-      "overallScore": 64.38,
+      "overallScore": 64.4,
       "lastLogDate": "2026-06-22",
       "bosses": {
         "Lord Marrowgar": 17191.9,
@@ -6727,13 +6727,67 @@
       }
     },
     {
+      "name": "Neoneex",
+      "server": "FreedomUA",
+      "class": "Mage",
+      "spec": "Fire",
+      "specIndex": 2,
+      "overallRank": 213,
+      "overallScore": 63.89,
+      "lastLogDate": "2026-12-30",
+      "bosses": {
+        "Lord Marrowgar": 17620.5,
+        "Lady Deathwhisper": 14521.7,
+        "Deathbringer Saurfang": 20414.2,
+        "Festergut": 17002.7,
+        "Rotface": 20565.4,
+        "Professor Putricide": 12641.1,
+        "Blood Prince Council": 15246.7,
+        "Blood-Queen Lana'thel": 18479.8,
+        "Sindragosa": 13408.7,
+        "The Lich King": 10472.9,
+        "Halion": 12242.2,
+        "Saviana Ragefire": 10680.0,
+        "General Zarithrian": 10270.5,
+        "Baltharus the Warborn": 9421.8,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Мерзавчик",
+      "server": "FreedomUA",
+      "class": "Mage",
+      "spec": "Fire",
+      "specIndex": 2,
+      "overallRank": 214,
+      "overallScore": 63.87,
+      "lastLogDate": "2026-11-28",
+      "bosses": {
+        "Lord Marrowgar": 17233.2,
+        "Lady Deathwhisper": 13644.6,
+        "Deathbringer Saurfang": 22705.7,
+        "Festergut": 15604.5,
+        "Rotface": 18096.7,
+        "Professor Putricide": 11953.1,
+        "Blood Prince Council": 15069.7,
+        "Blood-Queen Lana'thel": 22927.3,
+        "Sindragosa": 13048.0,
+        "The Lich King": 9573.2,
+        "Halion": 4515.1,
+        "Saviana Ragefire": 8969.0,
+        "General Zarithrian": 12805.4,
+        "Baltharus the Warborn": 12300.7,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Урук'кайтер",
       "server": "FreedomUA",
       "class": "Hunter",
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 132,
-      "overallScore": 63.85,
+      "overallScore": 63.86,
       "lastLogDate": "2026-10-05",
       "bosses": {
         "Lord Marrowgar": 15362.6,
@@ -6747,8 +6801,8 @@
         "Sindragosa": 12145.1,
         "The Lich King": 8523.5,
         "Halion": 10755.1,
-        "Saviana Ragefire": 9556.1,
-        "General Zarithrian": 11712.9,
+        "Saviana Ragefire": 10329.6,
+        "General Zarithrian": 11750.3,
         "Baltharus the Warborn": 10047.6,
         "Valithria Dreamwalker": 0
       }
@@ -6760,7 +6814,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 23,
-      "overallScore": 63.83,
+      "overallScore": 63.81,
       "lastLogDate": "2026-09-27",
       "bosses": {
         "Lord Marrowgar": 157.9,
@@ -6814,7 +6868,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 24,
-      "overallScore": 63.75,
+      "overallScore": 63.73,
       "lastLogDate": "2026-12-20",
       "bosses": {
         "Lord Marrowgar": 146.3,
@@ -6841,7 +6895,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 78,
-      "overallScore": 63.65,
+      "overallScore": 63.68,
       "lastLogDate": "2026-11-18",
       "bosses": {
         "Lord Marrowgar": 7437.1,
@@ -6894,8 +6948,8 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 216,
-      "overallScore": 63.57,
+      "overallRank": 219,
+      "overallScore": 63.58,
       "lastLogDate": "2026-07-22",
       "bosses": {
         "Lord Marrowgar": 16996.7,
@@ -6921,8 +6975,8 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 218,
-      "overallScore": 63.37,
+      "overallRank": 221,
+      "overallScore": 63.38,
       "lastLogDate": "2026-08-18",
       "bosses": {
         "Lord Marrowgar": 18214.3,
@@ -6949,7 +7003,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 26,
-      "overallScore": 63.24,
+      "overallScore": 63.23,
       "lastLogDate": "2026-12-09",
       "bosses": {
         "Lord Marrowgar": 47.4,
@@ -6976,7 +7030,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 115,
-      "overallScore": 63.16,
+      "overallScore": 63.19,
       "lastLogDate": "2026-08-25",
       "bosses": {
         "Lord Marrowgar": 17248.4,
@@ -7003,7 +7057,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 116,
-      "overallScore": 62.93,
+      "overallScore": 62.94,
       "lastLogDate": "2026-06-16",
       "bosses": {
         "Lord Marrowgar": 17209.8,
@@ -7029,7 +7083,7 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 223,
+      "overallRank": 225,
       "overallScore": 62.78,
       "lastLogDate": "2026-09-27",
       "bosses": {
@@ -7056,8 +7110,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 126,
-      "overallScore": 62.52,
+      "overallRank": 127,
+      "overallScore": 62.51,
       "lastLogDate": "2025-10-05",
       "bosses": {
         "Lord Marrowgar": 551.4,
@@ -7084,7 +7138,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 115,
-      "overallScore": 62.48,
+      "overallScore": 62.49,
       "lastLogDate": "2026-12-28",
       "bosses": {
         "Lord Marrowgar": 13553.7,
@@ -7191,7 +7245,7 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 132,
+      "overallRank": 133,
       "overallScore": 61.56,
       "lastLogDate": "2026-08-23",
       "bosses": {
@@ -7354,7 +7408,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 84,
-      "overallScore": 61.23,
+      "overallScore": 61.22,
       "lastLogDate": "2026-05-25",
       "bosses": {
         "Lord Marrowgar": 71.0,
@@ -7381,7 +7435,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 33,
-      "overallScore": 61.17,
+      "overallScore": 61.12,
       "lastLogDate": "2026-05-17",
       "bosses": {
         "Lord Marrowgar": 208.2,
@@ -7408,7 +7462,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 124,
-      "overallScore": 60.87,
+      "overallScore": 60.89,
       "lastLogDate": "2026-11-18",
       "bosses": {
         "Lord Marrowgar": 15614.4,
@@ -7435,7 +7489,7 @@
       "spec": "Affliction",
       "specIndex": 1,
       "overallRank": 60,
-      "overallScore": 60.68,
+      "overallScore": 60.67,
       "lastLogDate": "2026-07-26",
       "bosses": {
         "Lord Marrowgar": 15174.4,
@@ -7483,6 +7537,60 @@
       }
     },
     {
+      "name": "Nibiru",
+      "server": "FreedomUA",
+      "class": "Paladin",
+      "spec": "Retribution",
+      "specIndex": 3,
+      "overallRank": 201,
+      "overallScore": 60.47,
+      "lastLogDate": "2026-12-30",
+      "bosses": {
+        "Lord Marrowgar": 15636.6,
+        "Lady Deathwhisper": 12875.1,
+        "Deathbringer Saurfang": 16605.5,
+        "Festergut": 14955.5,
+        "Rotface": 14510.6,
+        "Professor Putricide": 10289.1,
+        "Blood Prince Council": 6063.4,
+        "Blood-Queen Lana'thel": 12968.5,
+        "Sindragosa": 9747.6,
+        "The Lich King": 9072.6,
+        "Halion": 0,
+        "Saviana Ragefire": 7256.6,
+        "General Zarithrian": 9318.4,
+        "Baltharus the Warborn": 7363.0,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Riodeposadka",
+      "server": "FreedomUA",
+      "class": "Paladin",
+      "spec": "Holy",
+      "specIndex": 1,
+      "overallRank": 142,
+      "overallScore": 60.38,
+      "lastLogDate": "2026-11-30",
+      "bosses": {
+        "Lord Marrowgar": 272.2,
+        "Lady Deathwhisper": 226.7,
+        "Deathbringer Saurfang": 256.3,
+        "Festergut": 269.3,
+        "Rotface": 369.3,
+        "Professor Putricide": 230.3,
+        "Blood Prince Council": 145.5,
+        "Blood-Queen Lana'thel": 220.6,
+        "Sindragosa": 212.7,
+        "The Lich King": 182.1,
+        "Halion": 164.4,
+        "Saviana Ragefire": 297.9,
+        "General Zarithrian": 341.4,
+        "Baltharus the Warborn": 106.1,
+        "Valithria Dreamwalker": 32283.5
+      }
+    },
+    {
       "name": "Бондик",
       "server": "FreedomUA",
       "class": "Shaman",
@@ -7516,7 +7624,7 @@
       "spec": "Unholy",
       "specIndex": 3,
       "overallRank": 129,
-      "overallScore": 59.93,
+      "overallScore": 59.95,
       "lastLogDate": "2026-12-07",
       "bosses": {
         "Lord Marrowgar": 17917.7,
@@ -7542,8 +7650,8 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 235,
-      "overallScore": 59.87,
+      "overallRank": 237,
+      "overallScore": 59.88,
       "lastLogDate": "2026-12-28",
       "bosses": {
         "Lord Marrowgar": 16823.7,
@@ -7560,33 +7668,6 @@
         "Saviana Ragefire": 7811.4,
         "General Zarithrian": 12532.5,
         "Baltharus the Warborn": 10843.6,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
-      "name": "Neoneex",
-      "server": "FreedomUA",
-      "class": "Mage",
-      "spec": "Fire",
-      "specIndex": 2,
-      "overallRank": 237,
-      "overallScore": 59.66,
-      "lastLogDate": "2026-10-04",
-      "bosses": {
-        "Lord Marrowgar": 16173.6,
-        "Lady Deathwhisper": 14521.7,
-        "Deathbringer Saurfang": 19321.8,
-        "Festergut": 17002.7,
-        "Rotface": 20565.4,
-        "Professor Putricide": 12641.1,
-        "Blood Prince Council": 15246.7,
-        "Blood-Queen Lana'thel": 17014.6,
-        "Sindragosa": 10768.3,
-        "The Lich King": 10012.0,
-        "Halion": 12242.2,
-        "Saviana Ragefire": 10680.0,
-        "General Zarithrian": 10270.5,
-        "Baltharus the Warborn": 9421.8,
         "Valithria Dreamwalker": 0
       }
     },
@@ -7614,33 +7695,6 @@
         "Saviana Ragefire": 10566.9,
         "General Zarithrian": 12091.6,
         "Baltharus the Warborn": 10461.0,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
-      "name": "Мерзавчик",
-      "server": "FreedomUA",
-      "class": "Mage",
-      "spec": "Fire",
-      "specIndex": 2,
-      "overallRank": 241,
-      "overallScore": 59.48,
-      "lastLogDate": "2026-11-28",
-      "bosses": {
-        "Lord Marrowgar": 17233.2,
-        "Lady Deathwhisper": 13644.6,
-        "Deathbringer Saurfang": 20333.9,
-        "Festergut": 15052.9,
-        "Rotface": 18096.7,
-        "Professor Putricide": 9246.8,
-        "Blood Prince Council": 15069.7,
-        "Blood-Queen Lana'thel": 22927.3,
-        "Sindragosa": 11346.9,
-        "The Lich King": 8722.2,
-        "Halion": 4515.1,
-        "Saviana Ragefire": 8969.0,
-        "General Zarithrian": 12805.4,
-        "Baltharus the Warborn": 12300.7,
         "Valithria Dreamwalker": 0
       }
     },
@@ -7705,7 +7759,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 242,
-      "overallScore": 59.23,
+      "overallScore": 59.24,
       "lastLogDate": "2026-11-30",
       "bosses": {
         "Lord Marrowgar": 17068.2,
@@ -7920,7 +7974,7 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 218,
+      "overallRank": 219,
       "overallScore": 57.9,
       "lastLogDate": "2026-06-10",
       "bosses": {
@@ -7974,7 +8028,7 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 221,
+      "overallRank": 223,
       "overallScore": 57.59,
       "lastLogDate": "2026-10-04",
       "bosses": {
@@ -7996,13 +8050,40 @@
       }
     },
     {
+      "name": "Yniko",
+      "server": "FreedomUA",
+      "class": "Paladin",
+      "spec": "Protection",
+      "specIndex": 2,
+      "overallRank": 98,
+      "overallScore": 57.36,
+      "lastLogDate": "2026-12-30",
+      "bosses": {
+        "Lord Marrowgar": 4422.1,
+        "Lady Deathwhisper": 5963.1,
+        "Deathbringer Saurfang": 4842.3,
+        "Festergut": 4725.6,
+        "Rotface": 78.0,
+        "Professor Putricide": 3528.3,
+        "Blood Prince Council": 3450.3,
+        "Blood-Queen Lana'thel": 4637.7,
+        "Sindragosa": 2986.9,
+        "The Lich King": 2234.2,
+        "Halion": 1945.8,
+        "Saviana Ragefire": 2510.7,
+        "General Zarithrian": 601.4,
+        "Baltharus the Warborn": 1952.8,
+        "Valithria Dreamwalker": 580.4
+      }
+    },
+    {
       "name": "Електричка",
       "server": "FreedomUA",
       "class": "Shaman",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 74,
-      "overallScore": 57.33,
+      "overallRank": 73,
+      "overallScore": 57.35,
       "lastLogDate": "2026-04-06",
       "bosses": {
         "Lord Marrowgar": 308.6,
@@ -8055,8 +8136,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 151,
-      "overallScore": 57.06,
+      "overallRank": 153,
+      "overallScore": 57.05,
       "lastLogDate": "2026-09-23",
       "bosses": {
         "Lord Marrowgar": 325.2,
@@ -8077,13 +8158,40 @@
       }
     },
     {
+      "name": "Жахокром",
+      "server": "FreedomUA",
+      "class": "Death Knight",
+      "spec": "Unholy",
+      "specIndex": 3,
+      "overallRank": 145,
+      "overallScore": 56.96,
+      "lastLogDate": "2026-12-30",
+      "bosses": {
+        "Lord Marrowgar": 14863.8,
+        "Lady Deathwhisper": 13003.6,
+        "Deathbringer Saurfang": 17591.5,
+        "Festergut": 14785.7,
+        "Rotface": 15471.8,
+        "Professor Putricide": 11935.4,
+        "Blood Prince Council": 10965.3,
+        "Blood-Queen Lana'thel": 13107.5,
+        "Sindragosa": 10281.2,
+        "The Lich King": 9178.5,
+        "Halion": 6608.5,
+        "Saviana Ragefire": 7640.4,
+        "General Zarithrian": 11446.0,
+        "Baltharus the Warborn": 9497.0,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Tatosi",
       "server": "FreedomUA",
       "class": "Warlock",
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 136,
-      "overallScore": 56.8,
+      "overallScore": 56.81,
       "lastLogDate": "2026-09-20",
       "bosses": {
         "Lord Marrowgar": 10679.9,
@@ -8131,40 +8239,13 @@
       }
     },
     {
-      "name": "Yniko",
-      "server": "FreedomUA",
-      "class": "Paladin",
-      "spec": "Protection",
-      "specIndex": 2,
-      "overallRank": 100,
-      "overallScore": 56.3,
-      "lastLogDate": "2026-09-20",
-      "bosses": {
-        "Lord Marrowgar": 4230.6,
-        "Lady Deathwhisper": 5963.1,
-        "Deathbringer Saurfang": 4842.3,
-        "Festergut": 4725.6,
-        "Rotface": 78.0,
-        "Professor Putricide": 3528.3,
-        "Blood Prince Council": 3450.3,
-        "Blood-Queen Lana'thel": 4637.7,
-        "Sindragosa": 2986.9,
-        "The Lich King": 2234.2,
-        "Halion": 1945.8,
-        "Saviana Ragefire": 2510.7,
-        "General Zarithrian": 601.4,
-        "Baltharus the Warborn": 1952.8,
-        "Valithria Dreamwalker": 580.4
-      }
-    },
-    {
       "name": "Mortus",
       "server": "FreedomUA",
       "class": "Druid",
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 127,
-      "overallScore": 56.1,
+      "overallScore": 56.11,
       "lastLogDate": "2026-09-02",
       "bosses": {
         "Lord Marrowgar": 15073.6,
@@ -8191,7 +8272,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 128,
-      "overallScore": 56.03,
+      "overallScore": 56.04,
       "lastLogDate": "2026-12-09",
       "bosses": {
         "Lord Marrowgar": 17356.7,
@@ -8218,7 +8299,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 46,
-      "overallScore": 55.83,
+      "overallScore": 55.79,
       "lastLogDate": "2026-04-19",
       "bosses": {
         "Lord Marrowgar": 94.2,
@@ -8244,7 +8325,7 @@
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
-      "overallRank": 43,
+      "overallRank": 44,
       "overallScore": 55.41,
       "lastLogDate": "2026-12-20",
       "bosses": {
@@ -8271,8 +8352,8 @@
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
-      "overallRank": 44,
-      "overallScore": 55.36,
+      "overallRank": 45,
+      "overallScore": 55.37,
       "lastLogDate": "2025-08-25",
       "bosses": {
         "Lord Marrowgar": 16699.6,
@@ -8298,8 +8379,8 @@
       "class": "Hunter",
       "spec": "Marksmanship",
       "specIndex": 2,
-      "overallRank": 160,
-      "overallScore": 55.32,
+      "overallRank": 161,
+      "overallScore": 55.33,
       "lastLogDate": "2026-06-27",
       "bosses": {
         "Lord Marrowgar": 15264.7,
@@ -8347,6 +8428,33 @@
       }
     },
     {
+      "name": "Shampatine",
+      "server": "FreedomUA",
+      "class": "Shaman",
+      "spec": "Enhancement",
+      "specIndex": 2,
+      "overallRank": 46,
+      "overallScore": 55.22,
+      "lastLogDate": "2026-06-16",
+      "bosses": {
+        "Lord Marrowgar": 17145.5,
+        "Lady Deathwhisper": 12318.0,
+        "Deathbringer Saurfang": 18851.5,
+        "Festergut": 15470.5,
+        "Rotface": 16897.0,
+        "Professor Putricide": 11315.8,
+        "Blood Prince Council": 12094.4,
+        "Blood-Queen Lana'thel": 11864.4,
+        "Sindragosa": 0,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 8288.3,
+        "General Zarithrian": 11588.1,
+        "Baltharus the Warborn": 8068.5,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
       "name": "Facelesprist",
       "server": "FreedomUA",
       "class": "Priest",
@@ -8374,40 +8482,13 @@
       }
     },
     {
-      "name": "Shampatine",
-      "server": "FreedomUA",
-      "class": "Shaman",
-      "spec": "Enhancement",
-      "specIndex": 2,
-      "overallRank": 45,
-      "overallScore": 55.21,
-      "lastLogDate": "2026-06-16",
-      "bosses": {
-        "Lord Marrowgar": 17145.5,
-        "Lady Deathwhisper": 12318.0,
-        "Deathbringer Saurfang": 18851.5,
-        "Festergut": 15470.5,
-        "Rotface": 16897.0,
-        "Professor Putricide": 11315.8,
-        "Blood Prince Council": 12094.4,
-        "Blood-Queen Lana'thel": 11864.4,
-        "Sindragosa": 0,
-        "The Lich King": 0,
-        "Halion": 0,
-        "Saviana Ragefire": 8288.3,
-        "General Zarithrian": 11588.1,
-        "Baltharus the Warborn": 8068.5,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
       "name": "Вандаркхолм",
       "server": "FreedomUA",
       "class": "Paladin",
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 105,
-      "overallScore": 55.15,
+      "overallScore": 55.2,
       "lastLogDate": "2026-10-07",
       "bosses": {
         "Lord Marrowgar": 4862.8,
@@ -8475,8 +8556,8 @@
         "Sindragosa": 10002.1,
         "The Lich King": 7184.3,
         "Halion": 7214.6,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
+        "Saviana Ragefire": 9373.3,
+        "General Zarithrian": 9926.4,
         "Baltharus the Warborn": 0,
         "Valithria Dreamwalker": 1061.5
       }
@@ -8488,7 +8569,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 108,
-      "overallScore": 54.64,
+      "overallScore": 54.69,
       "lastLogDate": "2026-06-15",
       "bosses": {
         "Lord Marrowgar": 5371.5,
@@ -8509,40 +8590,13 @@
       }
     },
     {
-      "name": "Riodeposadka",
-      "server": "FreedomUA",
-      "class": "Paladin",
-      "spec": "Holy",
-      "specIndex": 1,
-      "overallRank": 163,
-      "overallScore": 54.55,
-      "lastLogDate": "2026-11-30",
-      "bosses": {
-        "Lord Marrowgar": 272.2,
-        "Lady Deathwhisper": 226.7,
-        "Deathbringer Saurfang": 256.3,
-        "Festergut": 269.3,
-        "Rotface": 369.3,
-        "Professor Putricide": 230.3,
-        "Blood Prince Council": 145.5,
-        "Blood-Queen Lana'thel": 176.0,
-        "Sindragosa": 212.7,
-        "The Lich King": 0,
-        "Halion": 164.4,
-        "Saviana Ragefire": 297.9,
-        "General Zarithrian": 341.4,
-        "Baltharus the Warborn": 106.1,
-        "Valithria Dreamwalker": 28321.5
-      }
-    },
-    {
       "name": "Disruption",
       "server": "FreedomUA",
       "class": "Warlock",
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 145,
-      "overallScore": 54.52,
+      "overallScore": 54.53,
       "lastLogDate": "2026-04-29",
       "bosses": {
         "Lord Marrowgar": 10721.3,
@@ -8596,7 +8650,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 50,
-      "overallScore": 54.44,
+      "overallScore": 54.41,
       "lastLogDate": "2026-10-18",
       "bosses": {
         "Lord Marrowgar": 138.0,
@@ -8649,8 +8703,8 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 228,
-      "overallScore": 54.3,
+      "overallRank": 230,
+      "overallScore": 54.27,
       "lastLogDate": "2026-12-13",
       "bosses": {
         "Lord Marrowgar": 12794.6,
@@ -8665,7 +8719,7 @@
         "The Lich King": 7961.2,
         "Halion": 0,
         "Saviana Ragefire": 7947.1,
-        "General Zarithrian": 8362.4,
+        "General Zarithrian": 9384.0,
         "Baltharus the Warborn": 5988.1,
         "Valithria Dreamwalker": 5.5
       }
@@ -8677,7 +8731,7 @@
       "spec": "Affliction",
       "specIndex": 1,
       "overallRank": 76,
-      "overallScore": 54.26,
+      "overallScore": 54.25,
       "lastLogDate": "2026-05-18",
       "bosses": {
         "Lord Marrowgar": 15987.9,
@@ -8703,8 +8757,8 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 230,
-      "overallScore": 53.92,
+      "overallRank": 232,
+      "overallScore": 53.89,
       "lastLogDate": "2026-11-07",
       "bosses": {
         "Lord Marrowgar": 14744.9,
@@ -8758,7 +8812,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 51,
-      "overallScore": 53.8,
+      "overallScore": 53.76,
       "lastLogDate": "2025-11-26",
       "bosses": {
         "Lord Marrowgar": 74.8,
@@ -8784,8 +8838,8 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 231,
-      "overallScore": 53.58,
+      "overallRank": 233,
+      "overallScore": 53.56,
       "lastLogDate": "2025-09-10",
       "bosses": {
         "Lord Marrowgar": 14893.2,
@@ -8811,7 +8865,7 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 232,
+      "overallRank": 234,
       "overallScore": 53.46,
       "lastLogDate": "2026-11-29",
       "bosses": {
@@ -8839,7 +8893,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 109,
-      "overallScore": 53.31,
+      "overallScore": 53.34,
       "lastLogDate": "2026-09-13",
       "bosses": {
         "Lord Marrowgar": 4402.4,
@@ -8860,40 +8914,13 @@
       }
     },
     {
-      "name": "Зорекрила",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Restoration",
-      "specIndex": 3,
-      "overallRank": 54,
-      "overallScore": 53.11,
-      "lastLogDate": "2026-12-21",
-      "bosses": {
-        "Lord Marrowgar": 8.9,
-        "Lady Deathwhisper": 0,
-        "Deathbringer Saurfang": 0,
-        "Festergut": 0,
-        "Rotface": 0,
-        "Professor Putricide": 0,
-        "Blood Prince Council": 0,
-        "Blood-Queen Lana'thel": 0,
-        "Sindragosa": 2.1,
-        "The Lich King": 0,
-        "Halion": 0,
-        "Saviana Ragefire": 6.8,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 25414.9
-      }
-    },
-    {
       "name": "Допльгангер",
       "server": "FreedomUA",
       "class": "Death Knight",
       "spec": "Frost",
       "specIndex": 2,
       "overallRank": 46,
-      "overallScore": 53.08,
+      "overallScore": 53.09,
       "lastLogDate": "2026-06-01",
       "bosses": {
         "Lord Marrowgar": 13332.7,
@@ -8911,6 +8938,33 @@
         "General Zarithrian": 12989.3,
         "Baltharus the Warborn": 8606.0,
         "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Зорекрила",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Restoration",
+      "specIndex": 3,
+      "overallRank": 54,
+      "overallScore": 53.06,
+      "lastLogDate": "2026-12-21",
+      "bosses": {
+        "Lord Marrowgar": 8.9,
+        "Lady Deathwhisper": 0,
+        "Deathbringer Saurfang": 0,
+        "Festergut": 0,
+        "Rotface": 0,
+        "Professor Putricide": 0,
+        "Blood Prince Council": 0,
+        "Blood-Queen Lana'thel": 0,
+        "Sindragosa": 2.1,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 6.8,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 25414.9
       }
     },
     {
@@ -8947,7 +9001,7 @@
       "spec": "Demonology",
       "specIndex": 2,
       "overallRank": 154,
-      "overallScore": 52.96,
+      "overallScore": 52.97,
       "lastLogDate": "2026-12-21",
       "bosses": {
         "Lord Marrowgar": 13107.0,
@@ -9000,8 +9054,8 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 238,
-      "overallScore": 52.7,
+      "overallRank": 240,
+      "overallScore": 52.65,
       "lastLogDate": "2026-10-20",
       "bosses": {
         "Lord Marrowgar": 12059.9,
@@ -9027,8 +9081,8 @@
       "class": "Death Knight",
       "spec": "Blood",
       "specIndex": 1,
-      "overallRank": 140,
-      "overallScore": 52.62,
+      "overallRank": 141,
+      "overallScore": 52.61,
       "lastLogDate": "2026-12-09",
       "bosses": {
         "Lord Marrowgar": 3055.5,
@@ -9054,7 +9108,7 @@
       "class": "Death Knight",
       "spec": "Unholy",
       "specIndex": 3,
-      "overallRank": 156,
+      "overallRank": 158,
       "overallScore": 52.55,
       "lastLogDate": "2026-11-08",
       "bosses": {
@@ -9072,33 +9126,6 @@
         "Saviana Ragefire": 7292.0,
         "General Zarithrian": 12919.5,
         "Baltharus the Warborn": 9897.4,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
-      "name": "Nibiru",
-      "server": "FreedomUA",
-      "class": "Paladin",
-      "spec": "Retribution",
-      "specIndex": 3,
-      "overallRank": 244,
-      "overallScore": 52.04,
-      "lastLogDate": "2026-12-14",
-      "bosses": {
-        "Lord Marrowgar": 14134.4,
-        "Lady Deathwhisper": 11658.9,
-        "Deathbringer Saurfang": 14197.5,
-        "Festergut": 14189.4,
-        "Rotface": 13037.4,
-        "Professor Putricide": 9048.8,
-        "Blood Prince Council": 6063.4,
-        "Blood-Queen Lana'thel": 11852.0,
-        "Sindragosa": 8842.9,
-        "The Lich King": 5911.6,
-        "Halion": 0,
-        "Saviana Ragefire": 7256.6,
-        "General Zarithrian": 9318.4,
-        "Baltharus the Warborn": 7363.0,
         "Valithria Dreamwalker": 0
       }
     },
@@ -9136,7 +9163,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 191,
-      "overallScore": 51.87,
+      "overallScore": 51.88,
       "lastLogDate": "2026-08-30",
       "bosses": {
         "Lord Marrowgar": 13358.1,
@@ -9162,7 +9189,7 @@
       "class": "Death Knight",
       "spec": "Unholy",
       "specIndex": 3,
-      "overallRank": 159,
+      "overallRank": 160,
       "overallScore": 51.77,
       "lastLogDate": "2026-11-02",
       "bosses": {
@@ -9190,7 +9217,7 @@
       "spec": "Balance",
       "specIndex": 1,
       "overallRank": 192,
-      "overallScore": 51.72,
+      "overallScore": 51.73,
       "lastLogDate": "2025-10-16",
       "bosses": {
         "Lord Marrowgar": 11381.9,
@@ -9217,7 +9244,7 @@
       "spec": "Fury",
       "specIndex": 2,
       "overallRank": 222,
-      "overallScore": 51.66,
+      "overallScore": 51.65,
       "lastLogDate": "2026-12-29",
       "bosses": {
         "Lord Marrowgar": 17723.2,
@@ -9232,8 +9259,8 @@
         "The Lich King": 0,
         "Halion": 0,
         "Saviana Ragefire": 8683.3,
-        "General Zarithrian": 11018.6,
-        "Baltharus the Warborn": 6801.9,
+        "General Zarithrian": 11892.8,
+        "Baltharus the Warborn": 7775.4,
         "Valithria Dreamwalker": 0
       }
     },
@@ -9298,7 +9325,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 114,
-      "overallScore": 50.64,
+      "overallScore": 50.68,
       "lastLogDate": "2026-07-22",
       "bosses": {
         "Lord Marrowgar": 4351.5,
@@ -9379,7 +9406,7 @@
       "spec": "Fury",
       "specIndex": 2,
       "overallRank": 233,
-      "overallScore": 50.02,
+      "overallScore": 50.01,
       "lastLogDate": "2025-09-20",
       "bosses": {
         "Lord Marrowgar": 17722.4,
@@ -9459,8 +9486,8 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 250,
-      "overallScore": 49.76,
+      "overallRank": 252,
+      "overallScore": 49.71,
       "lastLogDate": "2026-06-15",
       "bosses": {
         "Lord Marrowgar": 13358.9,
@@ -9486,8 +9513,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 181,
-      "overallScore": 49.63,
+      "overallRank": 182,
+      "overallScore": 49.61,
       "lastLogDate": "2026-09-09",
       "bosses": {
         "Lord Marrowgar": 391.3,
@@ -9541,7 +9568,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 72,
-      "overallScore": 49.04,
+      "overallScore": 48.97,
       "lastLogDate": "2026-07-29",
       "bosses": {
         "Lord Marrowgar": 24.5,
@@ -9595,7 +9622,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 86,
-      "overallScore": 48.83,
+      "overallScore": 48.84,
       "lastLogDate": "2026-04-22",
       "bosses": {
         "Lord Marrowgar": 246.4,
@@ -9676,7 +9703,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 119,
-      "overallScore": 48.33,
+      "overallScore": 48.35,
       "lastLogDate": "2025-08-17",
       "bosses": {
         "Lord Marrowgar": 331.4,
@@ -9730,7 +9757,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 161,
-      "overallScore": 47.86,
+      "overallScore": 47.85,
       "lastLogDate": "2026-03-30",
       "bosses": {
         "Lord Marrowgar": 2978.5,
@@ -9784,7 +9811,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 78,
-      "overallScore": 47.83,
+      "overallScore": 47.77,
       "lastLogDate": "2026-11-07",
       "bosses": {
         "Lord Marrowgar": 79.5,
@@ -9832,40 +9859,13 @@
       }
     },
     {
-      "name": "Жахокром",
-      "server": "FreedomUA",
-      "class": "Death Knight",
-      "spec": "Unholy",
-      "specIndex": 3,
-      "overallRank": 172,
-      "overallScore": 47.18,
-      "lastLogDate": "2026-07-26",
-      "bosses": {
-        "Lord Marrowgar": 13494.5,
-        "Lady Deathwhisper": 10505.7,
-        "Deathbringer Saurfang": 14063.6,
-        "Festergut": 10950.6,
-        "Rotface": 13099.4,
-        "Professor Putricide": 8266.3,
-        "Blood Prince Council": 10965.3,
-        "Blood-Queen Lana'thel": 11481.9,
-        "Sindragosa": 9176.5,
-        "The Lich King": 7285.6,
-        "Halion": 6608.5,
-        "Saviana Ragefire": 7640.4,
-        "General Zarithrian": 11446.0,
-        "Baltharus the Warborn": 9497.0,
-        "Valithria Dreamwalker": 0
-      }
-    },
-    {
       "name": "Ramboss",
       "server": "FreedomUA",
       "class": "Death Knight",
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 164,
-      "overallScore": 46.79,
+      "overallScore": 46.78,
       "lastLogDate": "2026-09-02",
       "bosses": {
         "Lord Marrowgar": 3315.8,
@@ -9892,7 +9892,7 @@
       "spec": "Feral Combat",
       "specIndex": 2,
       "overallRank": 149,
-      "overallScore": 46.55,
+      "overallScore": 46.56,
       "lastLogDate": "2026-11-02",
       "bosses": {
         "Lord Marrowgar": 15896.2,
@@ -9913,12 +9913,39 @@
       }
     },
     {
+      "name": "Помогатор",
+      "server": "FreedomUA",
+      "class": "Priest",
+      "spec": "Discipline",
+      "specIndex": 1,
+      "overallRank": 124,
+      "overallScore": 46.44,
+      "lastLogDate": "2026-10-31",
+      "bosses": {
+        "Lord Marrowgar": 46.4,
+        "Lady Deathwhisper": 194.9,
+        "Deathbringer Saurfang": 0,
+        "Festergut": 221.5,
+        "Rotface": 52.7,
+        "Professor Putricide": 143.2,
+        "Blood Prince Council": 51.7,
+        "Blood-Queen Lana'thel": 191.1,
+        "Sindragosa": 114.5,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 222.1,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 600.0
+      }
+    },
+    {
       "name": "Antropofagys",
       "server": "FreedomUA",
       "class": "Warlock",
       "spec": "Demonology",
       "specIndex": 2,
-      "overallRank": 175,
+      "overallRank": 176,
       "overallScore": 46.19,
       "lastLogDate": "2026-03-23",
       "bosses": {
@@ -9945,7 +9972,7 @@
       "class": "Hunter",
       "spec": "Marksmanship",
       "specIndex": 2,
-      "overallRank": 206,
+      "overallRank": 207,
       "overallScore": 46.14,
       "lastLogDate": "2025-11-26",
       "bosses": {
@@ -9991,33 +10018,6 @@
         "General Zarithrian": 11233.1,
         "Baltharus the Warborn": 9159.6,
         "Valithria Dreamwalker": 0
-      }
-    },
-    {
-      "name": "Помогатор",
-      "server": "FreedomUA",
-      "class": "Priest",
-      "spec": "Discipline",
-      "specIndex": 1,
-      "overallRank": 125,
-      "overallScore": 45.89,
-      "lastLogDate": "2026-10-31",
-      "bosses": {
-        "Lord Marrowgar": 46.4,
-        "Lady Deathwhisper": 194.9,
-        "Deathbringer Saurfang": 0,
-        "Festergut": 221.5,
-        "Rotface": 52.7,
-        "Professor Putricide": 143.2,
-        "Blood Prince Council": 51.7,
-        "Blood-Queen Lana'thel": 191.1,
-        "Sindragosa": 99.4,
-        "The Lich King": 0,
-        "Halion": 0,
-        "Saviana Ragefire": 222.1,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 600.0
       }
     },
     {
@@ -10134,7 +10134,7 @@
       "class": "Mage",
       "spec": "Fire",
       "specIndex": 2,
-      "overallRank": 315,
+      "overallRank": 316,
       "overallScore": 44.73,
       "lastLogDate": "2026-09-06",
       "bosses": {
@@ -10161,8 +10161,8 @@
       "class": "Death Knight",
       "spec": "Frost",
       "specIndex": 2,
-      "overallRank": 60,
-      "overallScore": 44.55,
+      "overallRank": 61,
+      "overallScore": 44.47,
       "lastLogDate": "2026-07-07",
       "bosses": {
         "Lord Marrowgar": 14627.6,
@@ -10215,8 +10215,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 202,
-      "overallScore": 44.19,
+      "overallRank": 203,
+      "overallScore": 44.17,
       "lastLogDate": "2025-12-16",
       "bosses": {
         "Lord Marrowgar": 325.1,
@@ -10243,7 +10243,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 100,
-      "overallScore": 44.05,
+      "overallScore": 44.04,
       "lastLogDate": "2026-06-29",
       "bosses": {
         "Lord Marrowgar": 18.1,
@@ -10378,7 +10378,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 137,
-      "overallScore": 43.66,
+      "overallScore": 43.67,
       "lastLogDate": "2026-04-30",
       "bosses": {
         "Lord Marrowgar": 16.4,
@@ -10404,8 +10404,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 205,
-      "overallScore": 43.57,
+      "overallRank": 206,
+      "overallScore": 43.54,
       "lastLogDate": "2026-12-09",
       "bosses": {
         "Lord Marrowgar": 385.5,
@@ -10426,13 +10426,40 @@
       }
     },
     {
+      "name": "Ninjapool",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Restoration",
+      "specIndex": 3,
+      "overallRank": 87,
+      "overallScore": 43.48,
+      "lastLogDate": "2026-12-09",
+      "bosses": {
+        "Lord Marrowgar": 54.3,
+        "Lady Deathwhisper": 0,
+        "Deathbringer Saurfang": 0,
+        "Festergut": 0,
+        "Rotface": 0,
+        "Professor Putricide": 0,
+        "Blood Prince Council": 0,
+        "Blood-Queen Lana'thel": 0,
+        "Sindragosa": 0,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 10694.9
+      }
+    },
+    {
       "name": "Garcon",
       "server": "FreedomUA",
       "class": "Mage",
       "spec": "Arcane",
       "specIndex": 1,
       "overallRank": 66,
-      "overallScore": 43.37,
+      "overallScore": 43.38,
       "lastLogDate": "2026-12-15",
       "bosses": {
         "Lord Marrowgar": 13421.4,
@@ -10485,8 +10512,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 207,
-      "overallScore": 43.24,
+      "overallRank": 208,
+      "overallScore": 43.23,
       "lastLogDate": "2026-12-28",
       "bosses": {
         "Lord Marrowgar": 269.2,
@@ -10512,7 +10539,7 @@
       "class": "Druid",
       "spec": "Balance",
       "specIndex": 1,
-      "overallRank": 233,
+      "overallRank": 234,
       "overallScore": 43.13,
       "lastLogDate": "2026-02-03",
       "bosses": {
@@ -10648,7 +10675,7 @@
       "spec": "Blood",
       "specIndex": 1,
       "overallRank": 175,
-      "overallScore": 42.36,
+      "overallScore": 42.37,
       "lastLogDate": "2026-10-30",
       "bosses": {
         "Lord Marrowgar": 3356.1,
@@ -10674,7 +10701,7 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 293,
+      "overallRank": 294,
       "overallScore": 42.21,
       "lastLogDate": "2026-05-21",
       "bosses": {
@@ -10701,8 +10728,8 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 294,
-      "overallScore": 42.17,
+      "overallRank": 295,
+      "overallScore": 42.18,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 17049.1,
@@ -10756,7 +10783,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 109,
-      "overallScore": 42.1,
+      "overallScore": 42.09,
       "lastLogDate": "2026-11-30",
       "bosses": {
         "Lord Marrowgar": 82.0,
@@ -10804,40 +10831,13 @@
       }
     },
     {
-      "name": "Sonicx",
-      "server": "FreedomUA",
-      "class": "Shaman",
-      "spec": "Restoration",
-      "specIndex": 3,
-      "overallRank": 110,
-      "overallScore": 41.96,
-      "lastLogDate": "2026-09-09",
-      "bosses": {
-        "Lord Marrowgar": 119.3,
-        "Lady Deathwhisper": 0,
-        "Deathbringer Saurfang": 3.2,
-        "Festergut": 0,
-        "Rotface": 47.8,
-        "Professor Putricide": 0,
-        "Blood Prince Council": 0,
-        "Blood-Queen Lana'thel": 0,
-        "Sindragosa": 4.8,
-        "The Lich King": 0,
-        "Halion": 3.3,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 22735.8
-      }
-    },
-    {
       "name": "Debit",
       "server": "FreedomUA",
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 212,
-      "overallScore": 41.95,
+      "overallRank": 213,
+      "overallScore": 41.92,
       "lastLogDate": "2025-10-08",
       "bosses": {
         "Lord Marrowgar": 400.7,
@@ -10855,6 +10855,33 @@
         "General Zarithrian": 337.3,
         "Baltharus the Warborn": 166.0,
         "Valithria Dreamwalker": 21195.8
+      }
+    },
+    {
+      "name": "Sonicx",
+      "server": "FreedomUA",
+      "class": "Shaman",
+      "spec": "Restoration",
+      "specIndex": 3,
+      "overallRank": 110,
+      "overallScore": 41.92,
+      "lastLogDate": "2026-09-09",
+      "bosses": {
+        "Lord Marrowgar": 119.3,
+        "Lady Deathwhisper": 0,
+        "Deathbringer Saurfang": 3.2,
+        "Festergut": 0,
+        "Rotface": 47.8,
+        "Professor Putricide": 0,
+        "Blood Prince Council": 0,
+        "Blood-Queen Lana'thel": 0,
+        "Sindragosa": 4.8,
+        "The Lich King": 0,
+        "Halion": 3.3,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 22735.8
       }
     },
     {
@@ -10944,8 +10971,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 216,
-      "overallScore": 41.24,
+      "overallRank": 217,
+      "overallScore": 41.22,
       "lastLogDate": "2026-07-26",
       "bosses": {
         "Lord Marrowgar": 302.5,
@@ -10966,40 +10993,13 @@
       }
     },
     {
-      "name": "Kredit",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Restoration",
-      "specIndex": 3,
-      "overallRank": 98,
-      "overallScore": 40.74,
-      "lastLogDate": "2025-07-26",
-      "bosses": {
-        "Lord Marrowgar": 93.9,
-        "Lady Deathwhisper": 0,
-        "Deathbringer Saurfang": 0,
-        "Festergut": 0,
-        "Rotface": 43.2,
-        "Professor Putricide": 0,
-        "Blood Prince Council": 0,
-        "Blood-Queen Lana'thel": 0,
-        "Sindragosa": 14.6,
-        "The Lich King": 0,
-        "Halion": 3.1,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 19872.0
-      }
-    },
-    {
       "name": "Калабаня",
       "server": "FreedomUA",
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 99,
-      "overallScore": 40.73,
+      "overallRank": 100,
+      "overallScore": 40.71,
       "lastLogDate": "2026-06-29",
       "bosses": {
         "Lord Marrowgar": 14.6,
@@ -11020,13 +11020,40 @@
       }
     },
     {
+      "name": "Kredit",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Restoration",
+      "specIndex": 3,
+      "overallRank": 101,
+      "overallScore": 40.68,
+      "lastLogDate": "2025-07-26",
+      "bosses": {
+        "Lord Marrowgar": 93.9,
+        "Lady Deathwhisper": 0,
+        "Deathbringer Saurfang": 0,
+        "Festergut": 0,
+        "Rotface": 43.2,
+        "Professor Putricide": 0,
+        "Blood Prince Council": 0,
+        "Blood-Queen Lana'thel": 0,
+        "Sindragosa": 14.6,
+        "The Lich King": 0,
+        "Halion": 3.1,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 19872.0
+      }
+    },
+    {
       "name": "Darsi",
       "server": "FreedomUA",
       "class": "Shaman",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 121,
-      "overallScore": 40.68,
+      "overallRank": 122,
+      "overallScore": 40.65,
       "lastLogDate": "2026-04-02",
       "bosses": {
         "Lord Marrowgar": 182.4,
@@ -11052,8 +11079,8 @@
       "class": "Paladin",
       "spec": "Protection",
       "specIndex": 2,
-      "overallRank": 145,
-      "overallScore": 40.59,
+      "overallRank": 146,
+      "overallScore": 40.63,
       "lastLogDate": "2025-12-16",
       "bosses": {
         "Lord Marrowgar": 4002.0,
@@ -11080,7 +11107,7 @@
       "spec": "Restoration",
       "specIndex": 3,
       "overallRank": 123,
-      "overallScore": 40.3,
+      "overallScore": 40.28,
       "lastLogDate": "2025-12-10",
       "bosses": {
         "Lord Marrowgar": 81.5,
@@ -11098,33 +11125,6 @@
         "General Zarithrian": 81.1,
         "Baltharus the Warborn": 201.0,
         "Valithria Dreamwalker": 30775.6
-      }
-    },
-    {
-      "name": "Memory",
-      "server": "FreedomUA",
-      "class": "Shaman",
-      "spec": "Restoration",
-      "specIndex": 3,
-      "overallRank": 124,
-      "overallScore": 40.11,
-      "lastLogDate": "2026-09-02",
-      "bosses": {
-        "Lord Marrowgar": 0,
-        "Lady Deathwhisper": 0,
-        "Deathbringer Saurfang": 0,
-        "Festergut": 0,
-        "Rotface": 0,
-        "Professor Putricide": 337.2,
-        "Blood Prince Council": 0,
-        "Blood-Queen Lana'thel": 0,
-        "Sindragosa": 0,
-        "The Lich King": 0,
-        "Halion": 3.8,
-        "Saviana Ragefire": 325.9,
-        "General Zarithrian": 126.1,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 34891.5
       }
     },
     {
@@ -11152,6 +11152,33 @@
         "General Zarithrian": 9393.6,
         "Baltharus the Warborn": 7059.1,
         "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Memory",
+      "server": "FreedomUA",
+      "class": "Shaman",
+      "spec": "Restoration",
+      "specIndex": 3,
+      "overallRank": 124,
+      "overallScore": 40.09,
+      "lastLogDate": "2026-09-02",
+      "bosses": {
+        "Lord Marrowgar": 0,
+        "Lady Deathwhisper": 0,
+        "Deathbringer Saurfang": 0,
+        "Festergut": 0,
+        "Rotface": 0,
+        "Professor Putricide": 337.2,
+        "Blood Prince Council": 0,
+        "Blood-Queen Lana'thel": 0,
+        "Sindragosa": 0,
+        "The Lich King": 0,
+        "Halion": 3.8,
+        "Saviana Ragefire": 325.9,
+        "General Zarithrian": 126.1,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 34891.5
       }
     },
     {
@@ -11269,7 +11296,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 152,
-      "overallScore": 39.18,
+      "overallScore": 39.2,
       "lastLogDate": "2026-09-23",
       "bosses": {
         "Lord Marrowgar": 182.8,
@@ -11295,8 +11322,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 108,
-      "overallScore": 38.94,
+      "overallRank": 109,
+      "overallScore": 38.9,
       "lastLogDate": "2026-06-22",
       "bosses": {
         "Lord Marrowgar": 60.5,
@@ -11314,33 +11341,6 @@
         "General Zarithrian": 0,
         "Baltharus the Warborn": 0,
         "Valithria Dreamwalker": 15007.2
-      }
-    },
-    {
-      "name": "Lupin",
-      "server": "FreedomUA",
-      "class": "Paladin",
-      "spec": "Holy",
-      "specIndex": 1,
-      "overallRank": 223,
-      "overallScore": 38.86,
-      "lastLogDate": "2026-11-22",
-      "bosses": {
-        "Lord Marrowgar": 214.3,
-        "Lady Deathwhisper": 280.8,
-        "Deathbringer Saurfang": 179.0,
-        "Festergut": 301.7,
-        "Rotface": 235.4,
-        "Professor Putricide": 192.3,
-        "Blood Prince Council": 107.1,
-        "Blood-Queen Lana'thel": 206.9,
-        "Sindragosa": 0,
-        "The Lich King": 0,
-        "Halion": 0,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 17622.5
       }
     },
     {
@@ -11368,6 +11368,33 @@
         "General Zarithrian": 11010.1,
         "Baltharus the Warborn": 8292.1,
         "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Lupin",
+      "server": "FreedomUA",
+      "class": "Paladin",
+      "spec": "Holy",
+      "specIndex": 1,
+      "overallRank": 224,
+      "overallScore": 38.85,
+      "lastLogDate": "2026-11-22",
+      "bosses": {
+        "Lord Marrowgar": 214.3,
+        "Lady Deathwhisper": 280.8,
+        "Deathbringer Saurfang": 179.0,
+        "Festergut": 301.7,
+        "Rotface": 235.4,
+        "Professor Putricide": 192.3,
+        "Blood Prince Council": 107.1,
+        "Blood-Queen Lana'thel": 206.9,
+        "Sindragosa": 0,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 17622.5
       }
     },
     {
@@ -11404,7 +11431,7 @@
       "spec": "Fire",
       "specIndex": 2,
       "overallRank": 344,
-      "overallScore": 38.07,
+      "overallScore": 38.08,
       "lastLogDate": "2026-11-18",
       "bosses": {
         "Lord Marrowgar": 15598.9,
@@ -11458,7 +11485,7 @@
       "spec": "Affliction",
       "specIndex": 1,
       "overallRank": 103,
-      "overallScore": 37.85,
+      "overallScore": 37.86,
       "lastLogDate": "2026-11-29",
       "bosses": {
         "Lord Marrowgar": 13769.8,
@@ -11484,8 +11511,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 113,
-      "overallScore": 37.8,
+      "overallRank": 114,
+      "overallScore": 37.78,
       "lastLogDate": "2026-10-02",
       "bosses": {
         "Lord Marrowgar": 8.3,
@@ -11511,7 +11538,7 @@
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
-      "overallRank": 67,
+      "overallRank": 68,
       "overallScore": 37.75,
       "lastLogDate": "2026-09-15",
       "bosses": {
@@ -11538,7 +11565,7 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 233,
+      "overallRank": 234,
       "overallScore": 37.6,
       "lastLogDate": "2026-10-17",
       "bosses": {
@@ -11592,7 +11619,7 @@
       "class": "Druid",
       "spec": "Balance",
       "specIndex": 1,
-      "overallRank": 253,
+      "overallRank": 254,
       "overallScore": 37.05,
       "lastLogDate": "2026-12-09",
       "bosses": {
@@ -11646,8 +11673,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 119,
-      "overallScore": 36.37,
+      "overallRank": 120,
+      "overallScore": 36.35,
       "lastLogDate": "2025-09-10",
       "bosses": {
         "Lord Marrowgar": 0,
@@ -11700,7 +11727,7 @@
       "class": "Death Knight",
       "spec": "Unholy",
       "specIndex": 3,
-      "overallRank": 216,
+      "overallRank": 217,
       "overallScore": 36.09,
       "lastLogDate": "2026-04-22",
       "bosses": {
@@ -11727,8 +11754,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 236,
-      "overallScore": 36.04,
+      "overallRank": 237,
+      "overallScore": 36.01,
       "lastLogDate": "2026-12-14",
       "bosses": {
         "Lord Marrowgar": 267.3,
@@ -11781,8 +11808,8 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 237,
-      "overallScore": 35.68,
+      "overallRank": 238,
+      "overallScore": 35.67,
       "lastLogDate": "2025-06-07",
       "bosses": {
         "Lord Marrowgar": 474.1,
@@ -11835,7 +11862,7 @@
       "class": "Druid",
       "spec": "Feral Combat",
       "specIndex": 2,
-      "overallRank": 193,
+      "overallRank": 194,
       "overallScore": 34.83,
       "lastLogDate": "2026-03-16",
       "bosses": {
@@ -11917,7 +11944,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 171,
-      "overallScore": 33.94,
+      "overallScore": 33.97,
       "lastLogDate": "2026-07-16",
       "bosses": {
         "Lord Marrowgar": 4759.9,
@@ -11943,7 +11970,7 @@
       "class": "Paladin",
       "spec": "Retribution",
       "specIndex": 3,
-      "overallRank": 355,
+      "overallRank": 354,
       "overallScore": 33.88,
       "lastLogDate": "2026-12-28",
       "bosses": {
@@ -11970,8 +11997,8 @@
       "class": "Druid",
       "spec": "Balance",
       "specIndex": 1,
-      "overallRank": 267,
-      "overallScore": 33.82,
+      "overallRank": 268,
+      "overallScore": 33.83,
       "lastLogDate": "2025-05-03",
       "bosses": {
         "Lord Marrowgar": 10695.3,
@@ -11998,7 +12025,7 @@
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 264,
-      "overallScore": 33.72,
+      "overallScore": 33.73,
       "lastLogDate": "2026-12-28",
       "bosses": {
         "Lord Marrowgar": 10436.1,
@@ -12012,9 +12039,9 @@
         "Sindragosa": 0,
         "The Lich King": 0,
         "Halion": 0,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
+        "Saviana Ragefire": 8054.4,
+        "General Zarithrian": 10628.5,
+        "Baltharus the Warborn": 7958.8,
         "Valithria Dreamwalker": 0
       }
     },
@@ -12052,7 +12079,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 175,
-      "overallScore": 33.25,
+      "overallScore": 33.27,
       "lastLogDate": "2026-11-01",
       "bosses": {
         "Lord Marrowgar": 4341.8,
@@ -12187,7 +12214,7 @@
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 269,
-      "overallScore": 32.59,
+      "overallScore": 32.6,
       "lastLogDate": "2026-10-12",
       "bosses": {
         "Lord Marrowgar": 11179.3,
@@ -12214,7 +12241,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 174,
-      "overallScore": 32.57,
+      "overallScore": 32.58,
       "lastLogDate": "2025-09-30",
       "bosses": {
         "Lord Marrowgar": 203.7,
@@ -12240,8 +12267,8 @@
       "class": "Shaman",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 164,
-      "overallScore": 32.52,
+      "overallRank": 165,
+      "overallScore": 32.49,
       "lastLogDate": "2026-06-16",
       "bosses": {
         "Lord Marrowgar": 85.7,
@@ -12322,7 +12349,7 @@
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 275,
-      "overallScore": 31.4,
+      "overallScore": 31.41,
       "lastLogDate": "2026-11-08",
       "bosses": {
         "Lord Marrowgar": 9197.9,
@@ -12349,7 +12376,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 182,
-      "overallScore": 30.93,
+      "overallScore": 30.94,
       "lastLogDate": "2026-12-14",
       "bosses": {
         "Lord Marrowgar": 4297.4,
@@ -12375,7 +12402,7 @@
       "class": "Shaman",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 177,
+      "overallRank": 178,
       "overallScore": 30.73,
       "lastLogDate": "2025-04-08",
       "bosses": {
@@ -12483,8 +12510,8 @@
       "class": "Shaman",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 180,
-      "overallScore": 30.26,
+      "overallRank": 181,
+      "overallScore": 30.25,
       "lastLogDate": "2026-07-22",
       "bosses": {
         "Lord Marrowgar": 52.2,
@@ -12537,7 +12564,7 @@
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
-      "overallRank": 72,
+      "overallRank": 73,
       "overallScore": 30.06,
       "lastLogDate": "2026-05-21",
       "bosses": {
@@ -12555,6 +12582,33 @@
         "Saviana Ragefire": 7146.0,
         "General Zarithrian": 11369.0,
         "Baltharus the Warborn": 6826.7,
+        "Valithria Dreamwalker": 0
+      }
+    },
+    {
+      "name": "Магистер",
+      "server": "FreedomUA",
+      "class": "Mage",
+      "spec": "Arcane",
+      "specIndex": 1,
+      "overallRank": 107,
+      "overallScore": 29.68,
+      "lastLogDate": "2026-12-30",
+      "bosses": {
+        "Lord Marrowgar": 13501.5,
+        "Lady Deathwhisper": 6108.9,
+        "Deathbringer Saurfang": 14547.0,
+        "Festergut": 10456.9,
+        "Rotface": 9697.0,
+        "Professor Putricide": 0,
+        "Blood Prince Council": 9477.5,
+        "Blood-Queen Lana'thel": 11833.9,
+        "Sindragosa": 0,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
         "Valithria Dreamwalker": 0
       }
     },
@@ -12618,7 +12672,7 @@
       "class": "Shaman",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 195,
+      "overallRank": 196,
       "overallScore": 28.79,
       "lastLogDate": "2026-08-23",
       "bosses": {
@@ -12699,7 +12753,7 @@
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
-      "overallRank": 75,
+      "overallRank": 76,
       "overallScore": 28.21,
       "lastLogDate": "2026-11-30",
       "bosses": {
@@ -12753,8 +12807,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 155,
-      "overallScore": 28.01,
+      "overallRank": 157,
+      "overallScore": 27.98,
       "lastLogDate": "2026-11-02",
       "bosses": {
         "Lord Marrowgar": 0,
@@ -12834,8 +12888,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 159,
-      "overallScore": 27.09,
+      "overallRank": 161,
+      "overallScore": 27.13,
       "lastLogDate": "2026-05-31",
       "bosses": {
         "Lord Marrowgar": 169.9,
@@ -12888,8 +12942,8 @@
       "class": "Priest",
       "spec": "Discipline",
       "specIndex": 1,
-      "overallRank": 194,
-      "overallScore": 25.96,
+      "overallRank": 193,
+      "overallScore": 25.99,
       "lastLogDate": "2026-12-20",
       "bosses": {
         "Lord Marrowgar": 2.5,
@@ -12915,8 +12969,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 166,
-      "overallScore": 25.75,
+      "overallRank": 168,
+      "overallScore": 25.71,
       "lastLogDate": "2025-08-13",
       "bosses": {
         "Lord Marrowgar": 0,
@@ -12997,7 +13051,7 @@
       "spec": "Marksmanship",
       "specIndex": 2,
       "overallRank": 301,
-      "overallScore": 25.43,
+      "overallScore": 25.44,
       "lastLogDate": "2026-11-02",
       "bosses": {
         "Lord Marrowgar": 9157.5,
@@ -13045,33 +13099,6 @@
       }
     },
     {
-      "name": "Helio",
-      "server": "FreedomUA",
-      "class": "Shaman",
-      "spec": "Restoration",
-      "specIndex": 3,
-      "overallRank": 213,
-      "overallScore": 24.43,
-      "lastLogDate": "2026-10-25",
-      "bosses": {
-        "Lord Marrowgar": 62.5,
-        "Lady Deathwhisper": 1.6,
-        "Deathbringer Saurfang": 0,
-        "Festergut": 0,
-        "Rotface": 0,
-        "Professor Putricide": 0,
-        "Blood Prince Council": 0,
-        "Blood-Queen Lana'thel": 0,
-        "Sindragosa": 0,
-        "The Lich King": 0,
-        "Halion": 0,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 25035.2
-      }
-    },
-    {
       "name": "Бондик",
       "server": "FreedomUA",
       "class": "Shaman",
@@ -13099,12 +13126,39 @@
       }
     },
     {
+      "name": "Helio",
+      "server": "FreedomUA",
+      "class": "Shaman",
+      "spec": "Restoration",
+      "specIndex": 3,
+      "overallRank": 214,
+      "overallScore": 24.42,
+      "lastLogDate": "2026-10-25",
+      "bosses": {
+        "Lord Marrowgar": 62.5,
+        "Lady Deathwhisper": 1.6,
+        "Deathbringer Saurfang": 0,
+        "Festergut": 0,
+        "Rotface": 0,
+        "Professor Putricide": 0,
+        "Blood Prince Council": 0,
+        "Blood-Queen Lana'thel": 0,
+        "Sindragosa": 0,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 25035.2
+      }
+    },
+    {
       "name": "Pedrofil",
       "server": "FreedomUA",
       "class": "Death Knight",
       "spec": "Unholy",
       "specIndex": 3,
-      "overallRank": 255,
+      "overallRank": 256,
       "overallScore": 24.33,
       "lastLogDate": "2025-04-17",
       "bosses": {
@@ -13185,8 +13239,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 176,
-      "overallScore": 24.14,
+      "overallRank": 179,
+      "overallScore": 24.09,
       "lastLogDate": "2026-11-22",
       "bosses": {
         "Lord Marrowgar": 78.1,
@@ -13234,33 +13288,6 @@
       }
     },
     {
-      "name": "Ninjapool",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Restoration",
-      "specIndex": 3,
-      "overallRank": 182,
-      "overallScore": 23.92,
-      "lastLogDate": "2026-12-09",
-      "bosses": {
-        "Lord Marrowgar": 54.3,
-        "Lady Deathwhisper": 0,
-        "Deathbringer Saurfang": 0,
-        "Festergut": 0,
-        "Rotface": 0,
-        "Professor Putricide": 0,
-        "Blood Prince Council": 0,
-        "Blood-Queen Lana'thel": 0,
-        "Sindragosa": 0,
-        "The Lich King": 0,
-        "Halion": 0,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 10694.9
-      }
-    },
-    {
       "name": "Genacidrusni",
       "server": "FreedomUA",
       "class": "Druid",
@@ -13293,8 +13320,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 186,
-      "overallScore": 23.09,
+      "overallRank": 188,
+      "overallScore": 23.03,
       "lastLogDate": "2025-04-07",
       "bosses": {
         "Lord Marrowgar": 80.7,
@@ -13348,7 +13375,7 @@
       "spec": "Protection",
       "specIndex": 2,
       "overallRank": 205,
-      "overallScore": 22.79,
+      "overallScore": 22.8,
       "lastLogDate": "2026-03-03",
       "bosses": {
         "Lord Marrowgar": 3967.6,
@@ -13374,7 +13401,7 @@
       "class": "Shaman",
       "spec": "Enhancement",
       "specIndex": 2,
-      "overallRank": 82,
+      "overallRank": 83,
       "overallScore": 22.68,
       "lastLogDate": "2026-11-18",
       "bosses": {
@@ -13423,40 +13450,13 @@
       }
     },
     {
-      "name": "Koffein",
-      "server": "FreedomUA",
-      "class": "Druid",
-      "spec": "Restoration",
-      "specIndex": 3,
-      "overallRank": 192,
-      "overallScore": 22.08,
-      "lastLogDate": "2026-12-20",
-      "bosses": {
-        "Lord Marrowgar": 0,
-        "Lady Deathwhisper": 0,
-        "Deathbringer Saurfang": 0,
-        "Festergut": 0,
-        "Rotface": 0,
-        "Professor Putricide": 0,
-        "Blood Prince Council": 0,
-        "Blood-Queen Lana'thel": 0,
-        "Sindragosa": 8.8,
-        "The Lich King": 0,
-        "Halion": 0,
-        "Saviana Ragefire": 0,
-        "General Zarithrian": 0,
-        "Baltharus the Warborn": 0,
-        "Valithria Dreamwalker": 19247.3
-      }
-    },
-    {
       "name": "Мочалка",
       "server": "FreedomUA",
       "class": "Shaman",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 222,
-      "overallScore": 22.08,
+      "overallRank": 223,
+      "overallScore": 22.06,
       "lastLogDate": "2026-10-28",
       "bosses": {
         "Lord Marrowgar": 25.6,
@@ -13474,6 +13474,33 @@
         "General Zarithrian": 0,
         "Baltharus the Warborn": 0,
         "Valithria Dreamwalker": 18699.3
+      }
+    },
+    {
+      "name": "Koffein",
+      "server": "FreedomUA",
+      "class": "Druid",
+      "spec": "Restoration",
+      "specIndex": 3,
+      "overallRank": 193,
+      "overallScore": 22.04,
+      "lastLogDate": "2026-12-20",
+      "bosses": {
+        "Lord Marrowgar": 0,
+        "Lady Deathwhisper": 0,
+        "Deathbringer Saurfang": 0,
+        "Festergut": 0,
+        "Rotface": 0,
+        "Professor Putricide": 0,
+        "Blood Prince Council": 0,
+        "Blood-Queen Lana'thel": 0,
+        "Sindragosa": 8.8,
+        "The Lich King": 0,
+        "Halion": 0,
+        "Saviana Ragefire": 0,
+        "General Zarithrian": 0,
+        "Baltharus the Warborn": 0,
+        "Valithria Dreamwalker": 19247.3
       }
     },
     {
@@ -13536,7 +13563,7 @@
       "class": "Death Knight",
       "spec": "Unholy",
       "specIndex": 3,
-      "overallRank": 259,
+      "overallRank": 260,
       "overallScore": 21.77,
       "lastLogDate": "2026-04-30",
       "bosses": {
@@ -13590,7 +13617,7 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 197,
+      "overallRank": 198,
       "overallScore": 21.28,
       "lastLogDate": "2025-08-17",
       "bosses": {
@@ -13671,8 +13698,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 202,
-      "overallScore": 19.92,
+      "overallRank": 203,
+      "overallScore": 19.89,
       "lastLogDate": "2026-07-12",
       "bosses": {
         "Lord Marrowgar": 0,
@@ -13725,8 +13752,8 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 213,
-      "overallScore": 16.82,
+      "overallRank": 214,
+      "overallScore": 16.81,
       "lastLogDate": "2026-10-09",
       "bosses": {
         "Lord Marrowgar": 13.9,
@@ -13752,7 +13779,7 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 215,
+      "overallRank": 216,
       "overallScore": 16.13,
       "lastLogDate": "2026-12-21",
       "bosses": {
@@ -13780,7 +13807,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 234,
-      "overallScore": 14.19,
+      "overallScore": 14.22,
       "lastLogDate": "2026-06-07",
       "bosses": {
         "Lord Marrowgar": 0,
@@ -13833,7 +13860,7 @@
       "class": "Druid",
       "spec": "Restoration",
       "specIndex": 3,
-      "overallRank": 231,
+      "overallRank": 232,
       "overallScore": 11.99,
       "lastLogDate": "2025-05-03",
       "bosses": {
@@ -13861,7 +13888,7 @@
       "spec": "Discipline",
       "specIndex": 1,
       "overallRank": 246,
-      "overallScore": 10.06,
+      "overallScore": 10.08,
       "lastLogDate": "2026-12-27",
       "bosses": {
         "Lord Marrowgar": 0,
@@ -14022,7 +14049,7 @@
       "class": "Paladin",
       "spec": "Holy",
       "specIndex": 1,
-      "overallRank": 332,
+      "overallRank": 333,
       "overallScore": 1.42,
       "lastLogDate": "2025-09-07",
       "bosses": {
@@ -14076,7 +14103,7 @@
       "class": "Death Knight",
       "spec": "Blood",
       "specIndex": 1,
-      "overallRank": 336,
+      "overallRank": 337,
       "overallScore": 0.0,
       "lastLogDate": "2026-10-27",
       "bosses": {
